@@ -269,6 +269,54 @@ unrolling produces a visibly repeated body.
 **Caution**: do not unroll by hand to imitate a repeated body before checking the flags — and if the target
 is *not* in countdown form, the difference is in the source loop shape, not the flags.
 
+## Lever 13 — When the target has a twin or a dual, change the source, not the flag
+
+**When**: the target's instruction stream is the same shape as an already matched function, or the
+same function with one operation mirrored (increment vs decrement, add vs subtract, one field offset
+different).
+
+**Why**: the two functions were compiled from different source spellings; the allocator and the
+scheduler see different RTL, so forcing the wall function with flags rarely reproduces the twin. In
+R745–R751 the measured wins came from this vein: `func_0033f180` (98.421, `blocked:regalloc`) has a
+decrement dual `func_0033f1d0` that matches 100; `func_0033dc18` is a near-twin of `func_0033dab8`.
+
+**Measured**: 98.421 → 100 (`func_0033f180` → `func_0033f1d0`). The dual's 100 does not depend on
+`-Os`; it also matches at `-O2`. A compiler/level change is bookkeeping here, not the lever.
+
+**Caution**: copy the sibling and change only the delta. Re-run `score` after each delta; a twin is
+evidence about the source family, not permission to rewrite the whole function.
+
+## Lever 14 — A 5-parameter guard that calls a 4-argument callee
+
+**When**: the function has five parameters, the target sets up only four argument registers for the
+callee, and the fifth value is live only in the guard/branch.
+
+**Why**: declaring the callee with five parameters forces the caller to pass a fifth argument (or
+fails to compile); the extra argument changes the argument setup and the register allocation. In
+R749/R750, writing the call with four arguments matched.
+
+**Measured** (`game`, `-Os`): five-parameter prototype plus five arguments = **98.94737**; four
+arguments (a four-parameter prototype, or an empty prototype) = **100** (also 100 at `-O2`). The
+empty prototype also works here, so the operative part is the **four arguments**, not the textual
+arity of the declaration.
+
+**Caution**: if the callee really consumes the fifth argument, this lever does not apply.
+
+## Lever 15 — Pin a value with a local register variable (last resort)
+
+**When**: the instruction stream and semantics match, the target uses `v1` for a value, your build
+uses `v0`, and the allocation levers have failed.
+
+**Why**: a local register variable (`register int x asm("v1")`) removes the allocator's choice for
+that value. R751 used it to move `func_0033dc18` from 99.61539 to 100.
+
+**Measured** (`cri`, `-O2`): without the asm pin (plain `int x;` or `register int x;`) =
+**99.61539**; with `register int x asm("v1")` = **100**.
+
+**Caution**: last resort. It can pin a register the compiler needs for something else, and it is
+ABI-specific; check the value's whole live range and re-run the section/reloc check. Prefer a source
+spelling that lets the allocator choose the same register.
+
 ---
 
 ## Recorded but not yet measured locally
