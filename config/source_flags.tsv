@@ -2627,3 +2627,5 @@ func_003018e8	-Os
 baseelf_14	-O1
 func_00300288	-O2
 func_0033f1d0	-O2
+func_0013c97c	-Os
+func_0013c83c	-Os

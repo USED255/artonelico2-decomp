@@ -4814,3 +4814,5 @@ func_003018e8    # ghidra_draft manual
 baseelf_14    # ghidra_draft manual
 func_00300288    # manual: near-twin of 003002c8, base-first addu order
 func_0033f1d0    # manual: 033f180 减量对偶，同全局 83C990/83C9A0
+func_0013c97c    # manual: 0013c934 五参孪生，4 参尾调
+func_0013c83c    # manual: 0013c83c/0013c97c 五参孪生对
