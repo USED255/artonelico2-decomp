@@ -38,6 +38,15 @@ If you work from the private maintainer workspace, the toolchain lives in
 passes every variable above to this repository. The scripts keep the `$HOME/eecc/`
 defaults, so a standalone clone still works.
 
+The handbook checks and the local report also accept `EE_TOOLCHAIN` (the toolchain
+root; default `$HOME/eecc`). `EE_GCC`, `EE_GCC_CRI` and `EE_CC1` override one tool
+at a time, so a workspace can point the checks at `../toolchain/` without changing
+the build:
+
+```bash
+make EE_TOOLCHAIN=../toolchain check-compiler
+```
+
 ## 2. Configure and build
 
 ```bash

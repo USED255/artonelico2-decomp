@@ -46,9 +46,17 @@ OBSERVE = ROOT / "tools" / "compiler" / "ee-gcc-observe.py"
 OBSERVE_ALLOC = ROOT / "tools" / "compiler" / "ee-gcc-observe-alloc.py"
 COVERAGE = ROOT / "tools" / "compiler" / "ee-gcc-coverage.py"
 
-DEFAULT_CC1 = Path.home() / "eecc" / "ee-gcc3.2-040921" / "lib" / "gcc-lib" / "ee" / "3.2-ee-040921" / "cc1"
-DEFAULT_EE_GCC = Path.home() / "eecc" / "ee-gcc3.2-040921" / "bin" / "ee-gcc"
-DEFAULT_EE_GCC_296 = Path.home() / "eecc" / "ee-gcc2.96" / "bin" / "ee-gcc"
+# Toolchain discovery. EE_TOOLCHAIN is the root; EE_GCC / EE_GCC_CRI / EE_CC1 override one tool.
+# The default stays ~/eecc, so an existing install keeps working. A missing tool is a SKIP, never a
+# pass; the skip text names the variable to set.
+# 工具链发现：EE_TOOLCHAIN 是根目录，EE_GCC / EE_GCC_CRI / EE_CC1 覆盖单个工具；默认仍是 ~/eecc。
+TOOLCHAIN = Path(os.environ.get("EE_TOOLCHAIN", Path.home() / "eecc")).expanduser()
+DEFAULT_CC1 = Path(os.environ.get(
+    "EE_CC1", TOOLCHAIN / "ee-gcc3.2-040921" / "lib" / "gcc-lib" / "ee" / "3.2-ee-040921" / "cc1"))
+DEFAULT_EE_GCC = Path(os.environ.get(
+    "EE_GCC", TOOLCHAIN / "ee-gcc3.2-040921" / "bin" / "ee-gcc"))
+DEFAULT_EE_GCC_296 = Path(os.environ.get(
+    "EE_GCC_CRI", os.environ.get("EE_GCC_296", TOOLCHAIN / "ee-gcc2.96" / "bin" / "ee-gcc")))
 
 passed = failed = skipped = 0
 failures: list[str] = []
@@ -125,10 +133,10 @@ def tier_laws_query() -> None:
 def tier_cross296(tmp: Path) -> None:
     """交叉校验：手册在 CROSS-2.96 里断言的三条 2.96 差异，必须是可复现的。"""
     if not DEFAULT_EE_GCC_296.exists():
-        skip("cross-check 2.96", f"no 2.96 compiler at {DEFAULT_EE_GCC_296}")
+        skip("cross-check 2.96", f"no 2.96 compiler at {DEFAULT_EE_GCC_296}; set EE_TOOLCHAIN or EE_GCC_CRI")
         return
     if not DEFAULT_EE_GCC.exists():
-        skip("cross-check 2.96", "no 3.2 compiler")
+        skip("cross-check 2.96", "no 3.2 compiler; set EE_TOOLCHAIN or EE_GCC")
         return
     fixtures = {
         # name: (source, pattern that 3.2 must show, pattern 2.96 must show)
@@ -198,7 +206,7 @@ def tier_no_toolchain(tmp: Path) -> None:
 
 def tier_toolchain(tmp: Path) -> None:
     if not DEFAULT_CC1.exists():
-        skip("ee-gcc-anchor selftest", f"no cc1 at {DEFAULT_CC1}")
+        skip("ee-gcc-anchor selftest", f"no cc1 at {DEFAULT_CC1}; set EE_TOOLCHAIN or EE_CC1")
     else:
         out = run([str(ANCHOR), "--cc1", str(DEFAULT_CC1), "selftest"])
         check("ee-gcc-anchor selftest", out.returncode == 0 and "pass" in out.stdout,
@@ -216,9 +224,9 @@ def tier_toolchain(tmp: Path) -> None:
                   (out.stdout + out.stderr).strip()[-140:])
 
     if not DEFAULT_EE_GCC.exists():
-        skip("ee-gcc-passdiff", f"no compiler at {DEFAULT_EE_GCC}")
-        skip("ee-gcc-spill-map", f"no compiler at {DEFAULT_EE_GCC}")
-        skip("ee-gcc-observe selftest", f"no compiler at {DEFAULT_EE_GCC}")
+        skip("ee-gcc-passdiff", f"no compiler at {DEFAULT_EE_GCC}; set EE_TOOLCHAIN or EE_GCC")
+        skip("ee-gcc-spill-map", f"no compiler at {DEFAULT_EE_GCC}; set EE_TOOLCHAIN or EE_GCC")
+        skip("ee-gcc-observe selftest", f"no compiler at {DEFAULT_EE_GCC}; set EE_TOOLCHAIN or EE_GCC")
         return
 
     # 手册的 10 组合成夹具：把手册里的规则变成可执行断言（`--selftest`）

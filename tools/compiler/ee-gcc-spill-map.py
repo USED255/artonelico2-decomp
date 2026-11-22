@@ -27,13 +27,14 @@ per-slot histogram. No game content is printed — only line numbers, offsets an
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import subprocess
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-DEFAULT_CC = str(Path.home() / "eecc" / "ee-gcc3.2-040921" / "bin" / "ee-gcc")
+DEFAULT_CC = os.environ.get("EE_GCC", str(Path.home() / "eecc" / "ee-gcc3.2-040921" / "bin" / "ee-gcc"))
 
 FRAME_RE = re.compile(r"\.frame\s+\$sp,(\d+),\$31\s*#\s*vars=\s*(\d+),\s*regs=\s*(\d+)/\d+,\s*args=\s*(\d+)")
 LOC_RE = re.compile(r"^\s*\.loc\s+(\d+)\s+(\d+)")

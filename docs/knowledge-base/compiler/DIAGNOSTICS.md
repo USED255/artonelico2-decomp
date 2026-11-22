@@ -20,6 +20,9 @@ accurately and help you very little; rewrite the C first.
 
 ## 2. Find the first pass where two spellings diverge
 
+The commands below default to `~/eecc`. Set `EE_TOOLCHAIN` to the toolchain root, or
+`EE_GCC` / `EE_GCC_CRI` / `EE_CC1` to one tool, when your install lives elsewhere.
+
 Both spellings must be *plausible* source for the same function. Then:
 
 ```sh
