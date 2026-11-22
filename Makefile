@@ -11,8 +11,12 @@
 # 依赖：自备正版光盘的 SLPS_258.19 与原版 EE 工具链（见 docs/BUILD.md、toolchain.lock.json）。
 SHELL := /bin/bash
 PY ?= python3
-NAME ?= SLPS_258.19
-DRIVER := $(PY) tools/build/decomp_build.py --root . --layout flat --name $(NAME)
+# The target name. Do not call it `NAME`: `?=` yields to an environment variable, and a generic
+# `NAME` is common in containers and CI images, which would silently change the build target.
+# 目标名。不要叫 `NAME`：`?=` 会让位给环境变量，而容器/CI 镜像里常有一个通用的 `NAME`，
+# 那会悄悄改掉构建目标（见 P-160）。
+TARGET_NAME ?= SLPS_258.19
+DRIVER := $(PY) tools/build/decomp_build.py --root . --layout flat --name $(TARGET_NAME)
 GAME ?= orig/SLPS_258.19
 # Parallelism for the assembler and the compiler. The build scripts read JOBS (default 4).
 # Follow the machine instead of a hard-coded 4: the CI runner has 4 vCPU, a bigger machine
