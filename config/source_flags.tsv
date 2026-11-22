@@ -2625,3 +2625,4 @@ func_002e4170	-Os -G0
 func_002bb580	-Os
 func_003018e8	-Os
 baseelf_14	-O1
+func_00300288	-O2
