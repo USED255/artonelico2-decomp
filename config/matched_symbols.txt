@@ -4817,3 +4817,8 @@ func_0033f1d0    # manual: 033f180 减量对偶，同全局 83C990/83C9A0
 func_0013c97c    # manual: 0013c934 五参孪生，4 参尾调
 func_0013c83c    # manual: 0013c83c/0013c97c 五参孪生对
 func_0033dc18    # manual: 0033dab8 近孪生，单输出 + register v1
+func_002e4300    # manual: 002e4228 同码孪生（9/Another callee，a/c 角色互换）
+func_00193020    # manual: 00192e68 族，前置 0018d9fc 调用 + +0x14 取字
+func_00192fd4    # manual: 00192e68 族，前置 0018d9fc 调用 + +2 取符号字节
+func_0013c734    # manual: 0013c83c 七参孪生，六参尾调 0013d3cc
+func_0030e7a0    # manual: 002fc758 族 64 位双拷贝（cri -O2）
