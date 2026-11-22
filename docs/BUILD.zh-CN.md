@@ -17,11 +17,23 @@
 
 版本与 sha256 固定在 [toolchain.lock.json](../toolchain.lock.json)；CI 使用前逐个校验。
 
-把编译器加入 `PATH`，也可以设 `EE_GCC`、`EE_GCC_CRI`、`PS2_AS`：
+把编译器加入 `PATH`。构建脚本还读这些变量：
+
+| 变量 | 指向 |
+| --- | --- |
+| `BINUTILS` | decompals PS2 binutils 目录（`mips-ps2-decompals-as`、`-objcopy` 等） |
+| `GCC` / `GCC_CRI` | `ee-gcc` 3.2-ee-040921 / 2.96-ee-001003-1 |
+| `LD` | `mips-linux-gnu-ld.bfd`（binutils 2.44） |
+| `OBJDIFF` | `objdiff-cli` |
+| `EE_GAME` | 日版零售 `SLPS_258.19`（可选；默认 `orig/SLPS_258.19`） |
 
 ```bash
 export PATH="$HOME/eecc/ee-gcc3.2-040921/bin:$HOME/eecc/ee-gcc2.96/bin:$HOME/eecc/ps2binutils:$PATH"
 ```
+
+维护者工作区里工具链放在 `../toolchain/`，不在 `$HOME/eecc/`。
+从私有侧跑 `make verify` 会把上表变量全部传给本仓库。
+脚本仍保留 `$HOME/eecc/` 的默认值，独立 clone 照常可用。
 
 ## 2. 配置与构建
 
