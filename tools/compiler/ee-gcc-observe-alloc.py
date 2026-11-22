@@ -52,8 +52,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 ANCHOR = ROOT / "tools" / "compiler" / "ee-gcc-anchor.py"
+TOOLCHAIN = Path(os.environ.get("EE_TOOLCHAIN", Path.home() / "eecc")).expanduser()
 DEFAULT_CC1 = Path(os.environ.get(
-    "EE_CC1", str(Path.home() / "eecc" / "ee-gcc3.2-040921" / "lib" / "gcc-lib" / "ee" / "3.2-ee-040921" / "cc1"))).expanduser()
+    "EE_CC1", str(TOOLCHAIN / "ee-gcc3.2-040921" / "lib" / "gcc-lib" / "ee" / "3.2-ee-040921" / "cc1"))).expanduser()
 
 # sha256 of the build this handbook is pinned to (VERIFY.md states the same hash).
 PINNED_SHA256 = "0bcc90bd23e10698e75047db9a84ea47e753791115fdd23d6f637a544f6d257d"
@@ -598,8 +599,7 @@ def report_human(rec: dict, verbose: bool) -> None:
         print(f"decode failures: {len(rec['decode_fail'])} -- the trace is invalid")
 
 
-def selftest(work: Path, gdb_bin: str) -> int:
-    cc1 = DEFAULT_CC1
+def selftest(work: Path, gdb_bin: str, cc1: Path) -> int:
     if not cc1.is_file():
         print(f"selftest: skipped (no cc1 at {cc1})")
         return 0
@@ -673,7 +673,7 @@ def main() -> int:
         work = Path(tmp.name)
 
     if args.selftest:
-        return selftest(work, gdb_bin)
+        return selftest(work, gdb_bin, cc1)
     if not args.src:
         fail("--src is required (or use --selftest)")
     src = Path(args.src).expanduser().resolve()
