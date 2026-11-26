@@ -4825,3 +4825,4 @@ func_0030e7a0    # manual: 002fc758 族 64 位双拷贝（cri -O2）
 func_00334a68    # twin-mined R745 manual
 func_00343c40    # twin-mined R745 manual
 func_0030c4c8    # twin-mined R745 manual
+func_00322278    # twin-mined R746 manual: call-chain twin of func_0033aff8; default flags
