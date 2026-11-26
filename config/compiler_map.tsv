@@ -862,3 +862,5 @@ func_002dedd0	cri	CRI 中间件（ee-gcc 2.96）；-O1 下 100% 匹配
 func_00321988	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
 func_002ecdb0	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
 func_002ecdf8	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
+func_0031d6e8	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
+func_002f3dc8	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配

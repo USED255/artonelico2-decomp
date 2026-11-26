@@ -4839,3 +4839,6 @@ func_002ecdb0    # ghidra_draft manual
 func_002ecdf8    # ghidra_draft manual
 func_001145b0    # ghidra_draft manual
 func_001eb128    # ghidra_draft manual
+func_0031d6e8    # ghidra_draft manual
+func_002f3dc8    # ghidra_draft manual
+func_0025e2f4    # ghidra_draft manual
