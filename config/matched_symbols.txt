@@ -4826,3 +4826,7 @@ func_00334a68    # twin-mined R745 manual
 func_00343c40    # twin-mined R745 manual
 func_0030c4c8    # twin-mined R745 manual
 func_00322278    # twin-mined R746 manual: call-chain twin of func_0033aff8; default flags
+func_002dedd0    # ghidra_draft manual
+func_00358a10    # ghidra_draft manual
+func_002b8bb8    # ghidra_draft manual
+func_002a3870    # ghidra_draft manual
