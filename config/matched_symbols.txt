@@ -4822,3 +4822,6 @@ func_00193020    # manual: 00192e68 族，前置 0018d9fc 调用 + +0x14 取字
 func_00192fd4    # manual: 00192e68 族，前置 0018d9fc 调用 + +2 取符号字节
 func_0013c734    # manual: 0013c83c 七参孪生，六参尾调 0013d3cc
 func_0030e7a0    # manual: 002fc758 族 64 位双拷贝（cri -O2）
+func_00334a68    # twin-mined R745 manual
+func_00343c40    # twin-mined R745 manual
+func_0030c4c8    # twin-mined R745 manual
