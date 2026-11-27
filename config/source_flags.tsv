@@ -2849,3 +2849,8 @@ func_00303730	-O2
 func_003046a8	-O2
 func_003046f8	-O2
 func_00328a00	-O2 -G0
+func_002067f8	-O1
+func_002648f4	-O2
+func_00264928	-O2
+func_0026495c	-O2
+func_0028bcf8	-O2

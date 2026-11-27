@@ -5190,3 +5190,8 @@ func_00303730    # hand_c manual nt11 -O2 (near-twin nt11 byte getter +0x26 0.86
 func_003046a8    # hand_c manual nt11 -O2 (near-twin nt11 cb2 byte getter +0x25 0.865; twin func_00303548)
 func_003046f8    # hand_c manual nt11 -O2 (near-twin nt11 cb2 byte getter +0x26 0.865; twin func_00303548)
 func_00328a00    # hand_c manual nt11 -O2 -G0 (near-twin nt11 m2c guard/rounding 0.800; twin func_00328aa8)
+func_002067f8    # hand_c manual nt12 -O1 (near-twin nt12 buf struct 0.853; twin func_00208924)
+func_002648f4    # hand_c manual nt12 default (near-twin nt12 v4si dest copy +0x10 0.846; twin func_001ed850)
+func_00264928    # hand_c manual nt12 default (near-twin nt12 v4si dest copy +0x20 0.846; twin func_001ed850)
+func_0026495c    # hand_c manual nt12 default (near-twin nt12 v4si dest copy +0x30 0.846; twin func_001ed850)
+func_0028bcf8    # hand_c manual nt12 default (near-twin nt12 byte guard at +0x23DE 0.833; twin func_00289abc)
