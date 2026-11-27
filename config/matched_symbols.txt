@@ -4891,3 +4891,10 @@ func_00324790    # ghidra_draft manual
 func_001422cc    # ghidra_draft manual
 func_0031a7b8    # ghidra_draft manual
 func_0032e168    # ghidra_draft manual
+func_00272aa0    # ghidra_draft manual
+func_00266454    # ghidra_draft manual
+func_002e0330    # ghidra_draft manual
+func_00234c08    # ghidra_draft manual
+func_0033dc80    # ghidra_draft manual
+func_0031a860    # ghidra_draft manual
+func_0019f0a0    # ghidra_draft manual
