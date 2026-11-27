@@ -2759,3 +2759,8 @@ func_001e34a0	-O1
 func_0021e028	-O1
 func_0023d424	-fno-schedule-insns
 func_00109f24	-Os
+func_0024df58	-Os
+func_0021fe20	-O1
+func_0019fad4	-Os
+func_00185c2c	-Os
+func_001f52fc	-O1
