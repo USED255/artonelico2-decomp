@@ -4856,3 +4856,8 @@ func_00104fa0    # ghidra_draft manual
 func_0022afc4    # ghidra_draft manual
 func_002edb48    # ghidra_draft manual
 func_002edbb0    # ghidra_draft manual
+func_00346398    # ghidra_draft manual
+func_0018081c    # ghidra_draft manual
+func_002bd208    # ghidra_draft manual
+eekernel_133    # ghidra_draft manual
+func_002efa48    # ghidra_draft manual

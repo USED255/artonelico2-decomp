@@ -2646,3 +2646,7 @@ func_0019cfc0	-Os
 func_0016d61c	-Os
 func_002a1f78	-Os
 func_0022afc4	-O1
+func_00346398	-Os
+func_0018081c	-Os
+func_002bd208	-fno-schedule-insns -fno-delayed-branch
+eekernel_133	-Os -G0 -fno-optimize-sibling-calls
