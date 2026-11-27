@@ -5206,3 +5206,7 @@ func_001e5ae4    # hand_c manual nt14 -O1 (near-twin nt14 0x38B0 stride guard 0.
 func_001b44e4    # hand_c manual nt14 -Os (near-twin nt14 float min loop 0.790; twin func_001b4384)
 func_001e378c    # hand_c manual nt14 -O1 (near-twin nt14 loop-cond shape 0.786; twin baseelf_45)
 func_001e38a0    # hand_c manual nt14 -O1 (near-twin nt14 same-shape sibling 0.786; twin baseelf_45)
+func_001e3710    # hand_c manual nt15 -O1 (near-twin nt15 0.949; twin func_001e378c)
+func_002e45c8    # hand_c manual nt15 cri -O2 (near-twin nt15 0.780; twin func_002e51a8)
+func_002f8348    # hand_c manual nt15 cri -O2 (near-twin nt15 0.757; twin func_002f3dc8; v1/v0 pins)
+func_001dee48    # hand_c manual nt15 -Os -fno-schedule-insns (near-twin nt15 0.762; twin func_0019cfc0)
