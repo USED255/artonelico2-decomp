@@ -4907,3 +4907,16 @@ func_001064e0    # ghidra_draft manual
 func_00314180    # ghidra_draft manual
 func_002f3c00    # ghidra_draft manual
 func_0030e6c8    # ghidra_draft manual
+func_002e7600    # manual match (match-6000-v)
+func_00369720    # manual match (match-6000-v)
+func_0031fa78    # manual match (match-6000-v)
+func_00144974    # manual match (match-6000-v)
+func_0010ccb8    # manual match (match-6000-v)
+func_00322310    # manual match (match-6000-v)
+func_001b07f0    # ghidra_draft manual
+func_001449d8    # ghidra_draft manual
+func_001f3238    # ghidra_draft manual
+func_00242a48    # ghidra_draft manual
+func_00265408    # ghidra_draft manual
+func_0027ab08    # ghidra_draft manual
+func_0029b028    # ghidra_draft manual
