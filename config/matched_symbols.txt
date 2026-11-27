@@ -5195,3 +5195,8 @@ func_002648f4    # hand_c manual nt12 default (near-twin nt12 v4si dest copy +0x
 func_00264928    # hand_c manual nt12 default (near-twin nt12 v4si dest copy +0x20 0.846; twin func_001ed850)
 func_0026495c    # hand_c manual nt12 default (near-twin nt12 v4si dest copy +0x30 0.846; twin func_001ed850)
 func_0028bcf8    # hand_c manual nt12 default (near-twin nt12 byte guard at +0x23DE 0.833; twin func_00289abc)
+func_00303780    # hand_c manual nt13 -O2 (near-twin nt13 word guard +0xC byte getter +0x27 0.791; twin func_003036e0)
+func_002f0488    # hand_c manual nt13 -O2 (near-twin nt13 call + field increment +0x3818 0.789; twin func_002ebe50)
+func_001ed884    # hand_c manual nt13 -O1 (near-twin nt13 double guard + return flags 0.789; twin func_001e36c0)
+func_0030feb0    # hand_c manual nt13 -O2 (near-twin nt13 callback slot store + jalr 0.800; twin func_00322750)
+func_00313f38    # hand_c manual nt13 -O2 (near-twin nt13 same-shape sibling 0.800; twin func_00322750)
