@@ -4959,3 +4959,13 @@ func_0018da28    # manual_match_aj
 func_0010e414    # manual_match_ak
 func_0018fcf4    # manual_match_ak
 func_002ee8d8    # manual_match_ak
+func_00307238    # manual_match_al
+func_003125f0    # manual_match_al
+func_0023e338    # manual_match_al
+func_0031f3a8    # manual_match_al
+func_001dc1c0    # manual_match_al
+func_001e3650    # manual_match_al
+func_00203360    # manual_match_al
+func_00246c94    # manual_match_am
+func_00246d08    # manual_match_am
+func_00109e7c    # manual_match_am

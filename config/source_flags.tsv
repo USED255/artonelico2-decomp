@@ -2703,3 +2703,11 @@ func_001efdfc	-O1
 func_00332ce0	-Os -G0
 func_001fd60c	-O1 -G0
 func_0018fcf4	-Os
+func_00307238	-Os
+func_003125f0	-Os
+func_0023e338	-Os
+func_0031f3a8	-Os
+func_001dc1c0	-Os
+func_001e3650	-O1 -G0
+func_00203360	-O1
+func_00109e7c	-Os
