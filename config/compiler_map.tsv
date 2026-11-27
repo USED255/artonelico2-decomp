@@ -917,3 +917,7 @@ func_003125f0	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器 -Os 下 100
 func_0031f3a8	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器 -Os 下 100% 匹配
 func_00203360	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器 -O1 下 100% 匹配
 func_002ef700	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
+func_002e8420	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
+func_002ff320	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
+func_00314318	cri	CRI 中间件（ee-gcc 2.96）；-fno-schedule-insns
+func_002e0c48	cri	CRI 中间件（ee-gcc 2.96）；-G0

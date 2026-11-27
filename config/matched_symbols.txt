@@ -4975,3 +4975,11 @@ func_00266670    # manual_match_an
 func_00155b70    # manual_match_an
 func_00147024    # manual_match_ao
 func_0023585c    # manual_match_ao
+func_001a5e00    # manual_match_ap
+func_00135f2c    # manual_match_ap
+func_00235d60    # manual_match_ap
+func_001068c8    # manual_match_ap
+func_002e8420    # manual_match_aq
+func_002ff320    # manual_match_aq
+func_00314318    # manual_match_aq
+func_002e0c48    # manual_match_aq

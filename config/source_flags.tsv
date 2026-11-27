@@ -2713,3 +2713,7 @@ func_00203360	-O1
 func_00109e7c	-Os
 func_00155b70	-Os
 func_0023585c	-Os
+func_00235d60	-Os
+func_001068c8	-Os
+func_00314318	-fno-schedule-insns
+func_002e0c48	-G0
