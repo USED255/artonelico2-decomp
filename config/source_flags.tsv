@@ -2799,3 +2799,10 @@ func_00151ac8	-Os
 func_001a8de4	-Os
 func_001ccfb0	-Os
 func_002e6a18	-Os
+func_002e6ac8	-Os
+func_002e99d8	-Os
+func_002e9a08	-Os
+func_002e9a70	-Os
+func_001dea24	-Os
+func_00337a40	-O2 -G0
+func_0032e6b8	-O2 -G0
