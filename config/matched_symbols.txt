@@ -4991,3 +4991,8 @@ func_00288580    # ghidra_draft manual
 func_0027e018    # manual_match_aw
 func_0027e518    # manual_match_aw
 func_001b4384    # manual_match_aw
+func_002fba50    # manual_match_ax
+func_002f2620    # manual_match_ax
+func_0013d7a8    # manual_match_ax
+func_00299afc    # manual_match_ax
+func_00145734    # manual_match_ay
