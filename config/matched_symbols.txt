@@ -4983,3 +4983,5 @@ func_002e8420    # manual_match_aq
 func_002ff320    # manual_match_aq
 func_00314318    # manual_match_aq
 func_002e0c48    # manual_match_aq
+func_002f1370    # ghidra_draft manual
+func_00312198    # ghidra_draft manual
