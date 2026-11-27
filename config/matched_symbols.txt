@@ -4955,3 +4955,7 @@ func_001efdfc    # manual_match_ag
 func_00313c20    # manual_match_ah
 func_00332ce0    # manual_match_ah
 func_001fd60c    # manual_match_ai
+func_0018da28    # manual_match_aj
+func_0010e414    # manual_match_ak
+func_0018fcf4    # manual_match_ak
+func_002ee8d8    # manual_match_ak
