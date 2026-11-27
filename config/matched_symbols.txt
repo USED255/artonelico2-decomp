@@ -5090,3 +5090,21 @@ func_0016d35c    # hand_c manual -Os
 func_00270130    # hand_c manual -Os
 func_00284388    # hand_c manual -Os
 func_00230278    # hand_c manual -O1
+baseelf_6    # hand_c manual nt -Os
+func_0025d6cc    # hand_c manual nt -Os
+func_0025e9c0    # hand_c manual nt -Os
+func_00319a68    # hand_c manual nt -G0
+func_003353e8    # hand_c manual nt
+func_001d7e5c    # hand_c manual nt -Os -fno-schedule-insns
+func_00258f80    # hand_c manual nt -Os
+func_001b0248    # hand_c manual nt -Os
+func_003196b0    # hand_c manual nt -Os -fno-schedule-insns2
+func_00334640    # hand_c manual nt -O2 -G0
+func_00338148    # hand_c manual nt -O2 -G0
+func_0033f150    # hand_c manual nt -O2 -G0
+func_00343660    # hand_c manual nt -O2 -G0
+func_003444d8    # hand_c manual nt -O2 -G0
+func_003131f0    # hand_c manual nt -O2 -G0
+func_00313220    # hand_c manual nt -O2 -G0
+func_003132a0    # hand_c manual nt -O2 -G0
+func_00313460    # hand_c manual nt -O2 -G0

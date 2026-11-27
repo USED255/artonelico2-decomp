@@ -2775,3 +2775,20 @@ func_0016d35c	-Os
 func_00270130	-Os
 func_00284388	-Os
 func_00230278	-O1
+baseelf_6	-Os
+func_0025d6cc	-Os
+func_0025e9c0	-Os
+func_00319a68	-G0
+func_001d7e5c	-Os -fno-schedule-insns
+func_00258f80	-Os
+func_001b0248	-Os
+func_003196b0	-Os -fno-schedule-insns2
+func_00334640	-O2 -G0
+func_00338148	-O2 -G0
+func_0033f150	-O2 -G0
+func_00343660	-O2 -G0
+func_003444d8	-O2 -G0
+func_003131f0	-O2 -G0
+func_00313220	-O2 -G0
+func_003132a0	-O2 -G0
+func_00313460	-O2 -G0

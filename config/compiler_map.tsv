@@ -954,3 +954,14 @@ func_0030c828	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（默认参数）
 func_0030c758	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（默认参数）
 func_002f8618	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
 func_002ef460	cri	CRI 段；仅 ee-gcc 2.96 下 100% 匹配
+func_00319a68	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
+func_003353e8	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
+func_00334640	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
+func_00338148	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
+func_0033f150	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
+func_00343660	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
+func_003444d8	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
+func_003131f0	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
+func_00313220	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
+func_003132a0	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
+func_00313460	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配，objdiff 100% section-clean
