@@ -5035,3 +5035,8 @@ func_0025e448      # manual_match_bg
 func_003071a8      # manual_match_bg
 func_00109dc8      # manual_match_bg
 func_001ec118      # manual_match_bg
+func_00336250      # manual_match_bh
+func_0010b8b4      # manual_match_bh
+func_00147ce8      # manual_match_bh
+func_0014b054      # manual_match_bh
+func_0026f574      # manual_match_bi
