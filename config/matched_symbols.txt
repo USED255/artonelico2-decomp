@@ -4996,3 +4996,11 @@ func_002f2620    # manual_match_ax
 func_0013d7a8    # manual_match_ax
 func_00299afc    # manual_match_ax
 func_00145734    # manual_match_ay
+func_002e19b8    # manual_match_az
+func_0014add4    # manual_match_az
+func_0026521c    # manual_match_ba
+func_002652d4    # manual_match_ba
+func_0022292c    # manual_match_ba
+func_0021d648    # manual_match_ba
+func_00260670    # manual_match_ba
+func_002f23f8    # manual_match_ba

@@ -927,3 +927,5 @@ func_0033d638	cri	CRI 中间件（ee-gcc 2.96）；仅 ee-gcc 2.96 默认参数�
 func_002ffc68	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
 func_002fba50	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2，100% 匹配
 func_002f2620	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2，100% 匹配
+func_002e19b8	cri	条件尾调用+双守卫；仅 CRI 编译器下 100% 匹配
+func_002f23f8	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2，objdiff 100% 段干净
