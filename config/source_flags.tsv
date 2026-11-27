@@ -2662,3 +2662,6 @@ func_00247f10	-Os
 func_00248038	-Os
 func_00324b48	-fno-optimize-sibling-calls
 func_001686f4	-fno-schedule-insns
+func_00272c24	-Os
+func_002ebdc8	-Os
+func_001fbea0	-O1
