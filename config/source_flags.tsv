@@ -2819,3 +2819,6 @@ func_002b30c0	-G0
 func_00305440	-Os
 func_001e3f78	-O1
 func_001025f4	-Os
+func_001ed850	-O1
+func_0033a470	-Os -G0
+func_0033a558	-Os -G0
