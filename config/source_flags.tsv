@@ -2810,3 +2810,8 @@ func_002e88f0	-Os
 func_002e8950	-Os
 func_002e8a10	-Os
 func_00140ca8	-Os
+func_0033bfc0	-Os
+func_0024e860	-Os
+func_00245e3c	-Os
+func_002e5478	-O2 -G0
+func_00260728	-Os
