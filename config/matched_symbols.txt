@@ -5027,3 +5027,11 @@ func_0025ae68    # manual_match_be
 func_0025d2fc    # manual_match_be
 func_00287ea8    # manual_match_be
 func_0032c730    # manual_match_be
+func_002f8fd0    # ghidra_draft manual
+func_002ef5b8    # ghidra_draft manual
+func_0025a170      # manual_match_bg
+func_0025dc14      # manual_match_bg
+func_0025e448      # manual_match_bg
+func_003071a8      # manual_match_bg
+func_00109dc8      # manual_match_bg
+func_001ec118      # manual_match_bg

@@ -935,3 +935,6 @@ func_00333bb8	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2，objdiff 100% 段
 func_00305670	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2，objdiff 100% 段干净
 func_002fb000	cri	CRI 段（ee-gcc 2.96），默认 -O2，objdiff 100% 段干净、重定位一致
 func_0032c730	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2，objdiff 100% 段干净
+func_002f8fd0	cri	条件尾调用对；仅 CRI ee-gcc 2.96 默认 -O2 下 100% 匹配
+func_002ef5b8	cri	回调注册链；仅 CRI ee-gcc 2.96 默认 -O2 下 100% 匹配
+func_003071a8	cri	CRI 中间件（ee-gcc 2.96）；-Os，objdiff 100% 段干净
