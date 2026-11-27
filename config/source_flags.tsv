@@ -2758,3 +2758,4 @@ func_001e3144	-O1
 func_001e34a0	-O1
 func_0021e028	-O1
 func_0023d424	-fno-schedule-insns
+func_00109f24	-Os

@@ -5065,3 +5065,5 @@ func_0030c758    # manual_match_br
 func_001a1520    # hand_c manual
 func_0023d424    # hand_c manual -fno-schedule-insns
 func_0035dc88    # hand_c manual
+func_0025bd04    # ghidra_draft manual
+func_00109f24    # hand_c manual -Os
