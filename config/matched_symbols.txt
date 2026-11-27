@@ -5073,3 +5073,7 @@ func_0019fad4    # hand_c manual -Os
 func_00185c2c    # hand_c manual -Os
 func_00283734    # hand_c manual 默认参数
 func_001f52fc    # hand_c manual -O1
+func_002f8618    # hand_c manual 默认参数
+func_00197180    # hand_c manual 默认参数
+func_0036b1f0    # hand_c manual 默认参数
+func_0025b32c    # hand_c manual -Os -G0

@@ -2764,3 +2764,4 @@ func_0021fe20	-O1
 func_0019fad4	-Os
 func_00185c2c	-Os
 func_001f52fc	-O1
+func_0025b32c	-Os -G0
