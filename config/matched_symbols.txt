@@ -5040,3 +5040,8 @@ func_0010b8b4      # manual_match_bh
 func_00147ce8      # manual_match_bh
 func_0014b054      # manual_match_bh
 func_0026f574      # manual_match_bi
+func_0013da64    # manual_match_bj
+func_0030ede0    # manual_match_bj
+func_0024011c      # manual_match_bk
+func_00242534      # manual_match_bk
+func_003352b0      # manual_match_bk
