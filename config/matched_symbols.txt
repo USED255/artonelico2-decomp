@@ -5061,3 +5061,7 @@ func_0021e028    # manual_match_bo
 func_00303aa0    # manual_match_bp
 func_00303c28    # manual_match_bp
 func_0030c828    # manual_match_bq
+func_0030c758    # manual_match_br
+func_001a1520    # hand_c manual
+func_0023d424    # hand_c manual -fno-schedule-insns
+func_0035dc88    # hand_c manual

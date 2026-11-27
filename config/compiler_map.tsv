@@ -951,3 +951,4 @@ func_002efb30	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（-fno-optimize-sibling-
 func_00303aa0	cri	CRI 段（ee-gcc 2.96 默认 -O2）；非对齐 0x40 字节拷贝，objdiff 100% 段干净
 func_00303c28	cri	CRI 段（ee-gcc 2.96 默认 -O2）；303aa0 同码孪生（源 +0x80），objdiff 100% 段干净
 func_0030c828	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（默认参数）
+func_0030c758	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（默认参数）
