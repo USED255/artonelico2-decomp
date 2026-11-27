@@ -5045,3 +5045,9 @@ func_0030ede0    # manual_match_bj
 func_0024011c      # manual_match_bk
 func_00242534      # manual_match_bk
 func_003352b0      # manual_match_bk
+func_002fa300    # ghidra_draft manual
+func_0025f7e4    # ghidra_draft manual
+func_0021d704    # manual_match_bm
+func_00287094    # manual_match_bm
+func_002ee458    # manual_match_bm
+func_002ef648    # manual_match_bm
