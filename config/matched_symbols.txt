@@ -5077,3 +5077,7 @@ func_002f8618    # hand_c manual 默认参数
 func_00197180    # hand_c manual 默认参数
 func_0036b1f0    # hand_c manual 默认参数
 func_0025b32c    # hand_c manual -Os -G0
+func_002099b4    # ghidra_draft manual
+func_0022f394    # ghidra_draft manual
+func_001e80ec    # ghidra_draft manual
+func_0023b80c    # hand_c manual 默认参数
