@@ -2693,3 +2693,6 @@ func_002de7a0	-G0
 func_002e1068	-Os
 func_00313df8	-Os -G0
 func_00237800	-Os
+baseelf_53	-O1
+func_0029b624	-Os
+func_00275658	-Os
