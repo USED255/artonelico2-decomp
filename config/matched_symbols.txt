@@ -4850,3 +4850,6 @@ LibcStdlib_34    # ghidra_draft manual
 func_0019cfc0    # ghidra_draft manual
 func_003697d8    # ghidra_draft manual
 func_0016d61c    # ghidra_draft manual
+func_002a1f78    # ghidra_draft manual
+func_00104f40    # ghidra_draft manual
+func_00104fa0    # ghidra_draft manual
