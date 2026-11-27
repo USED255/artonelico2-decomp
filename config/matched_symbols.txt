@@ -5081,3 +5081,5 @@ func_002099b4    # ghidra_draft manual
 func_0022f394    # ghidra_draft manual
 func_001e80ec    # ghidra_draft manual
 func_0023b80c    # hand_c manual 默认参数
+func_001f90d4    # ghidra_draft manual
+func_0025f0d0    # ghidra_draft manual
