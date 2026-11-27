@@ -4888,3 +4888,6 @@ func_00221594    # ghidra_draft manual
 func_0015f4d4    # ghidra_draft manual
 func_00272c6c    # ghidra_draft manual
 func_00324790    # ghidra_draft manual
+func_001422cc    # ghidra_draft manual
+func_0031a7b8    # ghidra_draft manual
+func_0032e168    # ghidra_draft manual
