@@ -4952,3 +4952,6 @@ baseelf_23    # manual_match_ae
 func_0021dad8    # manual_match_ae
 func_00312718    # manual_match_af
 func_001efdfc    # manual_match_ag
+func_00313c20    # manual_match_ah
+func_00332ce0    # manual_match_ah
+func_001fd60c    # manual_match_ai

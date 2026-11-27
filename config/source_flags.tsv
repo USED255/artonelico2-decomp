@@ -2700,3 +2700,5 @@ func_0032f588	-Os
 baseelf_23	-O1
 func_0021dad8	-O1
 func_001efdfc	-O1
+func_00332ce0	-Os -G0
+func_001fd60c	-O1 -G0
