@@ -5058,3 +5058,6 @@ func_002efb30    # manual_match_bo
 func_001e3144    # manual_match_bo
 func_001e34a0    # manual_match_bo
 func_0021e028    # manual_match_bo
+func_00303aa0    # manual_match_bp
+func_00303c28    # manual_match_bp
+func_0030c828    # manual_match_bq

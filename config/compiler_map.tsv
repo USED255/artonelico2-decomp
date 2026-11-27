@@ -948,3 +948,6 @@ func_003426c8	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（register asm 寄存器
 func_0031e1c8	cri	CRI 段；ee-gcc 2.96 下 100% 匹配
 func_00339db8	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（-G0 -fno-optimize-sibling-calls）
 func_002efb30	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（-fno-optimize-sibling-calls）
+func_00303aa0	cri	CRI 段（ee-gcc 2.96 默认 -O2）；非对齐 0x40 字节拷贝，objdiff 100% 段干净
+func_00303c28	cri	CRI 段（ee-gcc 2.96 默认 -O2）；303aa0 同码孪生（源 +0x80），objdiff 100% 段干净
+func_0030c828	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（默认参数）
