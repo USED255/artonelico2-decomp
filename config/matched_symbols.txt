@@ -5051,3 +5051,10 @@ func_0021d704    # manual_match_bm
 func_00287094    # manual_match_bm
 func_002ee458    # manual_match_bm
 func_002ef648    # manual_match_bm
+func_003426c8    # manual_match_bo
+func_0031e1c8    # manual_match_bo
+func_00339db8    # manual_match_bo
+func_002efb30    # manual_match_bo
+func_001e3144    # manual_match_bo
+func_001e34a0    # manual_match_bo
+func_0021e028    # manual_match_bo

@@ -944,3 +944,7 @@ func_003352b0	cri	CRI 中间件（ee-gcc 2.96）；仅 cri 下 100% 匹配
 func_002fa300	cri	CRI 编译单元；仅 ee-gcc 2.96 下 100% 匹配
 func_002ee458	cri	CRI 三段门控 + 三连调用（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
 func_002ef648	cri	CRI 回调注册表初始化链（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
+func_003426c8	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（register asm 寄存器分配）
+func_0031e1c8	cri	CRI 段；ee-gcc 2.96 下 100% 匹配
+func_00339db8	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（-G0 -fno-optimize-sibling-calls）
+func_002efb30	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（-fno-optimize-sibling-calls）

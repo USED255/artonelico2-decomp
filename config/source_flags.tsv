@@ -2752,3 +2752,8 @@ func_0014b054	-Os
 func_0013da64	-Os
 func_0021d704	-O1
 func_002ee458	-O2 -G0
+func_00339db8	-G0 -fno-optimize-sibling-calls
+func_002efb30	-fno-optimize-sibling-calls
+func_001e3144	-O1
+func_001e34a0	-O1
+func_0021e028	-O1
