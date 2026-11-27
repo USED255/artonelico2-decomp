@@ -4950,3 +4950,5 @@ func_002f7870    # ghidra_draft manual
 func_0032f588    # manual_match_ae
 baseelf_23    # manual_match_ae
 func_0021dad8    # manual_match_ae
+func_00312718    # manual_match_af
+func_001efdfc    # manual_match_ag
