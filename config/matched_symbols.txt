@@ -5016,3 +5016,14 @@ func_0014e3f0    # manual_match_bc
 func_00361978    # manual_match_bc
 LibgccCommon_57    # manual_match_bc
 func_001e2cc4    # manual_match_bc
+func_002fb000    # manual_match_bd
+func_001615e0    # manual_match_bd
+func_00132e70    # manual_match_be
+func_0025765c    # manual_match_be
+func_00258f04    # manual_match_be
+func_00259424    # manual_match_be
+func_0025989c    # manual_match_be
+func_0025ae68    # manual_match_be
+func_0025d2fc    # manual_match_be
+func_00287ea8    # manual_match_be
+func_0032c730    # manual_match_be

@@ -933,3 +933,5 @@ func_002e3368	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2 加 -G0/-fno-optim
 func_002e4618	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2，objdiff 100% 段干净
 func_00333bb8	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2，objdiff 100% 段干净
 func_00305670	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2，objdiff 100% 段干净
+func_002fb000	cri	CRI 段（ee-gcc 2.96），默认 -O2，objdiff 100% 段干净、重定位一致
+func_0032c730	cri	CRI 中间件（ee-gcc 2.96）；默认 -O2，objdiff 100% 段干净

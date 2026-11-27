@@ -2734,3 +2734,10 @@ func_0021d648	-O1
 func_00260670	-Os
 func_002e3368	-G0 -fno-optimize-sibling-calls
 func_001e2cc4	-O1
+func_0025765c	-Os
+func_00258f04	-Os
+func_00259424	-Os
+func_0025989c	-Os
+func_0025ae68	-Os
+func_0025d2fc	-Os
+func_00287ea8	-Os
