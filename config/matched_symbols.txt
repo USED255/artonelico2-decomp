@@ -4969,3 +4969,9 @@ func_00203360    # manual_match_al
 func_00246c94    # manual_match_am
 func_00246d08    # manual_match_am
 func_00109e7c    # manual_match_am
+func_002ef700    # manual_match_an
+func_0018fc28    # manual_match_an
+func_00266670    # manual_match_an
+func_00155b70    # manual_match_an
+func_00147024    # manual_match_ao
+func_0023585c    # manual_match_ao

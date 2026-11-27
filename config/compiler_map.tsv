@@ -916,3 +916,4 @@ func_00307238	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器 -Os 下 100
 func_003125f0	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器 -Os 下 100% 匹配
 func_0031f3a8	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器 -Os 下 100% 匹配
 func_00203360	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器 -O1 下 100% 匹配
+func_002ef700	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
