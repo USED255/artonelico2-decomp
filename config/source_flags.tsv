@@ -2859,3 +2859,9 @@ func_002f0488	-O2
 func_001ed884	-O1
 func_0030feb0	-O2
 func_00313f38	-O2
+func_00322aa8	-O2
+func_002576f0	-Os
+func_001e5ae4	-O1
+func_001b44e4	-Os
+func_001e378c	-O1
+func_001e38a0	-O1
