@@ -2792,3 +2792,10 @@ func_003131f0	-O2 -G0
 func_00313220	-O2 -G0
 func_003132a0	-O2 -G0
 func_00313460	-O2 -G0
+func_002de570	-O2 -G0
+func_00319838	-O2 -G0
+func_00304cf8	-Os
+func_00151ac8	-Os
+func_001a8de4	-Os
+func_001ccfb0	-Os
+func_002e6a18	-Os

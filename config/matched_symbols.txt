@@ -5108,3 +5108,15 @@ func_003131f0    # hand_c manual nt -O2 -G0
 func_00313220    # hand_c manual nt -O2 -G0
 func_003132a0    # hand_c manual nt -O2 -G0
 func_00313460    # hand_c manual nt -O2 -G0
+func_002de570    # hand_c manual nt2 -O2 -G0 (near-twin func_00334640)
+func_00319838    # hand_c manual nt2 -O2 -G0 (near-twin func_00334640)
+func_00304cf8    # hand_c manual nt2 -Os (near-twin func_003196b0)
+func_00151ac8    # hand_c manual nt2 -Os (near-twin func_00180ad4)
+func_0018e818    # hand_c manual nt2 -O2 (near-twin func_0018e794)
+func_0018e988    # hand_c manual nt2 -O2 (near-twin func_0018e794)
+func_0018eb1c    # hand_c manual nt2 -O2 (near-twin func_0018e794)
+func_001a8de4    # hand_c manual nt2 -Os (near-twin func_00180ad4)
+func_001ccfb0    # hand_c manual nt2 -Os (near-twin func_00180ad4)
+func_0032c658    # hand_c manual nt2 -O2 (near-twin func_0032c730)
+LibgccCommon_43    # hand_c manual nt2 -O2 (near-twin LibgccCommon_57)
+func_002e6a18    # hand_c manual nt2 -Os (near-twin func_00319630)
