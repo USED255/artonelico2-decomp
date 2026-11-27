@@ -2690,3 +2690,6 @@ func_0027e86c	-Os
 func_0029e0d8	-Os
 func_002a2df4	-Os
 func_002de7a0	-G0
+func_002e1068	-Os
+func_00313df8	-Os -G0
+func_00237800	-Os
