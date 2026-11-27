@@ -5087,3 +5087,6 @@ func_0028bedc    # ghidra_draft manual
 func_002ef460    # ghidra_draft manual
 func_0022926c    # ghidra_draft manual
 func_0016d35c    # hand_c manual -Os
+func_00270130    # hand_c manual -Os
+func_00284388    # hand_c manual -Os
+func_00230278    # hand_c manual -O1

@@ -2772,3 +2772,6 @@ func_001f90d4	-O1
 func_0025f0d0	-Os
 func_0022926c	-O1
 func_0016d35c	-Os
+func_00270130	-Os
+func_00284388	-Os
+func_00230278	-O1
