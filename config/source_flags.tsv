@@ -2718,3 +2718,7 @@ func_001068c8	-Os
 func_00314318	-fno-schedule-insns
 func_002e0c48	-G0
 func_00312198	-G0
+func_00288580	-Os
+func_0027e018	-Os
+func_0027e518	-Os
+func_001b4384	-Os
