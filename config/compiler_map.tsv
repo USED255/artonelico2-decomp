@@ -953,3 +953,4 @@ func_00303c28	cri	CRI 段（ee-gcc 2.96 默认 -O2）；303aa0 同码孪生（�
 func_0030c828	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（默认参数）
 func_0030c758	cri	CRI 段；ee-gcc 2.96 下 100% 匹配（默认参数）
 func_002f8618	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
+func_002ef460	cri	CRI 段；仅 ee-gcc 2.96 下 100% 匹配
