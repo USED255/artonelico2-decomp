@@ -1052,3 +1052,5 @@ func_00323da8	cri	match-6000-nt20: store-order permutation of the two field writ
 func_002a79b8	cri	match-6000-nt20: per-source -G0 absolute addressing (technique #54)
 func_0033e070	cri	match-6000-nt20: per-source -G0 absolute addressing (technique #54)
 func_00334430	cri	match-6000-nt20: local literal hoist + -G0 fixes register assignment order (technique #26)
+func_0011f0c4	game	match-6000-nt21: exact-skeleton mine + struct member offset + store-order barriers, objdiff 100% section-clean
+func_0011f03c	game	match-6000-nt21: exact-skeleton mine + struct member offset + store-order barriers, objdiff 100% section-clean

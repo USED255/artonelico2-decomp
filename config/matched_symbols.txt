@@ -5238,3 +5238,5 @@ func_00323da8
 func_002a79b8
 func_0033e070
 func_00334430
+func_0011f0c4    # nt21 exact-skeleton mine + struct offset + store-order barriers, 100% objdiff
+func_0011f03c    # nt21 exact-skeleton mine + struct offset + store-order barriers, 100% objdiff
