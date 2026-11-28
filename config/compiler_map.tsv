@@ -1147,3 +1147,6 @@ func_002ed310	cri	match-6000-nt35: CRI -O2 buffered double-output forwarder, clo
 func_002e4728	cri	match-6000-nt35: CRI -O2 guarded error/success wrapper, clone of func_002e5cf0 with an xor/sltu error tag
 func_002b1ac8	cri	nt38: CRI -O2 exact for pure float lerp (game contracts into MMI mula/madd)
 func_002e1e48	cri	nt38: recovered genuine-C forwarder, CRI -O2 exact (game 99.44 regalloc)
+func_00312df8	cri	nt39: CRI -O2 loop forwarder (stride 0x18), clone of func_002fc590
+func_002f7f40	cri	nt39: CRI -O2 negative-clamp increment returning old value
+func_002b3898	cri	nt39: CRI -O2 register-pinned multiply-add (v1 constant, v0 product)

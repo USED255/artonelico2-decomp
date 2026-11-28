@@ -5388,3 +5388,8 @@ func_0027afb8  # manual-match nt38 (game -O2, int-mask 64-bit bit clear, C-only)
 func_0029ad78  # manual-match nt38 (game -fno-schedule-insns, 1LL<<48, C-only)
 func_00279528  # manual-match nt38 (game -O2, pinned index pointer + product-first addu, C-only)
 func_0018f130  # manual-match nt38 (game -O2, table byte store + addu operand order, C-only)
+
+# match-6000-nt39: 3 verified manual real-C matches (5370 -> 5373 unique)
+func_00312df8  # manual-match nt39 (cri -O2, loop forwarder stride 0x18, C-only)
+func_002f7f40  # manual-match nt39 (cri -O2, increment with negative clamp, C-only)
+func_002b3898  # manual-match nt39 (cri -O2, register-pinned mult/add, C-only)
