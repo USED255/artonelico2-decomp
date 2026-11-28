@@ -2919,3 +2919,18 @@ func_002f2a38	-O2 -G0
 func_002f3ae0	-O2
 func_002f7f58	-O2
 func_0019f4bc	-O2
+func_002655b4	-Os
+func_002995bc	-Os
+func_001d8ba0	-Os
+func_001b5b2c	-Os -G0
+func_001ddf2c	-Os -G0
+func_002556cc	-Os
+func_00240038	-Os
+func_00255488	-Os
+func_00112bd0	-Os
+func_00238a0c	-Os
+func_002e8730	-O2
+func_0013354c	-Os
+func_00250518	-Os
+func_0023e194	-Os
+func_002e8c08	-O2

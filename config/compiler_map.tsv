@@ -1079,3 +1079,18 @@ func_002f2a38	cri	match-6000-nt23: VEIN-B register pin (register int local asm("
 func_002f3ae0	cri	match-6000-nt23: VEIN-B register pin (register int local asm("v0"/"v1")) + default flags
 func_002f7f58	cri	match-6000-nt23: VEIN-B register pin (register int local asm("v0"/"v1")) + default flags
 func_0019f4bc	game	match-6000-nt24: register short pv asm("t6") + register short *p asm("t7") + volatile("") "+r"(p) barrier + weak .sdata globals
+func_002655b4	game	match-6000-nt25: m2c pointer-step 0x40->0x10 (s32 scale)
+func_002995bc	game	match-6000-nt25: m2c pointer-step 2->1 (s16 scale)
+func_001d8ba0	game	match-6000-nt25: m2c global cast (char *)&D_007A0A00 (byte scale)
+func_001b5b2c	game	match-6000-nt25: m2c pointer-step 4->1 (s32 scale)
+func_001ddf2c	game	match-6000-nt25: swap two s16 field stores (0x0E/0x0C order)
+func_002556cc	game	match-6000-nt25: m2c f32 pointer-steps 0x10->4 and 4->1
+func_00240038	game	match-6000-nt25: m2c char-cast D_007E6148 + t6 barrier on field base
+func_00255488	game	match-6000-nt25: m2c char-cast D_007F3F50 + volatile("") barrier on field base
+func_00112bd0	game	match-6000-nt25: m2c index 4->1 + pointer-step 0xC->3
+func_00238a0c	game	match-6000-nt25: m2c s16-step 2->1 + index 0xC->3 + char-cast D_007DC3E8
+func_002e8730	game	match-6000-nt25: ABI shift: dummy leading s32 param moves arg1 a0->a1
+func_0013354c	game	match-6000-nt25: ABI shift: dummy leading s32 param shifts both pointer args
+func_00250518	game	match-6000-nt25: swap two consecutive field-store statements
+func_0023e194	game	match-6000-nt25: ABI shift: dummy leading s16 param
+func_002e8c08	cri	match-6000-nt25: CRI ee-gcc2.96 re-score of original m2c draft (game 99.116%)
