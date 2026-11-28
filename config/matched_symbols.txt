@@ -5403,3 +5403,8 @@ func_0032f980  # manual-match nt41 (cri -O2, pin two 1-literals + store-order ba
 func_0027cc94  # manual-match nt41 (cri -O2, pin t7 halfword + double-mask barrier, C-only)
 func_0026b344  # manual-match nt41 (cri -O1, pin four constants + full store-order barriers, C-only)
 baseelf_169    # manual-match nt41 (cri -O2, pin counter/increment/offset/base + operand order, C-only)
+
+# match-6000-nt42: verified manual real-C matches
+func_001376d8  # manual-match nt42 (game -O2, pin-all-constants MMIO + nop delay-slot barrier, C-only)
+func_00193a60  # manual-match nt42 (game -O1, +r barrier locks sll-before-sh scheduling, C-only)
+func_002e6990  # manual-match nt42 (game -O1, pin v1/v0/a0 + barriers prevent xor/sltiu fold, C-only)
