@@ -1142,3 +1142,6 @@ func_001a57b4	game	nt31: float getter cloned from func_001936e8 (t7 pin + volati
 func_00177680	game	nt31: frameless float store to gp_rel global (weak .sdata def)
 func_001576a8	game	nt31: three float global stores via struct offsets (keeps %lo in first swc1)
 func_0028fd24	game	nt31: frameless short/float struct stores with int params (no sll/sra), pad 0x70
+func_002fc590	cri	match-6000-nt35: CRI -O2 loop forwarder, local copy of the count keeps both parameter saves after the guard branch
+func_002ed310	cri	match-6000-nt35: CRI -O2 buffered double-output forwarder, clone of func_002ed2a0 with the two out fields swapped
+func_002e4728	cri	match-6000-nt35: CRI -O2 guarded error/success wrapper, clone of func_002e5cf0 with an xor/sltu error tag

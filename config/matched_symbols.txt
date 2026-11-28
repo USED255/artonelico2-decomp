@@ -5359,3 +5359,11 @@ func_0029ed9c    # shape_library manual nt34
 func_001a5148    # shape_library manual nt34
 func_001a5180    # shape_library manual nt34
 func_001a51b8    # shape_library manual nt34
+func_001128c0  # manual-match nt35 (game -Os, C-only)
+func_00112888  # manual-match nt35 (game -Os, C-only)
+func_00293218  # manual-match nt35 (game -Os, C-only)
+baseelf_57  # manual-match nt35 (game -Os, C-only)
+func_00229c5c  # manual-match nt35 (game -Os, C-only)
+func_002fc590  # manual-match nt35 (cri -O2, C-only)
+func_002ed310  # manual-match nt35 (cri -O2, C-only)
+func_002e4728  # manual-match nt35 (cri -O2, C-only)
