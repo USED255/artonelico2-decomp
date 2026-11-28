@@ -5328,3 +5328,13 @@ func_001a57b4    # shape_library manual nt31
 func_00177680    # shape_library manual nt31
 func_001576a8    # shape_library manual nt31
 func_0028fd24    # shape_library manual nt31
+func_00247eb4    # shape_library manual nt32
+func_00192090    # shape_library manual nt32
+func_00247f84    # shape_library manual nt32
+func_001049f0    # shape_library manual nt32
+func_001b40d0    # shape_library manual nt32
+func_00147dc8    # shape_library manual nt32
+func_001b3d5c    # shape_library manual nt32
+func_0027e5d8    # shape_library manual nt32
+func_001b0a60    # shape_library manual nt32
+func_0026546c    # shape_library manual nt32
