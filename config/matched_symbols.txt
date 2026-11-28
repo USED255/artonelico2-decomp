@@ -5303,3 +5303,8 @@ func_00339b20    # m2c_draft manual nt26
 func_00224c34    # m2c_draft manual nt27
 func_0030eba8    # m2c_draft manual nt27
 func_002e0bc0    # m2c_draft manual nt27
+func_001936e8    # m2c_draft manual nt28
+func_001e2c58    # m2c_draft manual nt28
+func_001dda2c    # m2c_draft manual nt28
+func_00197284    # m2c_draft manual nt28
+func_00208e5c    # m2c_draft manual nt28
