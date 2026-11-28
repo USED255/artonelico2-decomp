@@ -3026,3 +3026,5 @@ func_00101e98	-Os
 func_00220814	-O1
 func_0010a86c	-Os
 func_00175b24	-Os
+LibmFloat_12	-Os
+func_00358da0	-O2

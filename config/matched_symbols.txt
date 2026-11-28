@@ -5374,3 +5374,7 @@ func_00101e98  # manual-match nt36 (game -Os/-O1, C-only)
 func_00220814  # manual-match nt36 (game -Os/-O1, C-only)
 func_0010a86c  # manual-match nt36 (game -Os/-O1, C-only)
 func_00175b24  # manual-match nt36 (game -Os/-O1, C-only)
+
+# match-6000-nt37: 2 verified manual real-C matches (5360 -> 5362 unique)
+LibmFloat_12  # manual-match nt37 (game -Os, C-only)
+func_00358da0  # manual-match nt37 (game -O2, C-only)
