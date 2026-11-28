@@ -5408,3 +5408,7 @@ baseelf_169    # manual-match nt41 (cri -O2, pin counter/increment/offset/base +
 func_001376d8  # manual-match nt42 (game -O2, pin-all-constants MMIO + nop delay-slot barrier, C-only)
 func_00193a60  # manual-match nt42 (game -O1, +r barrier locks sll-before-sh scheduling, C-only)
 func_002e6990  # manual-match nt42 (game -O1, pin v1/v0/a0 + barriers prevent xor/sltiu fold, C-only)
+
+# match-6000-nt43: verified manual real-C matches
+func_00193d98  # manual-match nt43 (game -Os, swap two global store order so lui materialisation matches, C-only)
+func_0019f040  # manual-match nt43 (game -O2 -fno-schedule-insns, byte+halfword store order, C-only)
