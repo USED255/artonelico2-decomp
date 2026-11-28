@@ -1043,3 +1043,12 @@ func_0031a750	cri	match-6000-nt19: ghidra draft already 100%, objdiff section-cl
 func_00343b80	cri	match-6000-nt19: branch polarity movz fix, objdiff 100% section-clean
 func_002e3c78	cri	match-6000-nt19: absolute symbol address + -G0, objdiff 100% section-clean
 func_002f8a88	cri	match-6000-nt19: eekernel_74/72 call names, objdiff 100% section-clean
+func_00158a38	game	match-6000-nt20: callee alias FlushCache->eekernel_110 + global address materialization &D_009DCAB0
+func_002e17e8	cri	match-6000-nt20: flag variant: no instruction scheduling
+func_00322830	cri	match-6000-nt20: per-source -G0 absolute addressing (technique #54)
+func_002bf1b0	cri	match-6000-nt20: flag variant: -Os scheduling
+func_00342e70	cri	match-6000-nt20: flag variant: -Os scheduling
+func_00323da8	cri	match-6000-nt20: store-order permutation of the two field writes (technique #60)
+func_002a79b8	cri	match-6000-nt20: per-source -G0 absolute addressing (technique #54)
+func_0033e070	cri	match-6000-nt20: per-source -G0 absolute addressing (technique #54)
+func_00334430	cri	match-6000-nt20: local literal hoist + -G0 fixes register assignment order (technique #26)

@@ -2885,3 +2885,12 @@ func_0031a750	-O2
 func_00343b80	-O2
 func_002e3c78	-O2 -G0
 func_002f8a88	-O2
+func_00158a38	-O2
+func_002e17e8	-fno-schedule-insns
+func_00322830	-G0
+func_002bf1b0	-Os
+func_00342e70	-Os
+func_00323da8	-O2
+func_002a79b8	-G0
+func_0033e070	-G0
+func_00334430	-G0

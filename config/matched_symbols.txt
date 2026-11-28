@@ -5229,3 +5229,12 @@ func_0031a750    # nt19 ghidra draft 100%
 func_00343b80    # nt19 movz polarity, 100% objdiff
 func_002e3c78    # nt19 -G0 absolute, 100% objdiff
 func_002f8a88    # nt19 call-name fix, 100% objdiff
+func_00158a38
+func_002e17e8
+func_00322830
+func_002bf1b0
+func_00342e70
+func_00323da8
+func_002a79b8
+func_0033e070
+func_00334430
