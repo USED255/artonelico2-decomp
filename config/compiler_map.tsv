@@ -1033,3 +1033,13 @@ baseelf_29	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt16，o
 baseelf_34	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt16，objdiff 100% section-clean
 func_0016d270	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt16，objdiff 100% section-clean
 func_002aab58	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配 nt18，objdiff 100% section-clean
+func_002f5288	cri	match-6000-nt19: blocked:schedule revival, store-order permutation, objdiff 100% section-clean
+func_00300148	cri	match-6000-nt19: ghidra draft already 100%, objdiff section-clean
+func_002fc1b0	cri	match-6000-nt19: store-order permutation, objdiff 100% section-clean
+func_002ff948	cri	match-6000-nt19: zero-store order swap, objdiff 100% section-clean
+func_002e2b20	cri	match-6000-nt19: ghidra draft already 100%, objdiff section-clean
+func_003000a8	cri	match-6000-nt19: ghidra draft already 100%, objdiff section-clean
+func_0031a750	cri	match-6000-nt19: ghidra draft already 100%, objdiff section-clean
+func_00343b80	cri	match-6000-nt19: branch polarity movz fix, objdiff 100% section-clean
+func_002e3c78	cri	match-6000-nt19: absolute symbol address + -G0, objdiff 100% section-clean
+func_002f8a88	cri	match-6000-nt19: eekernel_74/72 call names, objdiff 100% section-clean

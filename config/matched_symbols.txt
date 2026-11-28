@@ -5219,3 +5219,13 @@ func_001d710c    # hand_c manual nt17 game -O2 (near-twin nt17 0.750; twin func_
 func_001d7130    # hand_c manual nt17 game -O2 (sibling of func_001d710c, same adapted template)
 func_001eb648    # hand_c manual nt18 game -O1 (near-twin nt18 0.759; twin func_00255798)
 func_002aab58    # hand_c manual nt18 cri -O2 (near-twin nt18 0.750; twin func_0013f618; store order a/b/c/d/f)
+func_002f5288    # nt19 blocked:schedule revival, 100% objdiff
+func_00300148    # nt19 ghidra draft 100%
+func_002fc1b0    # nt19 store-order, 100% objdiff
+func_002ff948    # nt19 store-order, 100% objdiff
+func_002e2b20    # nt19 ghidra draft 100%
+func_003000a8    # nt19 ghidra draft 100%
+func_0031a750    # nt19 ghidra draft 100%
+func_00343b80    # nt19 movz polarity, 100% objdiff
+func_002e3c78    # nt19 -G0 absolute, 100% objdiff
+func_002f8a88    # nt19 call-name fix, 100% objdiff

@@ -2875,3 +2875,13 @@ baseelf_34	-O1 -fno-schedule-insns
 func_0016d270	-O2 -G0 -fno-schedule-insns
 func_001eb648	-O1
 func_002aab58	-O2
+func_002f5288	-O2
+func_00300148	-O2
+func_002fc1b0	-O2
+func_002ff948	-O2
+func_002e2b20	-O2
+func_003000a8	-O2
+func_0031a750	-O2
+func_00343b80	-O2
+func_002e3c78	-O2 -G0
+func_002f8a88	-O2
