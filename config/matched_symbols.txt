@@ -5417,3 +5417,6 @@ func_0019f040  # manual-match nt43 (game -O2 -fno-schedule-insns, byte+halfword 
 func_002b37d8  # manual-match nt44 (game -Os, pinned load/return + 3 volatile barriers -> movn, C-only)
 func_002ffc28  # manual-match nt44 (game -Os, 6 register pins + 7 volatile barriers -> exact interleaving, C-only)
 func_0014fc70  # manual-match nt44 (game -Os, struct-member offset + early-return movz shape, C-only)
+
+# match-6000-nt45: verified manual real-C matches
+func_002eb988  # manual-match nt45 (cri -O2, callback-constant pointer + tail call, C-only)
