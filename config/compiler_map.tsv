@@ -1114,3 +1114,6 @@ func_0032ed50	cri	match-6000-nt26: -            var_s1 += 4;; +            var_s
 func_003312b0	cri	match-6000-nt26: -    s32 var_s1;; +    register s32 var_s1 asm("s1");; +    var_s1 = 0x1F;; -    var_s1 = 0x1F;; -  
 func_00331310	cri	match-6000-nt26: -    s32 var_s1;; +    register s32 var_s1 asm("s1");; +    var_s1 = 0x1F;; -    var_s1 = 0x1F;; -  
 func_00339b20	cri	match-6000-nt26: 
+func_00224c34	game	match-6000-nt27: -    s16 var_t6;; +    register s16 var_t6 asm("t6");
+func_0030eba8	cri	match-6000-nt27: twin_miner exact-template literal transplant (template func_00313f38)
+func_002e0bc0	cri	match-6000-nt27: pointer decrement step 4->1 (NT26 A-gap: -= not handled)
