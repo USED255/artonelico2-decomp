@@ -2894,3 +2894,23 @@ func_00323da8	-O2
 func_002a79b8	-G0
 func_0033e070	-G0
 func_00334430	-G0
+func_0013cb94	-O2
+func_0031a708	-G0
+func_00320ad8	-Os -G0
+baseelf_82	-O1
+func_00340488	-G0
+func_003404f0	-G0
+LibgccCommon_60	-O2
+func_0027102c	-O2 -fno-schedule-insns
+func_00194b80	-O2
+func_00194bf8	-O2
+func_002ea918	-O2
+func_002fb100	-O2
+func_002fb140	-O2
+func_002e4060	-G0
+func_002e7b68	-G0
+func_00322d98	-G0
+func_0033ee80	-G0
+func_003423c0	-G0
+func_00343340	-G0
+func_0013deac	-O2 -fno-schedule-insns

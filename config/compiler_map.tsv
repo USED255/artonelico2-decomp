@@ -1054,3 +1054,23 @@ func_0033e070	cri	match-6000-nt20: per-source -G0 absolute addressing (technique
 func_00334430	cri	match-6000-nt20: local literal hoist + -G0 fixes register assignment order (technique #26)
 func_0011f0c4	game	match-6000-nt21: exact-skeleton mine + struct member offset + store-order barriers, objdiff 100% section-clean
 func_0011f03c	game	match-6000-nt21: exact-skeleton mine + struct member offset + store-order barriers, objdiff 100% section-clean
+func_0013cb94	game	match-6000-nt22: VEIN-B compile repair (function-pointer call cast) + literal 0x585544 replaced by &D_00585544 to restore R_MIPS_HI16/LO16 relocs
+func_0031a708	cri	match-6000-nt22: VEIN-B compile repair: self-prototype removal + function-pointer call cast; cri -G0 absolute addressing
+func_00320ad8	cri	match-6000-nt22: VEIN-B compile repair: function-pointer call casts for two globals; cri -Os -G0
+baseelf_82	game	match-6000-nt22: VEIN-B compile repair (self-prototype removal) + game -O1
+func_00340488	cri	match-6000-nt22: VEIN-B compile repair (code typedef -> function type, function-pointer call cast) + cri -G0
+func_003404f0	cri	match-6000-nt22: VEIN-B compile repair (code typedef -> function type, function-pointer call cast) + cri -G0
+LibgccCommon_60	game	match-6000-nt22: VEIN-B compile repair (self-prototype removal) restores base -O2 match
+func_0027102c	game	match-6000-nt22: VEIN-A full flag matrix: 9-field struct init needs -fno-schedule-insns to keep target store order
+func_00194b80	game	match-6000-nt22: VEIN-B compile repair: code typedef -> function type enables indirect call through (code **) callback
+func_00194bf8	game	match-6000-nt22: VEIN-B compile repair: code typedef -> function type enables indirect call through (code **) callback
+func_002ea918	cri	match-6000-nt22: VEIN-B compile repair (code typedef -> function type / call-pointer cast) restores cri -O2 match
+func_002fb100	cri	match-6000-nt22: VEIN-B compile repair: code typedef -> function type fixes indirect callback call through (code **)
+func_002fb140	cri	match-6000-nt22: VEIN-B compile repair: code typedef -> function type fixes indirect callback call through (code **)
+func_002e4060	cri	match-6000-nt22: VEIN-C reloc repair: three literal 0x00A22C40/0x00A26C40 addresses replaced by &D_x; cri -G0 absolute addressing
+func_002e7b68	cri	match-6000-nt22: VEIN-C reloc repair: literal 0x009D0400 replaced by &D_009D0400; cri -G0 absolute addressing
+func_00322d98	cri	match-6000-nt22: VEIN-C reloc repair: literal 0x009D2DF8 replaced by &D_009D2DF8; cri -G0
+func_0033ee80	cri	match-6000-nt22: VEIN-C reloc repair: 5 literal buffer addresses replaced by &D_x; cri -G0
+func_003423c0	cri	match-6000-nt22: VEIN-C reloc repair: 4 literal memset addresses replaced by &D_x; cri -G0
+func_00343340	cri	match-6000-nt22: VEIN-C reloc repair: literal 0x009D7440 replaced by &D_009D7440; cri -G0
+func_0013deac	game	match-6000-nt22: VEIN-A full flag matrix: 16-field struct init needs -fno-schedule-insns to keep target store order

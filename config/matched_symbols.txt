@@ -5240,3 +5240,23 @@ func_0033e070
 func_00334430
 func_0011f0c4    # nt21 exact-skeleton mine + struct offset + store-order barriers, 100% objdiff
 func_0011f03c    # nt21 exact-skeleton mine + struct offset + store-order barriers, 100% objdiff
+func_0013cb94    # ghidra_draft manual nt22
+func_0031a708    # ghidra_draft manual nt22
+func_00320ad8    # ghidra_draft manual nt22
+baseelf_82    # ghidra_draft manual nt22
+func_00340488    # ghidra_draft manual nt22
+func_003404f0    # ghidra_draft manual nt22
+LibgccCommon_60    # ghidra_draft manual nt22
+func_0027102c    # ghidra_draft manual nt22
+func_00194b80    # ghidra_draft manual nt22
+func_00194bf8    # ghidra_draft manual nt22
+func_002ea918    # ghidra_draft manual nt22
+func_002fb100    # ghidra_draft manual nt22
+func_002fb140    # ghidra_draft manual nt22
+func_002e4060    # ghidra_draft manual nt22
+func_002e7b68    # ghidra_draft manual nt22
+func_00322d98    # ghidra_draft manual nt22
+func_0033ee80    # ghidra_draft manual nt22
+func_003423c0    # ghidra_draft manual nt22
+func_00343340    # ghidra_draft manual nt22
+func_0013deac    # ghidra_draft manual nt22
