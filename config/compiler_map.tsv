@@ -1078,3 +1078,4 @@ func_002e4c70	cri	match-6000-nt23: VEIN-B register pin (register int local asm("
 func_002f2a38	cri	match-6000-nt23: VEIN-B register pin (register int local asm("v0"/"v1")) + -O2 -G0 flags
 func_002f3ae0	cri	match-6000-nt23: VEIN-B register pin (register int local asm("v0"/"v1")) + default flags
 func_002f7f58	cri	match-6000-nt23: VEIN-B register pin (register int local asm("v0"/"v1")) + default flags
+func_0019f4bc	game	match-6000-nt24: register short pv asm("t6") + register short *p asm("t7") + volatile("") "+r"(p) barrier + weak .sdata globals

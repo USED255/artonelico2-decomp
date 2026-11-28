@@ -5264,3 +5264,4 @@ func_002e4c70    # ghidra_draft manual nt23
 func_002f2a38    # ghidra_draft manual nt23
 func_002f3ae0    # ghidra_draft manual nt23
 func_002f7f58    # ghidra_draft manual nt23
+func_0019f4bc    # ghidra_draft manual nt24
