@@ -3028,3 +3028,11 @@ func_0010a86c	-Os
 func_00175b24	-Os
 LibmFloat_12	-Os
 func_00358da0	-O2
+func_002b1ac8	-O2
+func_001919bc	-O2
+func_0014b2c4	-Os
+func_002e1e48	-O2
+func_0027afb8	-O2
+func_0029ad78	-fno-schedule-insns
+func_00279528	-O2
+func_0018f130	-O2
