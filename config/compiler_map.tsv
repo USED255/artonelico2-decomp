@@ -1150,3 +1150,5 @@ func_002e1e48	cri	nt38: recovered genuine-C forwarder, CRI -O2 exact (game 99.44
 func_00312df8	cri	nt39: CRI -O2 loop forwarder (stride 0x18), clone of func_002fc590
 func_002f7f40	cri	nt39: CRI -O2 negative-clamp increment returning old value
 func_002b3898	cri	nt39: CRI -O2 register-pinned multiply-add (v1 constant, v0 product)
+func_002fc570	cri	nt40: CRI -O2 struct init, two constants pinned to a1/v0 force the p+4 base into v1
+func_00313040	cri	nt40: CRI -O2 mixed int/byte/short init, all five constants pinned + base declaration order

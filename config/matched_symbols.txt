@@ -5393,3 +5393,7 @@ func_0018f130  # manual-match nt38 (game -O2, table byte store + addu operand or
 func_00312df8  # manual-match nt39 (cri -O2, loop forwarder stride 0x18, C-only)
 func_002f7f40  # manual-match nt39 (cri -O2, increment with negative clamp, C-only)
 func_002b3898  # manual-match nt39 (cri -O2, register-pinned mult/add, C-only)
+
+# match-6000-nt40: 2 verified manual real-C matches (5373 -> 5375 unique)
+func_002fc570  # manual-match nt40 (cri -O2, pin-both-constants struct init, C-only)
+func_00313040  # manual-match nt40 (cri -O2, pin-all-constants mixed field init, C-only)
