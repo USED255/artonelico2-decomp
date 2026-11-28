@@ -2934,3 +2934,23 @@ func_0013354c	-Os
 func_00250518	-Os
 func_0023e194	-Os
 func_002e8c08	-O2
+func_0012f39c	-Os
+func_0014e8d8	-Os -fno-optimize-sibling-calls
+func_00180588	-Os
+func_001924e8	-Os -fno-optimize-sibling-calls
+func_00238ac8	-Os
+func_0029db30	-Os
+func_002e86d8	-O2
+func_002e9758	-Os
+func_00300b30	-O2
+func_00300b90	-O2
+func_003261e8	-O2
+func_003274d0	-O2 -fno-schedule-insns
+func_0032bc58	-O2
+func_0032eb70	-O2
+func_0032ec50	-O2
+func_0032ecd0	-Os -G0
+func_0032ed50	-Os
+func_003312b0	-Os -G0 -fno-schedule-insns
+func_00331310	-Os -G0
+func_00339b20	-O2 -G0

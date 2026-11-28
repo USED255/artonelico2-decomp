@@ -1094,3 +1094,23 @@ func_0013354c	game	match-6000-nt25: ABI shift: dummy leading s32 param shifts bo
 func_00250518	game	match-6000-nt25: swap two consecutive field-store statements
 func_0023e194	game	match-6000-nt25: ABI shift: dummy leading s16 param
 func_002e8c08	cri	match-6000-nt25: CRI ee-gcc2.96 re-score of original m2c draft (game 99.116%)
+func_0012f39c	game	match-6000-nt26: -void func_0012f39c(s32 arg0, void *arg2) {; +void func_0012f39c(s32 arg0, s16 dummy0, void *arg2) {
+func_0014e8d8	game	match-6000-nt26: -    temp_s1 = (arg0 * 0x28) + &D_009E5340;; +    temp_s1 = (arg0 * 0xa) + &D_009E5340;; +        M2
+func_00180588	game	match-6000-nt26: -            temp_t7 = temp_t6 + &D_009E5410;; +            temp_t7 = temp_t6 + (char *)&D_009E5410;
+func_001924e8	game	match-6000-nt26: -s32 func_001924e8(u32 arg2) {; +s32 func_001924e8(s32 dummy0, s16 dummy1, u32 arg2) {; +           
+func_00238ac8	game	match-6000-nt26: -    s16 *var_s0;; +    register s16 *var_s0 asm("s0");; -    s32 var_s1;; +    register s32 var_s1 
+func_0029db30	game	match-6000-nt26: -void func_0029db30(void *arg1) {; +void func_0029db30(s32 dummy0, void *arg1) {; -        temp_t3 =
+func_002e86d8	cri	match-6000-nt26: -s32 func_002e86d8(M2C_UNK arg1, M2C_UNK arg2) {; +s32 func_002e86d8(s32 dummy0, M2C_UNK arg1, M2C_U
+func_002e9758	cri	match-6000-nt26: 
+func_00300b30	cri	match-6000-nt26: -            var_v1 += 4;; +            var_v1 += 1;
+func_00300b90	cri	match-6000-nt26: -            var_a0 += 4;; +            var_a0 += 1;
+func_003261e8	cri	match-6000-nt26: -    s32 temp_v0;; +    register s32 temp_v0 asm("v0");; +    M2C_FIELD(arg0, u32 *, 0x1C) = temp_v0
+func_003274d0	cri	match-6000-nt26: 
+func_0032bc58	cri	match-6000-nt26: +        M2C_FIELD(arg0, s16 *, 0x60) = -1;; -        M2C_FIELD(arg0, s16 *, 0x60) = -1;
+func_0032eb70	cri	match-6000-nt26: -            var_s0 += 4;; +            var_s0 += 1;
+func_0032ec50	cri	match-6000-nt26: -            var_s0 += 4;; +            var_s0 += 1;
+func_0032ecd0	cri	match-6000-nt26: -    s32 *var_s0;; +    register s32 * var_s0 asm("s0");; -    s32 temp_v0;; +    register s32 temp_
+func_0032ed50	cri	match-6000-nt26: -            var_s1 += 4;; +            var_s1 += 1;
+func_003312b0	cri	match-6000-nt26: -    s32 var_s1;; +    register s32 var_s1 asm("s1");; +    var_s1 = 0x1F;; -    var_s1 = 0x1F;; -  
+func_00331310	cri	match-6000-nt26: -    s32 var_s1;; +    register s32 var_s1 asm("s1");; +    var_s1 = 0x1F;; -    var_s1 = 0x1F;; -  
+func_00339b20	cri	match-6000-nt26: 
