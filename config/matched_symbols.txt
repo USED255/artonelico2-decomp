@@ -5217,3 +5217,5 @@ func_0016d270    # hand_c manual nt16 game -O2 -G0 -fno-schedule-insns (near-twi
 func_0010a008    # hand_c manual nt17 game -O2 (near-twin nt17 0.784; twin func_0010a250)
 func_001d710c    # hand_c manual nt17 game -O2 (near-twin nt17 0.750; twin func_0012da10)
 func_001d7130    # hand_c manual nt17 game -O2 (sibling of func_001d710c, same adapted template)
+func_001eb648    # hand_c manual nt18 game -O1 (near-twin nt18 0.759; twin func_00255798)
+func_002aab58    # hand_c manual nt18 cri -O2 (near-twin nt18 0.750; twin func_0013f618; store order a/b/c/d/f)
