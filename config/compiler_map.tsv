@@ -1074,3 +1074,7 @@ func_0033ee80	cri	match-6000-nt22: VEIN-C reloc repair: 5 literal buffer address
 func_003423c0	cri	match-6000-nt22: VEIN-C reloc repair: 4 literal memset addresses replaced by &D_x; cri -G0
 func_00343340	cri	match-6000-nt22: VEIN-C reloc repair: literal 0x009D7440 replaced by &D_009D7440; cri -G0
 func_0013deac	game	match-6000-nt22: VEIN-A full flag matrix: 16-field struct init needs -fno-schedule-insns to keep target store order
+func_002e4c70	cri	match-6000-nt23: VEIN-B register pin (register int local asm("v0"/"v1")) + -Os -fno-schedule-insns flags
+func_002f2a38	cri	match-6000-nt23: VEIN-B register pin (register int local asm("v0"/"v1")) + -O2 -G0 flags
+func_002f3ae0	cri	match-6000-nt23: VEIN-B register pin (register int local asm("v0"/"v1")) + default flags
+func_002f7f58	cri	match-6000-nt23: VEIN-B register pin (register int local asm("v0"/"v1")) + default flags
