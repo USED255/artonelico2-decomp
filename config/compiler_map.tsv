@@ -1132,3 +1132,8 @@ func_002feb28	cri	match-6000-nt29: guard + double-call wrapper (twin func_002f9b
 func_0031d3f8	cri	match-6000-nt29: 11-arg forwarder cloned from func_0031d320 (tail 1)
 func_0018e534	game	match-6000-nt29: short store guard cloned from func_0018dd10 (+0x60/+0xC)
 func_003285d8	cri	match-6000-nt29: 6-arg buffer call with a0 passthrough + movn return
+func_0030e950	cri	match-6000-nt30: 5x64-bit field copy guard+error tail (twin func_0030e7a0)
+func_002fe1a0	cri	match-6000-nt30: guard wrapper with post-call return 1
+func_002f26c8	cri	match-6000-nt30: 4-arg error tail call + success tail forwarder
+func_002ea3a8	cri	match-6000-nt30: long long shift arg + int-return tail call (twin func_00324c18)
+func_0012d79c	game	match-6000-nt30: struct-member offset 0x1C0 keeps swc1 displacement; game -O2
