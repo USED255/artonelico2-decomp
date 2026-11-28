@@ -1137,3 +1137,8 @@ func_002fe1a0	cri	match-6000-nt30: guard wrapper with post-call return 1
 func_002f26c8	cri	match-6000-nt30: 4-arg error tail call + success tail forwarder
 func_002ea3a8	cri	match-6000-nt30: long long shift arg + int-return tail call (twin func_00324c18)
 func_0012d79c	game	match-6000-nt30: struct-member offset 0x1C0 keeps swc1 displacement; game -O2
+func_002ebfe0	cri	nt31: guard+callback wrapper cloned from func_002ec0e8 (q+4, 3-arg cb)
+func_001a57b4	game	nt31: float getter cloned from func_001936e8 (t7 pin + volatile barrier)
+func_00177680	game	nt31: frameless float store to gp_rel global (weak .sdata def)
+func_001576a8	game	nt31: three float global stores via struct offsets (keeps %lo in first swc1)
+func_0028fd24	game	nt31: frameless short/float struct stores with int params (no sll/sra), pad 0x70
