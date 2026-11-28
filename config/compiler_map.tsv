@@ -1028,3 +1028,7 @@ func_001e3710	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt15�
 func_002e45c8	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配 nt15，objdiff 100% section-clean
 func_002f8348	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配 nt15，objdiff 100% section-clean
 func_001dee48	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt15，objdiff 100% section-clean
+func_00328c70	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配 nt16，objdiff 100% section-clean
+baseelf_29	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt16，objdiff 100% section-clean
+baseelf_34	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt16，objdiff 100% section-clean
+func_0016d270	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt16，objdiff 100% section-clean

@@ -5210,3 +5210,7 @@ func_001e3710    # hand_c manual nt15 -O1 (near-twin nt15 0.949; twin func_001e3
 func_002e45c8    # hand_c manual nt15 cri -O2 (near-twin nt15 0.780; twin func_002e51a8)
 func_002f8348    # hand_c manual nt15 cri -O2 (near-twin nt15 0.757; twin func_002f3dc8; v1/v0 pins)
 func_001dee48    # hand_c manual nt15 -Os -fno-schedule-insns (near-twin nt15 0.762; twin func_0019cfc0)
+func_00328c70    # hand_c manual nt16 cri -O2 -G0 (near-twin nt16 0.784; twin func_00328a00)
+baseelf_29    # hand_c manual nt16 game -O1 -fno-schedule-insns (near-twin nt16 0.783; twin func_001686f4)
+baseelf_34    # hand_c manual nt16 game -O1 -fno-schedule-insns (sibling of baseelf_29)
+func_0016d270    # hand_c manual nt16 game -O2 -G0 -fno-schedule-insns (near-twin nt16 0.783; twin func_0016a470)
