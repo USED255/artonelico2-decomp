@@ -2962,3 +2962,13 @@ func_001e2c58	-O1
 func_001dda2c	-O2
 func_00197284	-O2
 func_00208e5c	-O1
+func_001f3420	-O1
+func_001e848c	-O1
+func_00323090	-Os -fno-schedule-insns
+func_00334610	-Os -G0 -fno-schedule-insns
+func_002e0d28	-O2
+func_0031d258	-O2
+func_002feb28	-O2
+func_0031d3f8	-O2
+func_0018e534	-O2
+func_003285d8	-O2

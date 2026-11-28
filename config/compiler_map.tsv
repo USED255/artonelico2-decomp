@@ -1122,3 +1122,13 @@ func_001e2c58	game	match-6000-nt28: pointer pin t7 + volatile barrier materializ
 func_001dda2c	game	match-6000-nt28: m2c screen draft fixed extern decl (func_0013add8(void*) + call arg0), switch/jtbl shape
 func_00197284	game	match-6000-nt28: store swap 0x1A6/0x1A8 (D transform) + signed short load (undo undefined2 lhu)
 func_00208e5c	game	match-6000-nt28: semantic literal swap (param==t7 -> 10, else -> 5) matches bnel delay-slot v0=5
+func_001f3420	game	match-6000-nt29: screen draft + struct-member offset keeps +0xC in sh (no constant fold)
+func_001e848c	game	match-6000-nt29: struct-member offset 0x40 keeps lw offset (twin func_001e84d0 adapted)
+func_00323090	cri	match-6000-nt29: register pins c=v0/m=v1 for lui/addiu/ori sequence
+func_00334610	cri	match-6000-nt29: volatile dead read + v1 pin, -G0, no-schedule
+func_002e0d28	cri	match-6000-nt29: CRI guard wrapper with struct field 0x60 (twin func_002e5cf0 adapted)
+func_0031d258	cri	match-6000-nt29: 11-arg forwarder cloned from func_0031d320 (tail 0)
+func_002feb28	cri	match-6000-nt29: guard + double-call wrapper (twin func_002f9bd0 adapted)
+func_0031d3f8	cri	match-6000-nt29: 11-arg forwarder cloned from func_0031d320 (tail 1)
+func_0018e534	game	match-6000-nt29: short store guard cloned from func_0018dd10 (+0x60/+0xC)
+func_003285d8	cri	match-6000-nt29: 6-arg buffer call with a0 passthrough + movn return
