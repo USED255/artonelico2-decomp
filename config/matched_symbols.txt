@@ -5349,3 +5349,13 @@ func_00203fb0    # shape_library manual nt33
 func_0021e83c    # shape_library manual nt33
 func_0021e958    # shape_library manual nt33
 func_00290488    # shape_library manual nt33
+func_00161bac    # shape_library manual nt34
+func_001ecdfc    # shape_library manual nt34
+func_0015f62c    # shape_library manual nt34
+func_001f8398    # shape_library manual nt34
+func_00151b00    # shape_library manual nt34
+func_0014541c    # shape_library manual nt34
+func_0029ed9c    # shape_library manual nt34
+func_001a5148    # shape_library manual nt34
+func_001a5180    # shape_library manual nt34
+func_001a51b8    # shape_library manual nt34
