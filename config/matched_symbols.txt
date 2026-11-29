@@ -5420,3 +5420,10 @@ func_0014fc70  # manual-match nt44 (game -Os, struct-member offset + early-retur
 
 # match-6000-nt45: verified manual real-C matches
 func_002eb988  # manual-match nt45 (cri -O2, callback-constant pointer + tail call, C-only)
+
+# match-6000-nt46: verified manual real-C matches
+func_003122b8  # manual-match nt46 (cri -O2 -fno-schedule-insns -G0, m2c C draft, store-order wall cleared, C-only)
+func_00328d60  # manual-match nt46 (cri -O2 -G0, m2c C draft, nested guard regalloc wall cleared, C-only)
+func_003425d8  # manual-match nt46 (cri -O2 -fno-schedule-insns -G0, big-endian pack C draft, regalloc wall cleared, C-only)
+func_002fbbe8  # manual-match nt46 (cri -O2 -G0, early-return restructure of guard + delayed store, C-only)
+func_0023f1b8  # manual-match nt46 (game -Os, corrected 2-arg call a0/t6 -> a1=t6, C-only)
