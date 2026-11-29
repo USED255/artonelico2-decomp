@@ -3114,3 +3114,15 @@ func_00274dd8	-Os -mno-split-addresses
 func_0018e420	-Os
 func_0033a248	-G0
 func_00132c10	-Os -fno-schedule-insns -fno-cse-follow-jumps
+baseelf_109	-O1
+func_0014ee64	-Os -G0
+func_002709b8	-Os
+func_0026ba8c	
+func_00272528	-Os -G0
+func_0031a9f0	-O3
+func_00329fb8	-G0 -fno-schedule-insns
+func_001547f0	-Os -fno-optimize-sibling-calls
+func_001cca14	-Os
+func_003276f8	-O3 -G0
+func_002f9fa8	
+func_002efc00	-O3 -G0

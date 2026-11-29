@@ -5647,3 +5647,27 @@ func_0018e420    # manual-match nt63 (game -Os, C-only, type-sweep)
 func_0033a248    # manual-match nt63 (cri -G0, C-only, type-sweep)
 
 func_00132c10    # manual-match nt63 (game -Os -fno-schedule-insns -fno-cse-follow-jumps, C-only, type-sweep)
+
+baseelf_109    # manual-match nt64 (game -O1, C-only, compound-hillclimb)
+
+func_0014ee64    # manual-match nt64 (game -Os -G0, C-only, compound-hillclimb)
+
+func_002709b8    # manual-match nt64 (game -Os, C-only, compound-hillclimb)
+
+func_0026ba8c    # manual-match nt64 (game , C-only, compound-hillclimb)
+
+func_00272528    # manual-match nt64 (game -Os -G0, C-only, compound-hillclimb)
+
+func_0031a9f0    # manual-match nt64 (cri -O3, C-only, compound-hillclimb)
+
+func_00329fb8    # manual-match nt64 (cri -G0 -fno-schedule-insns, C-only, compound-hillclimb)
+
+func_001547f0    # manual-match nt64 (game -Os -fno-optimize-sibling-calls, C-only, compound-hillclimb)
+
+func_001cca14    # manual-match nt64 (game -Os, C-only, compound-hillclimb)
+
+func_003276f8    # manual-match nt64 (cri -O3 -G0, C-only, compound-hillclimb)
+
+func_002f9fa8    # manual-match nt64 (cri , C-only, compound-hillclimb)
+
+func_002efc00    # manual-match nt64 (cri -O3 -G0, C-only, compound-hillclimb)
