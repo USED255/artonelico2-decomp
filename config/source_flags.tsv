@@ -3088,3 +3088,8 @@ func_00330560	-O2 -G0 -fno-optimize-sibling-calls
 func_00338bf0	-O3 -G0
 func_0033ab30	-O2 -G0 -fno-optimize-sibling-calls
 func_00239620	-Os -G0
+baseelf_132	-Os -G0
+baseelf_65	-O1 -fno-schedule-insns -fno-guess-branch-probability
+func_00332ac0	-O3 -Os
+func_0024f024	-Os
+func_002ef130	
