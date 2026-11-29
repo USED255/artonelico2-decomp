@@ -3058,3 +3058,6 @@ func_0013d2a4	-Os
 func_0013d0b4	-Os
 func_0013cfec	-Os
 func_002ff220	-G0
+func_001fdf04	-O1
+func_001fdffc	-O1
+func_001fe050	-O1

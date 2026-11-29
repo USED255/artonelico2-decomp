@@ -5511,3 +5511,19 @@ func_001efa9c  # manual-match nt53 (game -O2, s128 copy + float scale, C-only)
 func_001e8a0c  # manual-match nt53 (game -O2, s128 stack copy + float expr, C-only)
 
 func_002bb498  # manual-match nt53 (game -O2, s128 queue push, C-only)
+func_0015b3fc  # manual-match nt54 (game, s128 V4SI lq/sq family, C-only)
+
+func_001f88e4  # manual-match nt54 (game, s128 V4SI lq/sq family, C-only)
+
+func_00158808  # manual-match nt54 (game, s128 V4SI lq/sq family, C-only)
+
+baseelf_46  # manual-match nt54 (game, s128 V4SI lq/sq family, C-only)
+
+func_001fdf04  # manual-match nt54 (game, s128 V4SI lq/sq family, C-only)
+
+func_001fdffc  # manual-match nt54 (game, s128 V4SI lq/sq family, C-only)
+
+func_001f3580  # manual-match nt54 (game, s128 V4SI lq/sq family, C-only)
+
+func_001fe050  # manual-match nt54 (game, s128 V4SI lq/sq family, C-only)
+
