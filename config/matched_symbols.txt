@@ -5487,3 +5487,27 @@ func_001f84c0  # manual-match nt52 (game -O2, s128 global-to-ptr lq/sq copy sibl
 func_001b9728  # manual-match nt52 (game -O2, s128 offset-dst lq/sq copy, C-only)
 
 func_0029eeec  # manual-match nt52 (game -O2, s128 offset-dst/offset-src lq/sq copy, C-only)
+
+func_0013b850  # manual-match nt53 (game -O2, s128 V4SI lq/sq copy + barrier, C-only)
+
+func_0015f67c  # manual-match nt53 (game -O2, s128 V4SI lq/sq copy + barrier, C-only)
+
+func_001ed198  # manual-match nt53 (game -O2, s128 V4SI lq/sq copy + barrier, C-only)
+
+func_001f83cc  # manual-match nt53 (game -O2, s128 V4SI lq/sq copy + barrier, C-only)
+
+func_001ed1cc  # manual-match nt53 (game -O2, s128 V4SI lq/sq copy + barrier, C-only)
+
+func_0018c304  # manual-match nt53 (game -O2, s128 V4SI lq/sq copy + barrier, C-only)
+
+func_002ff220  # manual-match nt53 (cri -O2 -G0, guard/error-tail/indexed-call, C-only)
+
+func_001e89ec  # manual-match nt53 (game -O2, s128 V4SI stack copy + float reload, C-only)
+
+func_001e8a68  # manual-match nt53 (game -O2, s128 stack copy + float fields, C-only)
+
+func_001efa9c  # manual-match nt53 (game -O2, s128 copy + float scale, C-only)
+
+func_001e8a0c  # manual-match nt53 (game -O2, s128 stack copy + float expr, C-only)
+
+func_002bb498  # manual-match nt53 (game -O2, s128 queue push, C-only)
