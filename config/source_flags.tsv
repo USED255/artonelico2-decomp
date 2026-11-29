@@ -3111,3 +3111,6 @@ func_002e5f38	-O2
 func_00159ba4	-Os
 func_001fd1dc	-O1 -G0
 func_00274dd8	-Os -mno-split-addresses
+func_0018e420	-Os
+func_0033a248	-G0
+func_00132c10	-Os -fno-schedule-insns -fno-cse-follow-jumps

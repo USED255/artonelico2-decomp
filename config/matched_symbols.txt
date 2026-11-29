@@ -5641,3 +5641,9 @@ func_00159ba4    # manual-match nt61 (game -Os, C-only)
 func_001fd1dc    # manual-match nt61 (game -O1 -G0, C-only)
 
 func_00274dd8    # manual-match nt61 (game -Os -mno-split-addresses, C-only)
+
+func_0018e420    # manual-match nt63 (game -Os, C-only, type-sweep)
+
+func_0033a248    # manual-match nt63 (cri -G0, C-only, type-sweep)
+
+func_00132c10    # manual-match nt63 (game -Os -fno-schedule-insns -fno-cse-follow-jumps, C-only, type-sweep)
