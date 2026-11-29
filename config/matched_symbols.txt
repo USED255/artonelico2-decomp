@@ -5431,3 +5431,9 @@ func_0023f1b8  # manual-match nt46 (game -Os, corrected 2-arg call a0/t6 -> a1=t
 func_00145330  # manual-match nt47 (game -O2, pin t4/t6/t5/t7/a1 + barriers + unpinned-copy OR-destination trick, C-only)
 func_002e8e30  # manual-match nt47 (cri -O2 -G0, 5-arg sibling call + absolute global pointer store, C-only)
 func_001efcc8  # manual-match nt47 (game -O2, ULL zero-extended load + 64-bit boolean compare, C-only)
+
+func_0030ca48  # manual-match nt49 (cri -O2, dual-call guard + zeroed out-params + indirect callback tail, C-only)
+
+func_002fd748  # manual-match nt49 (cri -O2, guard + 0xFF000114 error tail + memcpy p+0x90C, C-only)
+
+func_00305910  # manual-match nt49 (cri -Os -fno-schedule-insns, field-init + register-pinned constants, C-only)

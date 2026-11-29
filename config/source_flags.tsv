@@ -3041,3 +3041,4 @@ func_002f7f40	-O2
 func_002b3898	-O2
 func_002fc570	-O2
 func_00313040	-O2
+func_00305910	-Os -fno-schedule-insns
