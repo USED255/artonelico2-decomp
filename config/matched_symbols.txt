@@ -5671,3 +5671,25 @@ func_003276f8    # manual-match nt64 (cri -O3 -G0, C-only, compound-hillclimb)
 func_002f9fa8    # manual-match nt64 (cri , C-only, compound-hillclimb)
 
 func_002efc00    # manual-match nt64 (cri -O3 -G0, C-only, compound-hillclimb)
+
+func_0023cbdc    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_0024c5ac    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_0024225c    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_00237e40    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_0024e1e8    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_00270bfc    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_00238638    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_002553a0    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_002a2bd4    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_001dbd38    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_00289cdc    # manual-match nt65 (game , C-only, compound-hillclimb)
