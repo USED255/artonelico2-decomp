@@ -1152,3 +1152,12 @@ func_002f7f40	cri	nt39: CRI -O2 negative-clamp increment returning old value
 func_002b3898	cri	nt39: CRI -O2 register-pinned multiply-add (v1 constant, v0 product)
 func_002fc570	cri	nt40: CRI -O2 struct init, two constants pinned to a1/v0 force the p+4 base into v1
 func_00313040	cri	nt40: CRI -O2 mixed int/byte/short init, all five constants pinned + base declaration order
+func_00331628	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 default)
+func_00335358	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 default)
+func_002e8ba0	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 default)
+func_002ee780	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 default)
+func_003068f0	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 default)
+func_0031f330	cri	match-6000-nt55: twin cascade of func_0031d7d0 (long long middle call)
+func_00331570	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 -G0)
+func_003315d0	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 -G0)
+func_0033e578	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 -G0)

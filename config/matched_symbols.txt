@@ -5527,3 +5527,21 @@ func_001f3580  # manual-match nt54 (game, s128 V4SI lq/sq family, C-only)
 
 func_001fe050  # manual-match nt54 (game, s128 V4SI lq/sq family, C-only)
 
+func_00331628    # manual-match nt55 (cri, m2c draft, C-only)
+
+func_00335358    # manual-match nt55 (cri, m2c draft, C-only)
+
+func_002e8ba0    # manual-match nt55 (cri, m2c draft, C-only)
+
+func_002ee780    # manual-match nt55 (cri, m2c draft, C-only)
+
+func_003068f0    # manual-match nt55 (cri, m2c draft, C-only)
+
+func_0031f330    # manual-match nt55 (cri, twin cascade, C-only)
+
+func_00331570    # manual-match nt55 (cri -G0, m2c draft, C-only)
+
+func_003315d0    # manual-match nt55 (cri -G0, m2c draft, C-only)
+
+func_0033e578    # manual-match nt55 (cri -G0, m2c draft, C-only)
+
