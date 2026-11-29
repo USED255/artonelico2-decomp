@@ -5427,3 +5427,7 @@ func_00328d60  # manual-match nt46 (cri -O2 -G0, m2c C draft, nested guard regal
 func_003425d8  # manual-match nt46 (cri -O2 -fno-schedule-insns -G0, big-endian pack C draft, regalloc wall cleared, C-only)
 func_002fbbe8  # manual-match nt46 (cri -O2 -G0, early-return restructure of guard + delayed store, C-only)
 func_0023f1b8  # manual-match nt46 (game -Os, corrected 2-arg call a0/t6 -> a1=t6, C-only)
+
+func_00145330  # manual-match nt47 (game -O2, pin t4/t6/t5/t7/a1 + barriers + unpinned-copy OR-destination trick, C-only)
+func_002e8e30  # manual-match nt47 (cri -O2 -G0, 5-arg sibling call + absolute global pointer store, C-only)
+func_001efcc8  # manual-match nt47 (game -O2, ULL zero-extended load + 64-bit boolean compare, C-only)
