@@ -5471,3 +5471,19 @@ func_0013d2a4  # manual-match nt51 (game -Os, two-phase do-while + outer-guard 4
 func_0013d0b4  # manual-match nt51 (game -Os, two-phase guard + do-while + outer-guard twin, C-only)
 
 func_0013cfec  # manual-match nt51 (game -Os, two-phase guard + do-while + outer-guard 1-arg twin, C-only)
+
+func_001f8450  # manual-match nt52 (game -O2, s128 V4SI lq/sq copy + barrier/nop, C-only)
+
+func_001f8470  # manual-match nt52 (game -O2, s128 V4SI lq/sq copy sibling, C-only)
+
+func_001a9f64  # manual-match nt52 (game -O2, s128 V4SI arg-to-arg lq/sq copy, C-only)
+
+func_001f8490  # manual-match nt52 (game -O2, s128 global-to-ptr lq/sq copy, C-only)
+
+func_001f84a8  # manual-match nt52 (game -O2, s128 global-to-ptr lq/sq copy sibling, C-only)
+
+func_001f84c0  # manual-match nt52 (game -O2, s128 global-to-ptr lq/sq copy sibling, C-only)
+
+func_001b9728  # manual-match nt52 (game -O2, s128 offset-dst lq/sq copy, C-only)
+
+func_0029eeec  # manual-match nt52 (game -O2, s128 offset-dst/offset-src lq/sq copy, C-only)
