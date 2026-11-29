@@ -5605,3 +5605,15 @@ func_00332ac0    # manual-match nt59 (cri -O3 -Os, C-only)
 func_0024f024    # manual-match nt59 (game -Os, C-only)
 
 func_002ef130    # manual-match nt59 (cri , C-only)
+
+func_00289aec    # manual-match nt60 (game -Os, C-only)
+
+func_00266e2c    # manual-match nt60 (game -Os -G0, C-only)
+
+func_0032a410    # manual-match nt60 (cri -G0 -fno-schedule-insns, C-only)
+
+func_00264274    # manual-match nt60 (game -Os, C-only)
+
+func_002642d4    # manual-match nt60 (game -Os, C-only)
+
+func_0026434c    # manual-match nt60 (game -Os, C-only)

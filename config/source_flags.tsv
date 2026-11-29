@@ -3093,3 +3093,9 @@ baseelf_65	-O1 -fno-schedule-insns -fno-guess-branch-probability
 func_00332ac0	-O3 -Os
 func_0024f024	-Os
 func_002ef130	
+func_00289aec	-Os
+func_00266e2c	-Os -G0
+func_0032a410	-G0 -fno-schedule-insns
+func_00264274	-Os
+func_002642d4	-Os
+func_0026434c	-Os
