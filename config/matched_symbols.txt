@@ -5555,3 +5555,29 @@ func_00328b10    # manual-match nt56 (cri, C-only)
 func_0033bec8    # manual-match nt56 (cri -G0 -fno-schedule-insns, C-only)
 
 func_002c5fe8    # manual-match nt56 (cri -O1 -G0, C-only)
+
+func_00343dd0    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_002e3fd0    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_0033f430    # manual-match nt57 (cri -O2 -G0 -fno-optimize-sibling-calls, C-only)
+
+func_002486b8    # manual-match nt57 (game -Os -G0, C-only)
+
+func_0023f0dc    # manual-match nt57 (game -Os, C-only)
+
+func_001d8010    # manual-match nt57 (game -Os, C-only)
+
+func_001b5cd4    # manual-match nt57 (game -Os -G0 -fno-schedule-insns -ffast-math, C-only)
+
+func_00273c98    # manual-match nt57 (game -Os, C-only)
+
+func_001a7190    # manual-match nt57 (game -Os, C-only)
+
+func_0031dc80    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_00333a00    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_00336cf8    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_00338348    # manual-match nt57 (cri -O3 -G0, C-only)

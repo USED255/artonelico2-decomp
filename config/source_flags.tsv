@@ -3068,3 +3068,16 @@ func_003029d8	-G0 -fno-schedule-insns
 func_00303880	-G0 -fno-schedule-insns
 func_0033bec8	-G0 -fno-schedule-insns
 func_002c5fe8	-O1 -G0
+func_00343dd0	-O3 -G0
+func_002e3fd0	-O3 -G0
+func_0033f430	-O2 -G0 -fno-optimize-sibling-calls
+func_002486b8	-Os -G0
+func_0023f0dc	-Os
+func_001d8010	-Os
+func_001b5cd4	-Os -G0 -fno-schedule-insns -ffast-math
+func_00273c98	-Os
+func_001a7190	-Os
+func_0031dc80	-O3 -G0
+func_00333a00	-O3 -G0
+func_00336cf8	-O3 -G0
+func_00338348	-O3 -G0
