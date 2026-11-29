@@ -5437,3 +5437,29 @@ func_0030ca48  # manual-match nt49 (cri -O2, dual-call guard + zeroed out-params
 func_002fd748  # manual-match nt49 (cri -O2, guard + 0xFF000114 error tail + memcpy p+0x90C, C-only)
 
 func_00305910  # manual-match nt49 (cri -Os -fno-schedule-insns, field-init + register-pinned constants, C-only)
+
+func_0030e8b8  # manual-match nt50 (cri -O2, dual-call guard + 0xFF020202 error tail + memcpy p+0x28, C-only)
+
+func_0030ebe0  # manual-match nt50 (cri -O2 -G0, guard + global-address dual-call goto-done, C-only)
+
+func_002efd88  # manual-match nt50 (cri -O2 -G0, guard + global-address dual-call goto-done, C-only)
+
+func_002fd390  # manual-match nt50 (cri -O2 -G0, guard + goto-done dual-call + global array store, C-only)
+
+func_00312768  # manual-match nt50 (cri -O2 -G0, guard + goto-done global-array field select, C-only)
+
+func_0030fd10  # manual-match nt50 (cri -O2 -G0, guard + goto-done global field store, C-only)
+
+func_00310110  # manual-match nt50 (cri -O2, void-return guard + field check + error tail, C-only)
+
+func_002f8dd0  # manual-match nt50 (cri -O2 -G0, global flag + two 8-byte unaligned copies + error tail, C-only)
+
+func_0013d850  # manual-match nt50 (game -Os, do-while + outer-guard family twin, C-only)
+
+func_0013d8d8  # manual-match nt50 (game -Os, do-while + outer-guard family 5-arg twin, C-only)
+
+func_0013d984  # manual-match nt50 (game -Os, do-while + outer-guard family 5-arg twin, C-only)
+
+func_0013d6e8  # manual-match nt50 (game -Os, do-while + outer-guard family stack-out twin, C-only)
+
+func_0013db50  # manual-match nt50 (game -Os, do-while + outer-guard family struct-out twin, C-only)
