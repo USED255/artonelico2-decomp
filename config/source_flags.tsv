@@ -3099,3 +3099,15 @@ func_0032a410	-G0 -fno-schedule-insns
 func_00264274	-Os
 func_002642d4	-Os
 func_0026434c	-Os
+func_0024e0b0	-fno-schedule-insns -fno-cse-follow-jumps
+func_00225384	-O1 -G0
+func_001dde5c	-O3 -Os
+func_00320610	-G0 -fno-schedule-insns
+func_002f6ce0	-O2
+func_0030ea28	-Os -G0
+func_0032bf60	-G0 -fno-schedule-insns
+func_0011a308	-Os -fno-optimize-sibling-calls
+func_002e5f38	-O2
+func_00159ba4	-Os
+func_001fd1dc	-O1 -G0
+func_00274dd8	-Os -mno-split-addresses

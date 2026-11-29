@@ -5617,3 +5617,27 @@ func_00264274    # manual-match nt60 (game -Os, C-only)
 func_002642d4    # manual-match nt60 (game -Os, C-only)
 
 func_0026434c    # manual-match nt60 (game -Os, C-only)
+
+func_0024e0b0    # manual-match nt61 (game -fno-schedule-insns -fno-cse-follow-jumps, C-only)
+
+func_00225384    # manual-match nt61 (game -O1 -G0, C-only)
+
+func_001dde5c    # manual-match nt61 (game -O3 -Os, C-only)
+
+func_00320610    # manual-match nt61 (cri -G0 -fno-schedule-insns, C-only)
+
+func_002f6ce0    # manual-match nt61 (cri -O2, C-only)
+
+func_0030ea28    # manual-match nt61 (cri -Os -G0, C-only)
+
+func_0032bf60    # manual-match nt61 (cri -G0 -fno-schedule-insns, C-only)
+
+func_0011a308    # manual-match nt61 (game -Os -fno-optimize-sibling-calls, C-only)
+
+func_002e5f38    # manual-match nt61 (cri -O2, C-only)
+
+func_00159ba4    # manual-match nt61 (game -Os, C-only)
+
+func_001fd1dc    # manual-match nt61 (game -O1 -G0, C-only)
+
+func_00274dd8    # manual-match nt61 (game -Os -mno-split-addresses, C-only)

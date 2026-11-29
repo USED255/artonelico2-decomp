@@ -1181,3 +1181,8 @@ func_0033ab30	cri	match-nt58: C-only 100% objdiff (ee-gcc2.96 -O2 -G0 -fno-optim
 func_00332ac0	cri	match-nt59: C-only 100% objdiff (ee-gcc2.96 -O3 -Os)
 func_002ef130	cri	match-nt59: C-only 100% objdiff (ee-gcc2.96 )
 func_0032a410	cri	match-nt60: C-only 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-insns)
+func_00320610	cri	match-nt61: C-only 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-insns)
+func_002f6ce0	cri	match-nt61: C-only 100% objdiff (ee-gcc2.96 -O2)
+func_0030ea28	cri	match-nt61: C-only 100% objdiff (ee-gcc2.96 -Os -G0)
+func_0032bf60	cri	match-nt61: C-only 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-insns)
+func_002e5f38	cri	match-nt61: C-only 100% objdiff (ee-gcc2.96 -O2)
