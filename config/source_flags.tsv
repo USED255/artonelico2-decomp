@@ -3081,3 +3081,10 @@ func_0031dc80	-O3 -G0
 func_00333a00	-O3 -G0
 func_00336cf8	-O3 -G0
 func_00338348	-O3 -G0
+func_002ee340	-O2 -G0 -fno-optimize-sibling-calls
+func_0029be78	-Os -ffast-math
+func_0033eb88	-O3 -G0
+func_00330560	-O2 -G0 -fno-optimize-sibling-calls
+func_00338bf0	-O3 -G0
+func_0033ab30	-O2 -G0 -fno-optimize-sibling-calls
+func_00239620	-Os -G0

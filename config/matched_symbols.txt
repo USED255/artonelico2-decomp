@@ -5581,3 +5581,17 @@ func_00333a00    # manual-match nt57 (cri -O3 -G0, C-only)
 func_00336cf8    # manual-match nt57 (cri -O3 -G0, C-only)
 
 func_00338348    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_002ee340    # manual-match nt58 (cri -O2 -G0 -fno-optimize-sibling-calls, C-only)
+
+func_0029be78    # manual-match nt58 (game -Os -ffast-math, C-only)
+
+func_0033eb88    # manual-match nt58 (cri -O3 -G0, C-only)
+
+func_00330560    # manual-match nt58 (cri -O2 -G0 -fno-optimize-sibling-calls, C-only)
+
+func_00338bf0    # manual-match nt58 (cri -O3 -G0, C-only)
+
+func_0033ab30    # manual-match nt58 (cri -O2 -G0 -fno-optimize-sibling-calls, C-only)
+
+func_00239620    # manual-match nt58 (game -Os -G0, C-only)
