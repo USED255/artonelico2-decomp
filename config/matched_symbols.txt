@@ -5545,3 +5545,13 @@ func_003315d0    # manual-match nt55 (cri -G0, m2c draft, C-only)
 
 func_0033e578    # manual-match nt55 (cri -G0, m2c draft, C-only)
 
+
+func_003029d8    # manual-match nt56 (cri -G0 -fno-schedule-insns, C-only)
+
+func_00303880    # manual-match nt56 (cri -G0 -fno-schedule-insns, C-only)
+
+func_00328b10    # manual-match nt56 (cri, C-only)
+
+func_0033bec8    # manual-match nt56 (cri -G0 -fno-schedule-insns, C-only)
+
+func_002c5fe8    # manual-match nt56 (cri -O1 -G0, C-only)

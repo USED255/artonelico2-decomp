@@ -3064,3 +3064,7 @@ func_001fe050	-O1
 func_00331570	-G0
 func_003315d0	-G0
 func_0033e578	-G0
+func_003029d8	-G0 -fno-schedule-insns
+func_00303880	-G0 -fno-schedule-insns
+func_0033bec8	-G0 -fno-schedule-insns
+func_002c5fe8	-O1 -G0

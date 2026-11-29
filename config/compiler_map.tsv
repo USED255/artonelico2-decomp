@@ -1161,3 +1161,8 @@ func_0031f330	cri	match-6000-nt55: twin cascade of func_0031d7d0 (long long midd
 func_00331570	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 -G0)
 func_003315d0	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 -G0)
 func_0033e578	cri	match-6000-nt55: m2c draft 100% objdiff (ee-gcc2.96 -G0)
+func_003029d8	cri	match-6000-nt56: m2c draft 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-insns)
+func_00303880	cri	match-6000-nt56: m2c draft 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-insns)
+func_00328b10	cri	match-6000-nt56: m2c draft 100% objdiff (ee-gcc2.96 default)
+func_0033bec8	cri	match-6000-nt56: m2c draft 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-insns)
+func_002c5fe8	cri	match-6000-nt56: m2c draft 100% objdiff (ee-gcc2.96 -O1 -G0)
