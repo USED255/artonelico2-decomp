@@ -1192,3 +1192,5 @@ func_00329fb8	cri	match-nt64: C-only 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-
 func_003276f8	cri	match-nt64: C-only 100% objdiff (ee-gcc2.96 -O3 -G0)
 func_002f9fa8	cri	match-nt64: C-only 100% objdiff (ee-gcc2.96 )
 func_002efc00	cri	match-nt64: C-only 100% objdiff (ee-gcc2.96 -O3 -G0)
+func_002f59e0	cri	match-nt66: C-only 100% objdiff (ee-gcc2.96 )
+func_002fc648	cri	match-nt66: C-only 100% objdiff (ee-gcc2.96 -O2)
