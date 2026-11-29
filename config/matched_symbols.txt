@@ -5463,3 +5463,11 @@ func_0013d984  # manual-match nt50 (game -Os, do-while + outer-guard family 5-ar
 func_0013d6e8  # manual-match nt50 (game -Os, do-while + outer-guard family stack-out twin, C-only)
 
 func_0013db50  # manual-match nt50 (game -Os, do-while + outer-guard family struct-out twin, C-only)
+
+func_0013d188  # manual-match nt51 (game -Os, two-phase do-while + outer-guard 3-arg twin, C-only)
+
+func_0013d2a4  # manual-match nt51 (game -Os, two-phase do-while + outer-guard 4-arg twin, C-only)
+
+func_0013d0b4  # manual-match nt51 (game -Os, two-phase guard + do-while + outer-guard twin, C-only)
+
+func_0013cfec  # manual-match nt51 (game -Os, two-phase guard + do-while + outer-guard 1-arg twin, C-only)
