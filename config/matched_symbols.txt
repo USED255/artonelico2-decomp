@@ -5703,3 +5703,15 @@ func_0028604c    # manual-match nt66 (game , C-only, large-function twin-cascade
 func_002fc648    # manual-match nt66 (game , C-only, large-function twin-cascade)
 
 func_002f59e0    # manual-match nt66 (game , C-only, large-function twin-cascade)
+
+func_00144c7c    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
+
+func_002822ac    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
+
+func_0030fee8    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
+
+func_00332568    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
+
+func_0033f2d0    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
+
+func_0017e18c    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
