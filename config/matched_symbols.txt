@@ -5737,3 +5737,5 @@ func_0023d8d8    # manual-match nt71 (pin+barrier gp_rel materialisation, -O1)
 func_0023d904    # manual-match nt71 (pin+barrier gp_rel materialisation, int param)
 
 func_0019f4d0    # manual-match nt71 (pin+barrier delay-slot store + indexed table lookup)
+
+func_0035d548    # manual-match nt72 (m2c draft + v0/t6/t7 pin+barrier, C-only)
