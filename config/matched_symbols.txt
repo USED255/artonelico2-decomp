@@ -5776,3 +5776,7 @@ func_00220854    # manual-match nt76 (jtbl const-callback switch, game -O1, full
 baseelf_145    # manual-match nt76 (jtbl hand switch + 16-bit sign-extension return, game -Os, full reloc match)
 func_001927a0    # manual-match nt77 (jtbl hand switch)
 func_00203eb8    # manual-match nt77 (jtbl hand switch + barrier)
+func_0023d268    # manual-match nt78 jtbl switch (verified 100%)
+func_00195b8c    # manual-match nt78 jtbl switch (verified 100%)
+func_001faa20    # manual-match nt78 jtbl switch (verified 100%)
+func_00278c74    # manual-match nt78 jtbl switch (verified 100%)
