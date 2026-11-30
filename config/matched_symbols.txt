@@ -5729,3 +5729,5 @@ func_0027af70    # manual-match nt69 (from-scratch u64 bitfield insert)
 func_0035f3d8    # manual-match nt69 (from-scratch struct init + volatile barrier)
 
 func_00271f10    # manual-match nt69 (from-scratch C, -fno-schedule-insns)
+
+func_0013792c    # manual-match nt70 (from-scratch u8 byte stores + volatile barriers, -fno-schedule-insns)
