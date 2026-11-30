@@ -5731,3 +5731,9 @@ func_0035f3d8    # manual-match nt69 (from-scratch struct init + volatile barrie
 func_00271f10    # manual-match nt69 (from-scratch C, -fno-schedule-insns)
 
 func_0013792c    # manual-match nt70 (from-scratch u8 byte stores + volatile barriers, -fno-schedule-insns)
+
+func_0023d8d8    # manual-match nt71 (pin+barrier gp_rel materialisation, -O1)
+
+func_0023d904    # manual-match nt71 (pin+barrier gp_rel materialisation, int param)
+
+func_0019f4d0    # manual-match nt71 (pin+barrier delay-slot store + indexed table lookup)
