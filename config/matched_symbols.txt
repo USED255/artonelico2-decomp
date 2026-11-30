@@ -5715,3 +5715,17 @@ func_00332568    # manual-match nt67 (game/cri, C-only, family-cascade/compound-
 func_0033f2d0    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
 
 func_0017e18c    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
+
+func_0019eee8    # manual-match nt69 (from-scratch C, u64 bitfield insert)
+
+func_001a9af0    # manual-match nt69 (from-scratch u64 bitfield insert)
+
+func_0023fc74    # manual-match nt69 (from-scratch array-index + movn)
+
+func_0027af28    # manual-match nt69 (from-scratch u64 bitfield insert)
+
+func_0027af70    # manual-match nt69 (from-scratch u64 bitfield insert)
+
+func_0035f3d8    # manual-match nt69 (from-scratch struct init + volatile barrier)
+
+func_00271f10    # manual-match nt69 (from-scratch C, -fno-schedule-insns)
