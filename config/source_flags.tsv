@@ -3206,3 +3206,6 @@ func_002e1cd0	-O2
 func_00191044	-Os
 func_0024c0e0	-Os
 func_00302c08	-O2
+func_00221e8c	-O1 -fno-strength-reduce
+func_0024ca4c	-Os -fno-guess-branch-probability
+func_001b0d60	-Os
