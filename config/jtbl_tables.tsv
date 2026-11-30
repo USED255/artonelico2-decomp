@@ -36,3 +36,9 @@ func_001f8c00	jtbl_0096F23C
 func_001f41f0	jtbl_0096EF34
 func_001eeaa0	jtbl_0096ED40
 func_001db980	jtbl_0096DFF0
+func_00181a6c	jtbl_00922F94
+func_001826d4	jtbl_0092305C
+func_0018c34c	jtbl_0093F4C0
+func_00181b8c	jtbl_00922FFC
+func_00220854	jtbl_0097040C
+baseelf_145	jtbl_00916E58
