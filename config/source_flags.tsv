@@ -3159,3 +3159,7 @@ func_0013792c	-fno-schedule-insns
 func_0023d8d8	-O1
 func_0019f4d0	-Os -fno-schedule-insns
 func_0035d548	
+func_0021dfe0	-Os -fno-reorder-blocks
+func_0021d594	-O1
+func_002e21a0	-O2
+func_00312ec8	-O2

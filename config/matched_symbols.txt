@@ -5739,3 +5739,7 @@ func_0023d904    # manual-match nt71 (pin+barrier gp_rel materialisation, int pa
 func_0019f4d0    # manual-match nt71 (pin+barrier delay-slot store + indexed table lookup)
 
 func_0035d548    # manual-match nt72 (m2c draft + v0/t6/t7 pin+barrier, C-only)
+func_0021dfe0    # manual-match nt73 (jtbl hand switch, game -Os -fno-reorder-blocks)
+func_0021d594    # manual-match nt73 (jtbl 47-entry hand switch, game -O1)
+func_002e21a0    # manual-match nt73 (jtbl hand switch, cri -O2, full reloc match)
+func_00312ec8    # manual-match nt73 (jtbl hand switch, cri -O2, full reloc match)
