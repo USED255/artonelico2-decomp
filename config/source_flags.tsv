@@ -3202,3 +3202,5 @@ func_001faa20	-O1
 func_00278c74	-Os
 func_001958cc	-Os
 func_00314908	-G0
+func_002e1cd0	-O2
+func_00191044	-Os
