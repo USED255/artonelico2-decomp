@@ -3209,3 +3209,8 @@ func_00302c08	-O2
 func_00221e8c	-O1 -fno-strength-reduce
 func_0024ca4c	-Os -fno-guess-branch-probability
 func_001b0d60	-Os
+baseelf_183	-Os
+func_001021d4	-Os
+func_001d9b08	-Os
+func_002707bc	-Os
+func_0027ac24	-Os

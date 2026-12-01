@@ -5789,3 +5789,8 @@ func_00302c08    # manual-match nt83 twin of func_00303c28, CRI -O2, memcpy len 
 func_00221e8c    # manual-match nt85 from-scratch C, game -O1 -fno-strength-reduce + volatile("") barrier (verified 100%)
 func_0024ca4c    # manual-match nt85 from-scratch C, game -Os -fno-guess-branch-probability, s16 array indexing (verified 100%)
 func_001b0d60    # manual-match nt85 from-scratch C, game -Os, s16 array index + s16 load (verified 100%)
+baseelf_183      # manual-match nt86 u8 array-index rewrite D_00A50548[(arg0*0x78)+arg1+64] (verified 100%, game -Os)
+func_001021d4    # manual-match nt86 s16 array-index rewrite D_009E2750[3] (verified 100%, game -Os)
+func_001d9b08    # manual-match nt86 s8 array-index rewrite D_00BB9298[136/140/644/648] (verified 100%, game -Os)
+func_002707bc    # manual-match nt86 s32 array-index rewrite D_00AF0850[4]/[3] (verified 100%, game -Os)
+func_0027ac24    # manual-match nt86 s16 array-index rewrite D_003C6878[28]/[4] + volatile("") store-order barrier (verified 100%, game -Os)
