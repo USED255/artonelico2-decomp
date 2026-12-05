@@ -36,6 +36,18 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+# Toolchain discovery: EE_TOOLCHAIN is the root, individual tools can be overridden. The default
+# stays ~/eecc. See test_compiler_tools.py for the same pattern.
+# 工具链发现：EE_TOOLCHAIN 是根目录，单个工具可覆盖；默认仍是 ~/eecc。
+TOOLCHAIN = Path(os.environ.get("EE_TOOLCHAIN", Path.home() / "eecc")).expanduser()
+GCC_GAME = Path(os.environ.get(
+    "EE_GCC", TOOLCHAIN / "ee-gcc3.2-040921" / "bin" / "ee-gcc"))
+CC1_32 = Path(os.environ.get(
+    "EE_CC1", TOOLCHAIN / "ee-gcc3.2-040921" / "lib" / "gcc-lib" / "ee" / "3.2-ee-040921" / "cc1"))
+CC1_296 = Path(os.environ.get(
+    "EE_CC1_296", TOOLCHAIN / "ee-gcc2.96" / "lib" / "gcc-lib" / "ee" / "2.96-ee-001003-1" / "cc1"))
+OBJDUMP = Path(os.environ.get(
+    "EE_OBJDUMP", TOOLCHAIN / "ps2binutils" / "mips-ps2-decompals-objdump"))
 LAWS_JSON = ROOT / "docs" / "knowledge-base" / "compiler" / "laws.json"
 LAWS_MD = ROOT / "docs" / "knowledge-base" / "compiler" / "LAWS.md"
 ANCHOR_TOOL = ROOT / "tools" / "compiler" / "ee-gcc-anchor.py"
@@ -109,9 +121,10 @@ def check_binary_anchors(data: dict) -> None:
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     try:
-        cc1 = module.require_cc1(module.DEFAULT_CC1)
+        cc1 = module.require_cc1(str(CC1_32))
     except module.ToolError:
-        print(f"[skip] no cc1 at {module.DEFAULT_CC1}: binary anchors are not checked on this machine")
+        print(f"[skip] no cc1 at {CC1_32}: binary anchors are not checked on this machine "
+              f"(set EE_TOOLCHAIN or EE_CC1)")
         return
     rows = module.nm_symbols(cc1)
     for law in data.get("laws") or []:
@@ -180,7 +193,7 @@ def check_build_flags(data: dict) -> None:
     check("build flags match the handbook", actual == stated, f"script {actual!r} vs laws.json {stated!r}")
 
     # 有编译器时再核 dump 数量：PASSES.md 声称 3.2 有 26 份 `-da` dump
-    gcc = Path.home() / "eecc" / "ee-gcc3.2-040921" / "bin" / "ee-gcc"
+    gcc = GCC_GAME
     if not gcc.exists():
         return
     with tempfile.TemporaryDirectory(prefix="dumpcount-") as td:
@@ -221,8 +234,8 @@ def check_quick_reference(data: dict) -> None:
               f"missing: {', '.join(missing[:6])}" if missing else "")
 
     # L-EE-046：`move` 的真实编码必须是 daddu（funct 0x2d），不是 addu（0x21）
-    objdump = Path.home() / "eecc" / "ps2binutils" / "mips-ps2-decompals-objdump"
-    gcc = Path.home() / "eecc" / "ee-gcc3.2-040921" / "bin" / "ee-gcc"
+    objdump = OBJDUMP
+    gcc = GCC_GAME
     if objdump.exists() and gcc.exists():
         with tempfile.TemporaryDirectory(prefix="moveenc-") as td:
             work = Path(td)
@@ -321,8 +334,7 @@ def check_quick_reference(data: dict) -> None:
     # VERIFY 页的自校验：页里写的 cc1 sha256 必须等于本机 cc1 的哈希（缺任一则跳过）
     import hashlib
     verify = Path(__file__).resolve().parents[2] / "docs" / "knowledge-base" / "compiler" / "VERIFY.md"
-    cc1s = {"3.2": Path.home() / "eecc" / "ee-gcc3.2-040921" / "lib" / "gcc-lib" / "ee" / "3.2-ee-040921" / "cc1",
-            "2.96": Path.home() / "eecc" / "ee-gcc2.96" / "lib" / "gcc-lib" / "ee" / "2.96-ee-001003-1" / "cc1"}
+    cc1s = {"3.2": CC1_32, "2.96": CC1_296}
     if verify.exists() and any(p.exists() for p in cc1s.values()):
         text = verify.read_text(encoding="utf-8")
         for label, cc1 in cc1s.items():
@@ -343,7 +355,7 @@ def _gh_slug(heading: str) -> str:
 def check_allocation_observer() -> None:
     """L-EE-053 / L-EE-054 are executable: the observer's selftest asserts that the
     preference phases ran and that its decisions match the compiler's own dump."""
-    cc1 = Path.home() / "eecc" / "ee-gcc3.2-040921" / "lib" / "gcc-lib" / "ee" / "3.2-ee-040921" / "cc1"
+    cc1 = CC1_32
     if not OBSERVE_ALLOC.is_file():
         return
     if not cc1.is_file() or shutil.which("gdb") is None:

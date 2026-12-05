@@ -11,6 +11,13 @@
 # 依赖：自备正版光盘的 SLPS_258.19 与原版 EE 工具链（见 docs/BUILD.md、toolchain.lock.json）。
 SHELL := /bin/bash
 PY ?= python3
+# Root of the original EE toolchain (ee-gcc, ps2binutils, objdiff-cli). The tools and the checks
+# below read this through the environment; ~/eecc stays the default so an existing checkout is
+# unaffected. Override it per invocation: make EE_TOOLCHAIN=/path/to/eecc check-compiler.
+# 原版 EE 工具链根目录（ee-gcc、ps2binutils、objdiff-cli）。下面的工具与自检通过环境变量读取；
+# 默认仍是 ~/eecc，已有检出不受影响。按需覆盖：make EE_TOOLCHAIN=/path/to/eecc check-compiler。
+EE_TOOLCHAIN ?= $(HOME)/eecc
+export EE_TOOLCHAIN
 # The target name. Do not call it `NAME`: `?=` yields to an environment variable, and a generic
 # `NAME` is common in containers and CI images, which would silently change the build target.
 # 目标名。不要叫 `NAME`：`?=` 会让位给环境变量，而容器/CI 镜像里常有一个通用的 `NAME`，
@@ -76,9 +83,9 @@ build-fast: split
 # 让目标在任一 C 单元不足 100% 时失败，避免把半成品当成可发布报告。要探索性报告用 REPORT_FLAGS=。
 REPORT_FLAGS ?= --require-c100
 report:
-	@AS="$${BINUTILS:-$$HOME/eecc/ps2binutils}/mips-ps2-decompals-as"; \
+	@AS="$${BINUTILS:-$(EE_TOOLCHAIN)/ps2binutils}/mips-ps2-decompals-as"; \
 	 $(PY) tools/report/gen_function_report.py --project . --jobs $(JOBS) --as "$$AS" \
-	   --objdiff "$${OBJDIFF:-$$HOME/eecc/objdiff-cli}" $(REPORT_FLAGS) \
+	   --objdiff "$${OBJDIFF:-$(EE_TOOLCHAIN)/objdiff-cli}" $(REPORT_FLAGS) \
 	   --report-out build/SLPS_258.19_report.json \
 	   --baseline-out build/report_provenance.json
 

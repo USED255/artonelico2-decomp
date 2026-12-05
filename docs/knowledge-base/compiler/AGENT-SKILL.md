@@ -13,6 +13,9 @@ reference; this is the loop.
 
 1. **Never edit the build.** The model is read-only. No new compiler flags, no changed
    `source_flags.tsv`, no changed build scripts. If a lever seems to need one, stop and escalate.
+   **Restoring** the original per-unit compiler or level in `compiler_map.tsv` /
+   `source_flags.tsv` is build-configuration restoration, not a new compiler flag: a maintainer may
+   record it, an unattended agent must still escalate. Never add a flag to force a match.
 2. **Only 100.0 counts as matched.** A heuristic improvement is not a result.
 3. **Never write an unanchored strong claim.** Every statement about compiler behaviour is either
    `T1` (source + binary anchor + behaviour), `T2`, `T3`, or it is not written. Look up the law

@@ -35,6 +35,14 @@ export PATH="$HOME/eecc/ee-gcc3.2-040921/bin:$HOME/eecc/ee-gcc2.96/bin:$HOME/eec
 从私有侧跑 `make verify` 会把上表变量全部传给本仓库。
 脚本仍保留 `$HOME/eecc/` 的默认值，独立 clone 照常可用。
 
+手册自检与本地报告还接受 `EE_TOOLCHAIN`（工具链根目录，默认 `$HOME/eecc`）。
+`EE_GCC`、`EE_GCC_CRI`、`EE_CC1` 可单独覆盖某个工具，因此工作区可以把自检指向
+`../toolchain/` 而不改构建：
+
+```bash
+make EE_TOOLCHAIN=../toolchain check-compiler
+```
+
 ## 2. 配置与构建
 
 ```bash

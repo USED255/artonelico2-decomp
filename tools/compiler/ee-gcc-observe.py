@@ -30,12 +30,13 @@ behaviour: at `-O1` a constant-trip loop keeps an upward `slt` comparison instea
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import subprocess
 import sys
 from pathlib import Path
 
-DEFAULT_CC = str(Path.home() / "eecc" / "ee-gcc3.2-040921" / "bin" / "ee-gcc")
+DEFAULT_CC = os.environ.get("EE_GCC", str(Path.home() / "eecc" / "ee-gcc3.2-040921" / "bin" / "ee-gcc"))
 
 # (名字, 源码, 必须出现的正则, 说明) —— 每条都对应手册里的一条 law/事实
 FIXTURES: list[tuple[str, str, str, str]] = [
