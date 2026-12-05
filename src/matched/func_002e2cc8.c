@@ -46,7 +46,8 @@ int func_002e27b0();            /* 参数个数未知，按 K&R 空原型声明 
 
 s32 func_002e2cc8(s32 arg0) {
     void *p = (void*)func_002e27b0();
-    *(s32 *)((u8 *)p + 0x68) = arg0;
-    asm volatile("" ::: "memory");
-    return arg0;
+    s32 v = arg0;
+    *(s32 *)((u8 *)p + 0x68) = v;
+    __asm__ volatile("" : "+r"(v));
+    return v;
 }

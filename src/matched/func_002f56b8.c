@@ -42,8 +42,11 @@ typedef int                 BOOL;
 
 
 s32 func_002f56b8(void *arg0) {
+    /* CONSTRAINT: v1 holds a local value consumed by this function; retail keeps it in $v1. Without the binding objdiff is 61.5%. No call crosses it. */
     register s32 v1 asm("v1");
+    /* CONSTRAINT: a0 holds a local value consumed by this function; retail keeps it in $a0. Without the binding objdiff is 61.5%. No call crosses it. */
     register s32 a0 asm("a0");
+    /* CONSTRAINT: v0 holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 61.5%. No call crosses it. */
     register s32 v0 asm("v0");
     v1 = *(s32*)((u8*)arg0 + 0x74);
     a0 = 5;

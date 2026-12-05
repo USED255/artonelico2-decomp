@@ -41,11 +41,16 @@ typedef int ptrdiff_t;
 typedef int BOOL;
 s32 func_00304960(void *arg0, void *arg1)
 {
+  /* CONSTRAINT: a0 holds a local value consumed by this function; retail keeps it in $a0. Without the binding objdiff is 93.2%. No call crosses it. */
   register s32 a0 asm("a0");
   unsigned int new_var;
+  /* CONSTRAINT: a1 holds a local value consumed by this function; retail keeps it in $a1. Without the binding objdiff is 93.2%. No call crosses it. */
   register s32 a1 asm("a1");
+  /* CONSTRAINT: a2 holds a local value consumed by this function; retail keeps it in $a2. Without the binding objdiff is 93.2%. No call crosses it. */
   register s32 a2 asm("a2");
+  /* CONSTRAINT: v0 holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 93.2%. No call crosses it. */
   register s32 v0 asm("v0");
+  /* CONSTRAINT: v1 holds a local value consumed by this function; retail keeps it in $v1. Without the binding objdiff is 93.2%. No call crosses it. */
   register s32 v1 asm("v1");
   if (a1)
   {

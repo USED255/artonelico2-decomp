@@ -33,7 +33,7 @@ void *func_001922d4(void)
   void *var_t5;
   temp_v0 = func_00192298();
   var_t5 = 0;
-  if ((temp_v0 >= 0) ^ 0)
+  if (temp_v0 >= 0)
   {
     var_t5 = (temp_v0 * 0x38) + (&D_00761288);
   }

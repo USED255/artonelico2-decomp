@@ -118,8 +118,6 @@ fileio_12	-O1
 fileio_21	-O1
 fileio_25	-O1
 fileio_28	-O1
-func_001002f8	-Os
-func_00100370	-Os
 func_001005a0	-Os
 func_00101c1c	-Os
 func_00101d8c	-Os
@@ -1105,7 +1103,6 @@ func_00235cb0	-O1
 func_00235ccc	-O1
 func_00235ce8	-O1
 func_00235d04	-Os
-func_00235ec8	-Os
 func_00235ee4	-O1
 func_00235f00	-O1
 func_00235f1c	-Os
@@ -1680,13 +1677,11 @@ func_002ead78	-O3
 func_002eb188	-Os
 func_002eb908	-Os
 func_002eb978	-O3
-func_002ebc28	-O3
 func_002ec280	-O1
 func_002ec400	-O2 -fno-optimize-sibling-calls
 func_002ec448	-O2 -fno-optimize-sibling-calls
 func_002ec868	-Os
 func_002ecb40	-O3
-func_002ecb60	-O1
 func_002ece68	-Os
 func_002ece80	-Os
 func_002ecf40	-Os
@@ -2294,7 +2289,6 @@ func_002650c4	-Os
 func_00192644	-Os
 func_0032c6d8	-Os
 func_00346518	-Os
-func_00343630	-O1
 func_0014d130	-Os
 func_0028fcc0	-Os
 func_0010838c	-Os
@@ -2320,7 +2314,6 @@ func_00344270	-O2
 func_00344480	-Os
 func_003444c0	-O2 -G0
 func_003445a8	-O2 -G0
-func_0035ee88	-Os
 iopreset_7	-Os
 isceSifSetDma	-Os
 loadcore_3	-O2 -G0
@@ -2625,3 +2618,517 @@ func_002e4170	-Os -G0
 func_002bb580	-Os
 func_003018e8	-Os
 baseelf_14	-O1
+func_00300288	-O2
+func_0033f1d0	-O2
+func_0013c97c	-Os
+func_0013c83c	-Os
+func_002e4300	-Os
+func_0013c734	-Os
+func_0030e7a0	-O2
+func_002dedd0	-O1
+func_0011299c	-Os -G0
+func_00321988	-Os -G0
+baseelf_119	-Os
+func_002ecdb0	-Os
+func_002ecdf8	-Os
+func_001eb128	-O1
+func_0031d6e8	-G0
+func_0019cfc0	-Os
+func_0016d61c	-Os
+func_002a1f78	-Os
+func_0022afc4	-O1
+func_00346398	-Os
+func_0018081c	-Os
+func_002bd208	-fno-schedule-insns -fno-delayed-branch
+eekernel_133	-Os -G0 -fno-optimize-sibling-calls
+func_001b5258	-Os
+func_002bcce8	-O1
+func_002bcd28	-O1
+func_002aa8d0	-fno-schedule-insns
+func_002aa910	-fno-schedule-insns
+func_001f7294	-O1
+func_00247dd4	-Os
+func_00247e14	-Os
+func_00247f10	-Os
+func_00248038	-Os
+func_00324b48	-fno-optimize-sibling-calls
+func_001686f4	-fno-schedule-insns
+func_00272c24	-Os
+func_002ebdc8	-Os
+func_001fbea0	-O1
+func_0024795c	-Os
+func_00221594	-O1
+func_00272c6c	-Os
+func_00324790	-O2 -G0
+func_001422cc	-fno-schedule-insns
+func_00234c08	-O1
+func_0033dc80	-G0
+func_0032f110	-G0
+func_001064e0	-Os
+func_00144974	-Os
+func_001b07f0	-Os
+func_001449d8	-Os
+func_001f3238	-O1
+func_00242a48	-Os
+func_00265408	-Os
+func_0027ab08	-Os
+func_0029b028	-Os
+func_0013c788	-Os
+func_0019f0f8	-Os
+func_001b121c	-Os
+func_00247804	-Os
+func_0027e86c	-Os
+func_0029e0d8	-Os
+func_002a2df4	-Os
+func_002de7a0	-G0
+func_002e1068	-Os
+func_00313df8	-Os -G0
+func_00237800	-Os
+baseelf_53	-O1
+func_0029b624	-Os
+func_00275658	-Os
+func_0032f588	-Os
+baseelf_23	-O1
+func_0021dad8	-O1
+func_001efdfc	-O1
+func_00332ce0	-Os -G0
+func_001fd60c	-O1 -G0
+func_0018fcf4	-Os
+func_00307238	-Os
+func_003125f0	-Os
+func_0023e338	-Os
+func_0031f3a8	-Os
+func_001dc1c0	-Os
+func_001e3650	-O1 -G0
+func_00203360	-O1
+func_00109e7c	-Os
+func_00155b70	-Os
+func_0023585c	-Os
+func_00235d60	-Os
+func_001068c8	-Os
+func_00314318	-fno-schedule-insns
+func_00312198	-G0
+func_00288580	-Os
+func_0027e018	-Os
+func_0027e518	-Os
+func_001b4384	-Os
+func_0013d7a8	-Os
+func_00299afc	-Os
+func_00145734	-Os -fno-schedule-insns
+func_002e19b8	-O2 -G0
+func_0026521c	-Os
+func_002652d4	-Os
+func_0022292c	-Os -fno-schedule-insns -fno-schedule-insns2
+func_0021d648	-O1
+func_00260670	-Os
+func_002e3368	-G0 -fno-optimize-sibling-calls
+func_001e2cc4	-O1
+func_0025765c	-Os
+func_00258f04	-Os
+func_00259424	-Os
+func_0025989c	-Os
+func_0025ae68	-Os
+func_0025d2fc	-Os
+func_00287ea8	-Os
+func_0025a170	-Os
+func_0025dc14	-Os
+func_0025e448	-Os
+func_003071a8	-Os
+func_00109dc8	-Os
+func_001ec118	-O1
+func_00147ce8	-Os
+func_0014b054	-Os
+func_0013da64	-Os
+func_0021d704	-O1
+func_002ee458	-O2 -G0
+func_00339db8	-G0 -fno-optimize-sibling-calls
+func_002efb30	-fno-optimize-sibling-calls
+func_001e3144	-O1
+func_001e34a0	-O1
+func_0021e028	-O1
+func_0023d424	-fno-schedule-insns
+func_00109f24	-Os
+func_0024df58	-Os
+func_0021fe20	-O1
+func_0019fad4	-Os
+func_00185c2c	-Os
+func_001f52fc	-O1
+func_0025b32c	-Os -G0
+func_002099b4	-O1
+func_0022f394	-O1
+func_001e80ec	-O1
+func_0025f0d0	-Os
+func_0022926c	-O1
+func_0016d35c	-Os
+func_00270130	-Os
+func_00284388	-Os
+func_00230278	-O1
+baseelf_6	-Os
+func_0025d6cc	-Os
+func_0025e9c0	-Os
+func_00319a68	-G0
+func_001d7e5c	-Os -fno-schedule-insns
+func_00258f80	-Os
+func_003196b0	-Os -fno-schedule-insns2
+func_00334640	-O2 -G0
+func_00338148	-O2 -G0
+func_0033f150	-O2 -G0
+func_00343660	-O2 -G0
+func_003444d8	-O2 -G0
+func_003131f0	-O2 -G0
+func_00313220	-O2 -G0
+func_003132a0	-O2 -G0
+func_00313460	-O2 -G0
+func_002de570	-O2 -G0
+func_00319838	-O2 -G0
+func_00304cf8	-Os
+func_00151ac8	-Os
+func_001a8de4	-Os
+func_001ccfb0	-Os
+func_002e6a18	-Os
+func_002e6ac8	-Os
+func_002e99d8	-Os
+func_002e9a08	-Os
+func_002e9a70	-Os
+func_001dea24	-Os
+func_00337a40	-O2 -G0
+func_0032e6b8	-O2 -G0
+func_002e88f0	-Os
+func_002e8950	-Os
+func_002e8a10	-Os
+func_00140ca8	-Os
+func_0033bfc0	-Os
+func_0024e860	-Os
+func_00245e3c	-Os
+func_002e5478	-O2 -G0
+func_00260728	-Os
+func_002b30c0	-G0
+func_00305440	-Os
+func_001e3f78	-O1
+func_001025f4	-Os
+func_0033a470	-Os -G0
+func_0033a558	-Os -G0
+func_0033a9c8	-Os -G0
+func_003373e0	-Os
+func_0012c350	-Os
+func_00303388	-O2
+func_003033c8	-O2
+func_00303590	-O2
+func_003035d0	-O2
+func_003036a0	-O2
+func_00304558	-O2
+func_00304598	-O2
+func_00304668	-O2
+func_00304748	-O2
+func_00303548	-O2
+func_00303610	-O2
+func_003040f8	-O2
+func_00304140	-O2
+func_003045d8	-O2
+func_00303658	-O2
+func_00304620	-O2
+func_00304508	-O2
+func_00303480	-O2
+func_00303338	-O2
+func_003036e0	-O2
+func_00303730	-O2
+func_003046a8	-O2
+func_003046f8	-O2
+func_00328a00	-O2 -G0
+func_002067f8	-O1
+func_002648f4	-O2
+func_00264928	-O2
+func_0026495c	-O2
+func_0028bcf8	-O2
+func_00303780	-O2
+func_002f0488	-O2
+func_0030feb0	-O2
+func_00313f38	-O2
+func_001e5ae4	-O1
+func_001b44e4	-Os
+func_002e45c8	-O2
+func_002f8348	-O2
+func_001dee48	-Os -fno-schedule-insns
+func_00328c70	-O2 -G0
+baseelf_29	-O1 -fno-schedule-insns
+baseelf_34	-O1 -fno-schedule-insns
+func_0016d270	-O2 -G0 -fno-schedule-insns
+func_001eb648	-O1
+func_002aab58	-O2
+func_002f5288	-O2
+func_00300148	-O2
+func_002fc1b0	-O2
+func_002ff948	-O2
+func_002e2b20	-O2
+func_003000a8	-O2
+func_0031a750	-O2
+func_00343b80	-O2
+func_002e3c78	-O2 -G0
+func_002f8a88	-O2
+func_00158a38	-O2
+func_002e17e8	-fno-schedule-insns
+func_00322830	-G0
+func_002bf1b0	-Os
+func_00342e70	-Os
+func_00323da8	-O2
+func_002a79b8	-G0
+func_0033e070	-G0
+func_00334430	-G0
+func_0013cb94	-O2
+func_0031a708	-G0
+func_00320ad8	-Os -G0
+baseelf_82	-O1
+func_00340488	-G0
+func_003404f0	-G0
+LibgccCommon_60	-O2
+func_0027102c	-O2 -fno-schedule-insns
+func_00194b80	-O2
+func_00194bf8	-O2
+func_002ea918	-O2
+func_002fb100	-O2
+func_002fb140	-O2
+func_002e4060	-G0
+func_002e7b68	-G0
+func_00322d98	-G0
+func_0033ee80	-G0
+func_003423c0	-G0
+func_00343340	-G0
+func_0013deac	-O2 -fno-schedule-insns
+func_002e4c70	-Os -fno-schedule-insns
+func_002f2a38	-O2 -G0
+func_002f3ae0	-O2
+func_002f7f58	-O2
+func_0019f4bc	-O2
+func_002655b4	-Os
+func_002995bc	-Os
+func_001d8ba0	-Os
+func_001b5b2c	-Os -G0
+func_001ddf2c	-Os -G0
+func_002556cc	-Os
+func_00240038	-Os
+func_00255488	-Os
+func_00238a0c	-Os
+func_002e8730	-O2
+func_0013354c	-Os
+func_00250518	-Os
+func_0023e194	-Os
+func_002e8c08	-O2
+func_0012f39c	-Os
+func_0014e8d8	-Os -fno-optimize-sibling-calls
+func_00180588	-Os
+func_001924e8	-Os -fno-optimize-sibling-calls
+func_00238ac8	-Os
+func_002e86d8	-O2
+func_002e9758	-Os
+func_00300b30	-O2
+func_00300b90	-O2
+func_003261e8	-O2
+func_003274d0	-O2 -fno-schedule-insns
+func_0032bc58	-O2
+func_0032eb70	-O2
+func_0032ec50	-O2
+func_0032ecd0	-Os -G0
+func_0032ed50	-Os
+func_003312b0	-Os -G0 -fno-schedule-insns
+func_00331310	-Os -G0
+func_00339b20	-O2 -G0
+func_00224c34	-O1 -fno-schedule-insns
+func_0030eba8	-O2
+func_002e0bc0	-O2
+func_001936e8	-Os
+func_001e2c58	-O1
+func_001dda2c	-O2
+func_00197284	-O2
+func_00208e5c	-O1
+func_001f3420	-O1
+func_001e848c	-O1
+func_00323090	-Os -fno-schedule-insns
+func_00334610	-Os -G0 -fno-schedule-insns
+func_002e0d28	-O2
+func_0031d258	-O2
+func_002feb28	-O2
+func_0031d3f8	-O2
+func_0018e534	-O2
+func_003285d8	-O2
+func_0030e950	-O2
+func_002fe1a0	-O2
+func_002f26c8	-O2
+func_002ea3a8	-O2
+func_0012d79c	-O2
+func_002ebfe0	-O2
+func_001a57b4	-Os
+func_00177680	-O2
+func_001576a8	-O2
+func_0028fd24	-O2
+func_00247eb4	-Os
+func_00192090	-Os
+func_00247f84	-Os
+func_001049f0	-Os
+func_001b40d0	-Os
+func_00147dc8	-Os
+func_001b3d5c	-Os
+func_0027e5d8	-Os
+func_001b0a60	-Os
+func_0026546c	-Os
+func_001b0998	-Os
+func_0014d76c	-Os
+func_0023919c	-Os
+func_00239178	-Os
+func_001128c0	-Os
+func_00112888	-Os
+func_002fc590	-O2
+func_002ed310	-O2
+func_002e4728	-O2
+func_0024c7b4	-Os
+func_00101e98	-Os
+func_00220814	-O1
+func_00175b24	-Os
+LibmFloat_12	-Os
+func_00358da0	-O2
+func_002b1ac8	-O2
+func_001919bc	-O2
+func_0029ad78	-fno-schedule-insns
+func_00279528	-O2
+func_0018f130	-O2
+func_00312df8	-O2
+func_002f7f40	-O2
+func_002b3898	-O2
+func_002fc570	-O2
+func_00313040	-O2
+func_0013d850	-Os
+func_0013d8d8	-Os
+func_0013d984	-Os
+func_0013d6e8	-Os
+func_0013db50	-Os
+func_00331570	-G0
+func_003315d0	-G0
+func_0033e578	-G0
+func_003029d8	-G0 -fno-schedule-insns
+func_00303880	-G0 -fno-schedule-insns
+func_0033bec8	-G0 -fno-schedule-insns
+func_002c5fe8	-O1 -G0
+func_00343dd0	-O3 -G0
+func_002e3fd0	-O3 -G0
+func_0033f430	-O2 -G0 -fno-optimize-sibling-calls
+func_002486b8	-Os -G0
+func_0023f0dc	-Os
+func_001d8010	-Os
+func_001b5cd4	-Os -G0 -fno-schedule-insns -ffast-math
+func_00273c98	-Os
+func_001a7190	-Os
+func_0031dc80	-O3 -G0
+func_00333a00	-O3 -G0
+func_00336cf8	-O3 -G0
+func_00338348	-O3 -G0
+func_002ee340	-O2 -G0 -fno-optimize-sibling-calls
+func_0029be78	-Os -ffast-math
+func_0033eb88	-O3 -G0
+func_00330560	-O2 -G0 -fno-optimize-sibling-calls
+func_00338bf0	-O3 -G0
+func_0033ab30	-O2 -G0 -fno-optimize-sibling-calls
+func_00239620	-Os -G0
+baseelf_132	-Os -G0
+baseelf_65	-O1 -fno-schedule-insns -fno-guess-branch-probability
+func_00332ac0	-O3 -Os
+func_0024f024	-Os
+func_002ef130	
+func_00289aec	-Os
+func_00266e2c	-Os -G0
+func_00264274	-Os
+func_002642d4	-Os
+func_0026434c	-Os
+func_0024e0b0	-fno-schedule-insns -fno-cse-follow-jumps
+func_00225384	-O1 -G0
+func_001dde5c	-O3 -Os
+func_00320610	-G0 -fno-schedule-insns
+func_002f6ce0	-O2
+func_0030ea28	-Os -G0
+func_0032bf60	-G0 -fno-schedule-insns
+func_0011a308	-Os -fno-optimize-sibling-calls
+func_002e5f38	-O2
+func_00159ba4	-Os
+func_001fd1dc	-O1 -G0
+func_00274dd8	-Os -mno-split-addresses
+func_0018e420	-Os
+func_0033a248	-G0
+func_00132c10	-Os -fno-schedule-insns -fno-cse-follow-jumps
+baseelf_109	-O1
+func_002709b8	-Os
+func_00272528	-Os -G0
+func_0031a9f0	-O3
+func_00329fb8	-G0 -fno-schedule-insns
+func_001547f0	-Os -fno-optimize-sibling-calls
+func_001cca14	-Os
+func_003276f8	-O3 -G0
+func_002f9fa8	
+func_002efc00	-O3 -G0
+func_0023cbdc	
+func_0024c5ac	
+func_0024225c	
+func_00237e40	
+func_0024e1e8	
+func_00270bfc	
+func_00238638	
+func_002553a0	
+func_002a2bd4	
+func_001dbd38	
+func_00289cdc	
+func_002851c4	
+func_00257340	
+func_0028604c	
+func_002fc648	-O2
+func_002f59e0	
+func_00144c7c	-Os
+func_002822ac	
+func_00332568	-G0 -fno-schedule-insns
+func_0019eee8	
+func_001a9af0	
+func_0023fc74	
+func_0027af28	
+func_0027af70	
+func_0023d8d8	-O1
+func_0019f4d0	-Os -fno-schedule-insns
+func_0035d548	
+func_0021dfe0	-Os -fno-reorder-blocks
+func_0021d594	-O1
+func_002e21a0	-O2
+func_00312ec8	-O2
+func_001913a4	-Os
+func_00191348	-Os
+func_00190cfc	-Os
+func_00190dc0	-Os
+func_00190e68	-Os
+func_00190464	-Os
+func_00190570	-Os
+func_00190714	-Os
+func_001907f4	-Os
+func_001908ec	-Os
+func_001914c0	-Os
+func_001909ec	-Os
+func_0027d544	-Os
+func_00191284	-Os
+func_00190a8c	-Os
+func_001f8a8c	-O1
+func_001f8b3c	-O1
+func_001f8c00	-O1
+func_001eeaa0	-O1
+func_00181a6c	-Os
+func_001826d4	-Os
+func_0018c34c	-Os
+func_00181b8c	-Os
+func_00220854	-O1
+baseelf_145	-Os
+func_001927a0	-Os
+func_0023d268	-Os
+func_00195b8c	-Os
+func_001faa20	-O1
+func_00278c74	-Os
+func_001958cc	-Os
+func_00191044	-Os
+func_0024c0e0	-Os
+func_00221e8c	-O1 -fno-strength-reduce
+func_0024ca4c	-Os -fno-guess-branch-probability
+baseelf_183	-Os
+func_001021d4	-Os
+func_001d9b08	-Os
+func_002707bc	-Os

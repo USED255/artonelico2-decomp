@@ -11,8 +11,12 @@
 # 依赖：自备正版光盘的 SLPS_258.19 与原版 EE 工具链（见 docs/BUILD.md、toolchain.lock.json）。
 SHELL := /bin/bash
 PY ?= python3
-NAME ?= SLPS_258.19
-DRIVER := $(PY) tools/build/decomp_build.py --root . --layout flat --name $(NAME)
+# The target name. Do not call it `NAME`: `?=` yields to an environment variable, and a generic
+# `NAME` is common in containers and CI images, which would silently change the build target.
+# 目标名。不要叫 `NAME`：`?=` 会让位给环境变量，而容器/CI 镜像里常有一个通用的 `NAME`，
+# 那会悄悄改掉构建目标（见 P-160）。
+TARGET_NAME ?= SLPS_258.19
+DRIVER := $(PY) tools/build/decomp_build.py --root . --layout flat --name $(TARGET_NAME)
 GAME ?= orig/SLPS_258.19
 # Parallelism for the assembler and the compiler. The build scripts read JOBS (default 4).
 # Follow the machine instead of a hard-coded 4: the CI runner has 4 vCPU, a bigger machine
@@ -23,7 +27,7 @@ export JOBS
 
 .DEFAULT_GOAL := help
 
-.PHONY: help configure rom split build build-fast report progress delta check check-tools check-tests check-compiler check-pr clean
+.PHONY: help configure rom split build build-fast report progress delta check check-tools check-tests check-compiler check-source-rules check-pr clean
 
 help:
 	@echo "Ar tonelico II matching decompilation - available targets"
@@ -84,7 +88,7 @@ progress:
 delta:
 	@$(DRIVER) delta --base "$(BASE)"
 
-check: check-tools check-tests check-compiler
+check: check-tools check-tests check-compiler check-source-rules
 	@$(PY) tools/check/check_public_repo.py --check
 
 check-compiler:
@@ -115,6 +119,14 @@ check-tests:
 	@$(PY) tools/check/test_workflow_contract.py
 	@$(PY) tools/check/test_public_repo.py
 	@$(PY) tools/check/test_at2_io.py
+	@$(PY) tools/check/test_source_rules.py
+	@$(PY) tools/check/test_retractions.py
+
+# Source-shape rules: no whole-function asm, no copied listing, no unapproved
+# instruction asm, no undocumented register binding, no dead/dummy/identity tricks.
+# `src/matched` 的来源形态规则：整函数汇编、指令 asm、无证据的寄存器固定、死赋值/恒等技巧。
+check-source-rules:
+	@$(PY) tools/check/check_source_rules.py --check
 
 check-pr:
 	@test -n "$(BASE)" || { echo "usage: make check-pr BASE=<git-ref> (compare that ref with HEAD)"; exit 2; }

@@ -31,6 +31,7 @@ EECC="${EECC:-$HOME/eecc}"
 OD="${OD:-$HOME/ps2dev/ee/bin/mips64r5900el-ps2-elf-objdump}"
 W="$(cd "$(dirname "$0")/.." && pwd)"
 ELF="$W/../out/binaries/SLPS_258.19"
+mkdir -p "$W/../.tmp"
 TMP="$(mktemp -d "$W/../.tmp/m0jp.XXXXXX")"
 trap 'rm -rf "$TMP"' EXIT
 

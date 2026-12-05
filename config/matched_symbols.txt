@@ -1475,7 +1475,6 @@ func_00235cb0    # permuter
 func_00235ccc    # permuter
 func_00235ce8    # permuter
 func_00235d04    # permuter
-func_00235ec8    # permuter
 func_00235ee4    # ghidra_draft:-O1
 func_00235f00    # permuter
 func_00235f1c    # permuter
@@ -2398,7 +2397,6 @@ func_002eb478    # ghidra_draft:-O2
 func_002eb490    # ghidra_draft:-O2
 func_002eb568    # permuter
 func_002ebc08    # ghidra_draft:-O2
-func_002ebc28    # llm_draft
 func_002ebc40    # ghidra_draft:-O2
 func_002ebea0    # ghidra_draft:-O2
 func_002ec240    # permuter
@@ -2411,7 +2409,6 @@ func_002ec4e8    # ghidra_draft:-O2
 func_002ec570    # wrapper_o2_tail
 func_002ec588    # empty
 func_002ecb40    # permuter
-func_002ecb60    # llm_draft
 func_002ecda0    # mem_pair
 func_002ece68    # llm_draft
 func_002ece80    # llm_draft
@@ -3628,7 +3625,6 @@ func_00236a00    # llm_draft+jtbl
 func_002650c4    # llm_draft
 func_00192644    # llm_draft
 func_00346518    # llm_draft
-func_00343630    # llm_draft+permuter
 func_0014d130    # llm_draft+permuter
 func_0028fcc0    # llm_draft+permuter
 func_0010838c    # llm_draft+permuter
@@ -4044,9 +4040,6 @@ sifcmd_5    # cri_draft
 sysmem_3    # cri_draft
 func_002efab8    # cri_draft
 func_00325db0    # cri_draft
-func_001002f8    # hand_c
-func_00100370    # hand_c
-func_0035ee88    # hand_c
 func_002b3828    # cri_draft
 func_002b38d8    # cri_draft
 func_002b38e8    # cri_draft
@@ -4550,7 +4543,6 @@ func_0030c900    # ghidra_draft manual
 func_0029a930    # ghidra_draft manual
 func_002e6aa8    # ghidra_draft manual
 func_001d708c    # ghidra_draft manual
-baseelf_61    # ghidra_draft manual
 func_0018ea04    # ghidra_draft manual
 func_00273e38    # ghidra_draft manual
 func_00192134    # ghidra_draft manual
@@ -4812,3 +4804,856 @@ func_002e4170    # ghidra_draft manual
 func_002bb580    # ghidra_draft manual
 func_003018e8    # ghidra_draft manual
 baseelf_14    # ghidra_draft manual
+func_00300288    # manual: near-twin of 003002c8, base-first addu order
+func_0033f1d0    # manual: 033f180 减量对偶，同全局 83C990/83C9A0
+func_0013c97c    # manual: 0013c934 五参孪生，4 参尾调
+func_0013c83c    # manual: 0013c83c/0013c97c 五参孪生对
+func_0033dc18    # manual: 0033dab8 近孪生，单输出 + register v1
+func_002e4300    # manual: 002e4228 同码孪生（9/Another callee，a/c 角色互换）
+func_00193020    # manual: 00192e68 族，前置 0018d9fc 调用 + +0x14 取字
+func_00192fd4    # manual: 00192e68 族，前置 0018d9fc 调用 + +2 取符号字节
+func_0013c734    # manual: 0013c83c 七参孪生，六参尾调 0013d3cc
+func_0030e7a0    # manual: 002fc758 族 64 位双拷贝（cri -O2）
+func_002dedd0    # ghidra_draft manual
+func_0011299c    # ghidra_draft manual
+func_00112960    # ghidra_draft manual
+func_00321988    # ghidra_draft manual
+baseelf_119    # ghidra_draft manual
+func_002ecdb0    # ghidra_draft manual
+func_002ecdf8    # ghidra_draft manual
+func_001145b0    # ghidra_draft manual
+func_001eb128    # ghidra_draft manual
+func_0031d6e8    # ghidra_draft manual
+func_002f3dc8    # ghidra_draft manual
+func_0025e2f4    # ghidra_draft manual
+func_00305af0    # ghidra_draft manual
+func_0031d320    # ghidra_draft manual
+func_001a3524    # ghidra_draft manual
+func_001a34d4    # ghidra_draft manual
+LibcStdlib_34    # ghidra_draft manual
+func_0019cfc0    # ghidra_draft manual
+func_003697d8    # ghidra_draft manual
+func_0016d61c    # ghidra_draft manual
+func_002a1f78    # ghidra_draft manual
+func_00104f40    # ghidra_draft manual
+func_00104fa0    # ghidra_draft manual
+func_0022afc4    # ghidra_draft manual
+func_002edb48    # ghidra_draft manual
+func_002edbb0    # ghidra_draft manual
+func_00346398    # ghidra_draft manual
+func_0018081c    # ghidra_draft manual
+func_002bd208    # ghidra_draft manual
+eekernel_133    # ghidra_draft manual
+func_002efa48    # ghidra_draft manual
+func_001b5258    # ghidra_draft manual
+func_002bcce8    # ghidra_draft manual
+func_002bcd28    # ghidra_draft manual
+func_002aa8d0    # ghidra_draft manual
+func_002aa910    # ghidra_draft manual
+func_001f7294    # ghidra_draft manual
+func_002e1c90    # ghidra_draft manual
+func_00247dd4    # ghidra_draft manual
+func_00247e14    # ghidra_draft manual
+func_0018d974    # ghidra_draft manual
+func_002ec6c8    # ghidra_draft manual
+func_0032f480    # ghidra_draft manual
+func_00247f10    # ghidra_draft manual
+func_00248038    # ghidra_draft manual
+func_00324b48    # ghidra_draft manual
+func_001686f4    # m2c_draft trick-sweep
+func_002f77e8    # ghidra_draft manual
+func_00272c24    # ghidra_draft manual
+func_002edea8    # ghidra_draft manual
+func_002edef0    # ghidra_draft manual
+func_002ebdc8    # ghidra_draft manual
+func_001fbea0    # ghidra_draft manual
+func_0024795c    # ghidra_draft manual
+func_00221594    # ghidra_draft manual
+func_0015f4d4    # ghidra_draft manual
+func_00272c6c    # ghidra_draft manual
+func_00324790    # ghidra_draft manual
+func_001422cc    # ghidra_draft manual
+func_0031a7b8    # ghidra_draft manual
+func_0032e168    # ghidra_draft manual
+func_00272aa0    # ghidra_draft manual
+func_00266454    # ghidra_draft manual
+func_002e0330    # ghidra_draft manual
+func_00234c08    # ghidra_draft manual
+func_0033dc80    # ghidra_draft manual
+func_0031a860    # ghidra_draft manual
+func_0031a808    # ghidra_draft manual
+func_0032f110    # ghidra_draft manual
+func_00336070    # ghidra_draft manual
+func_0033eb30    # ghidra_draft manual
+func_00192f78    # ghidra_draft manual
+func_001064e0    # ghidra_draft manual
+func_00314180    # ghidra_draft manual
+func_002f3c00    # ghidra_draft manual
+func_0030e6c8    # ghidra_draft manual
+func_002e7600    # manual match (match-6000-v)
+func_00369720    # manual match (match-6000-v)
+func_0031fa78    # manual match (match-6000-v)
+func_00144974    # manual match (match-6000-v)
+func_0010ccb8    # manual match (match-6000-v)
+func_00322310    # manual match (match-6000-v)
+func_001b07f0    # ghidra_draft manual
+func_001449d8    # ghidra_draft manual
+func_001f3238    # ghidra_draft manual
+func_00242a48    # ghidra_draft manual
+func_00265408    # ghidra_draft manual
+func_0027ab08    # ghidra_draft manual
+func_0029b028    # ghidra_draft manual
+func_0010a800    # ghidra_draft manual
+func_0013c788    # ghidra_draft manual
+func_00144f50    # ghidra_draft manual
+func_00155b04    # ghidra_draft manual
+func_0019f0f8    # ghidra_draft manual
+func_001b121c    # ghidra_draft manual
+func_00247804    # ghidra_draft manual
+func_0027e86c    # ghidra_draft manual
+func_0028fa70    # ghidra_draft manual
+func_0029e0d8    # ghidra_draft manual
+func_002a2df4    # ghidra_draft manual
+func_002de7a0    # ghidra_draft manual
+func_002fa868    # ghidra_draft manual
+func_002de260    # ghidra_draft manual
+func_002ed2a0    # ghidra_draft manual
+func_003031c8    # ghidra_draft manual
+func_00303238    # ghidra_draft manual
+func_0035f438    # ghidra_draft manual
+func_002e1068    # ghidra_draft manual
+func_00313df8    # ghidra_draft manual
+func_0011421c    # ghidra_draft manual
+func_00235b0c    # ghidra_draft manual
+func_00237800    # ghidra_draft manual
+baseelf_53    # ghidra_draft manual
+func_0029b624    # ghidra_draft manual
+func_00275658    # ghidra_draft manual
+func_002f7870    # ghidra_draft manual
+func_0032f588    # manual_match_ae
+baseelf_23    # manual_match_ae
+func_0021dad8    # manual_match_ae
+func_00312718    # manual_match_af
+func_001efdfc    # manual_match_ag
+func_00313c20    # manual_match_ah
+func_00332ce0    # manual_match_ah
+func_001fd60c    # manual_match_ai
+func_0018da28    # manual_match_aj
+func_0010e414    # manual_match_ak
+func_0018fcf4    # manual_match_ak
+func_002ee8d8    # manual_match_ak
+func_00307238    # manual_match_al
+func_003125f0    # manual_match_al
+func_0023e338    # manual_match_al
+func_0031f3a8    # manual_match_al
+func_001dc1c0    # manual_match_al
+func_001e3650    # manual_match_al
+func_00203360    # manual_match_al
+func_00246c94    # manual_match_am
+func_00246d08    # manual_match_am
+func_00109e7c    # manual_match_am
+func_002ef700    # manual_match_an
+func_0018fc28    # manual_match_an
+func_00266670    # manual_match_an
+func_00155b70    # manual_match_an
+func_00147024    # manual_match_ao
+func_0023585c    # manual_match_ao
+func_001a5e00    # manual_match_ap
+func_00135f2c    # manual_match_ap
+func_00235d60    # manual_match_ap
+func_001068c8    # manual_match_ap
+func_002e8420    # manual_match_aq
+func_002ff320    # manual_match_aq
+func_00314318    # manual_match_aq
+func_002f1370    # ghidra_draft manual
+func_00312198    # ghidra_draft manual
+func_0033d638    # manual_match_au
+func_002ffc68    # ghidra_draft manual
+func_00288580    # ghidra_draft manual
+func_0027e018    # manual_match_aw
+func_0027e518    # manual_match_aw
+func_001b4384    # manual_match_aw
+func_002fba50    # manual_match_ax
+func_002f2620    # manual_match_ax
+func_0013d7a8    # manual_match_ax
+func_00299afc    # manual_match_ax
+func_00145734    # manual_match_ay
+func_002e19b8    # manual_match_az
+func_0026521c    # manual_match_ba
+func_002652d4    # manual_match_ba
+func_0022292c    # manual_match_ba
+func_0021d648    # manual_match_ba
+func_00260670    # manual_match_ba
+func_002f23f8    # manual_match_ba
+func_0028382c    # manual_match_bb
+LibgccCommon_56    # manual_match_bb
+LibgccCommon_58    # manual_match_bb
+LibgccCommon_59    # manual_match_bb
+func_002e3368    # manual_match_bb
+func_002e4618    # manual_match_bc
+func_00333bb8    # manual_match_bc
+func_00305670    # manual_match_bc
+func_0014e3f0    # manual_match_bc
+LibgccCommon_57    # manual_match_bc
+func_001e2cc4    # manual_match_bc
+func_002fb000    # manual_match_bd
+func_001615e0    # manual_match_bd
+func_00132e70    # manual_match_be
+func_0025765c    # manual_match_be
+func_00258f04    # manual_match_be
+func_00259424    # manual_match_be
+func_0025989c    # manual_match_be
+func_0025ae68    # manual_match_be
+func_0025d2fc    # manual_match_be
+func_00287ea8    # manual_match_be
+func_0032c730    # manual_match_be
+func_002f8fd0    # ghidra_draft manual
+func_002ef5b8    # ghidra_draft manual
+func_0025a170      # manual_match_bg
+func_0025dc14      # manual_match_bg
+func_0025e448      # manual_match_bg
+func_003071a8      # manual_match_bg
+func_00109dc8      # manual_match_bg
+func_001ec118      # manual_match_bg
+func_00336250      # manual_match_bh
+func_0010b8b4      # manual_match_bh
+func_00147ce8      # manual_match_bh
+func_0014b054      # manual_match_bh
+func_0026f574      # manual_match_bi
+func_0013da64    # manual_match_bj
+func_0030ede0    # manual_match_bj
+func_0024011c      # manual_match_bk
+func_00242534      # manual_match_bk
+func_002fa300    # ghidra_draft manual
+func_0025f7e4    # ghidra_draft manual
+func_0021d704    # manual_match_bm
+func_00287094    # manual_match_bm
+func_002ee458    # manual_match_bm
+func_002ef648    # manual_match_bm
+func_003426c8    # manual_match_bo
+func_0031e1c8    # manual_match_bo
+func_00339db8    # manual_match_bo
+func_002efb30    # manual_match_bo
+func_001e3144    # manual_match_bo
+func_001e34a0    # manual_match_bo
+func_0021e028    # manual_match_bo
+func_00303aa0    # manual_match_bp
+func_00303c28    # manual_match_bp
+func_0030c828    # manual_match_bq
+func_0030c758    # manual_match_br
+func_001a1520    # hand_c manual
+func_0023d424    # hand_c manual -fno-schedule-insns
+func_0035dc88    # hand_c manual
+func_0025bd04    # ghidra_draft manual
+func_00109f24    # hand_c manual -Os
+func_0024df58    # hand_c manual -Os
+func_0021fe20    # hand_c manual -O1
+func_0019fad4    # hand_c manual -Os
+func_00185c2c    # hand_c manual -Os
+func_00283734    # hand_c manual 默认参数
+func_001f52fc    # hand_c manual -O1
+func_002f8618    # hand_c manual 默认参数
+func_00197180    # hand_c manual 默认参数
+func_0036b1f0    # hand_c manual 默认参数
+func_0025b32c    # hand_c manual -Os -G0
+func_002099b4    # ghidra_draft manual
+func_0022f394    # ghidra_draft manual
+func_001e80ec    # ghidra_draft manual
+func_0023b80c    # hand_c manual 默认参数
+func_0025f0d0    # ghidra_draft manual
+func_0028bedc    # ghidra_draft manual
+func_002ef460    # ghidra_draft manual
+func_0022926c    # ghidra_draft manual
+func_0016d35c    # hand_c manual -Os
+func_00270130    # hand_c manual -Os
+func_00284388    # hand_c manual -Os
+func_00230278    # hand_c manual -O1
+baseelf_6    # hand_c manual nt -Os
+func_0025d6cc    # hand_c manual nt -Os
+func_0025e9c0    # hand_c manual nt -Os
+func_00319a68    # hand_c manual nt -G0
+func_003353e8    # hand_c manual nt
+func_001d7e5c    # hand_c manual nt -Os -fno-schedule-insns
+func_00258f80    # hand_c manual nt -Os
+func_003196b0    # hand_c manual nt -Os -fno-schedule-insns2
+func_00334640    # hand_c manual nt -O2 -G0
+func_00338148    # hand_c manual nt -O2 -G0
+func_0033f150    # hand_c manual nt -O2 -G0
+func_00343660    # hand_c manual nt -O2 -G0
+func_003444d8    # hand_c manual nt -O2 -G0
+func_003131f0    # hand_c manual nt -O2 -G0
+func_00313220    # hand_c manual nt -O2 -G0
+func_003132a0    # hand_c manual nt -O2 -G0
+func_00313460    # hand_c manual nt -O2 -G0
+func_002de570    # hand_c manual nt2 -O2 -G0 (near-twin func_00334640)
+func_00319838    # hand_c manual nt2 -O2 -G0 (near-twin func_00334640)
+func_00304cf8    # hand_c manual nt2 -Os (near-twin func_003196b0)
+func_00151ac8    # hand_c manual nt2 -Os (near-twin func_00180ad4)
+func_0018e818    # hand_c manual nt2 -O2 (near-twin func_0018e794)
+func_0018e988    # hand_c manual nt2 -O2 (near-twin func_0018e794)
+func_0018eb1c    # hand_c manual nt2 -O2 (near-twin func_0018e794)
+func_001a8de4    # hand_c manual nt2 -Os (near-twin func_00180ad4)
+func_001ccfb0    # hand_c manual nt2 -Os (near-twin func_00180ad4)
+func_0032c658    # hand_c manual nt2 -O2 (near-twin func_0032c730)
+LibgccCommon_43    # hand_c manual nt2 -O2 (near-twin LibgccCommon_57)
+func_002e6a18    # hand_c manual nt2 -Os (near-twin func_00319630)
+func_002e6ac8    # hand_c manual nt3 -Os (near-twin func_002e6a18)
+LibgccCommon_44    # hand_c manual nt3 default (near-twin LibgccCommon_56)
+LibgccCommon_45    # hand_c manual nt3 default (near-twin LibgccCommon_59)
+func_002e99d8    # hand_c manual nt3 -Os (near-twin func_00304cf8)
+func_002e9a08    # hand_c manual nt3 -Os (near-twin func_00304cf8)
+func_002e9a70    # hand_c manual nt3 -Os (near-twin func_00304cf8)
+func_001dea24    # hand_c manual nt3 -Os (near-twin func_0025dca8)
+func_00337a40    # hand_c manual nt3 -O2 -G0 (near-twin func_00330628)
+func_0032e6b8    # hand_c manual nt3 -O2 -G0 (near-twin func_00324248)
+LibgccCommon_46    # hand_c manual nt4 default (near-twin LibgccCommon_45)
+func_002e88f0    # hand_c manual nt4 -Os (near-twin func_002e87d0)
+func_002e8950    # hand_c manual nt4 -Os (near-twin func_002e87d0)
+func_002e8a10    # hand_c manual nt4 -Os (near-twin func_002e87d0)
+func_00321388    # hand_c manual nt4 default (near-twin func_00321320)
+func_00140ca8    # hand_c manual nt4 -Os (near-twin func_00140d0c)
+func_001924a0    # hand_c manual nt4 default (near-twin func_00192550)
+func_0033bfc0    # hand_c manual nt5 -Os (near-twin func_0033b498)
+func_0024e860    # hand_c manual nt5 -Os (near-twin func_0024e7fc)
+func_0015183c    # hand_c manual nt5 default (near-twin baseelf_102)
+func_00245e3c    # hand_c manual nt5 -Os (near-twin func_001a021c)
+func_002e5478    # hand_c manual nt5 -O2 -G0 (near-twin func_002e6690)
+func_00260728    # hand_c manual nt5 -Os (near-twin func_001a0318)
+func_002f7a80    # hand_c manual nt6 default (near-twin func_002f7a50)
+func_0033fc60    # hand_c manual nt6 default (near-twin func_0033bdb0)
+func_002b30c0    # hand_c manual nt6 -G0 (near-twin func_00307990)
+func_002e8888    # hand_c manual nt6 default (near-twin func_002e88f0)
+func_002e8670    # hand_c manual nt6 default (near-twin func_0031e888)
+func_002ec0e8    # hand_c manual nt6 default (near-twin func_002f9950)
+func_002e7020    # hand_c manual nt7 default (near-twin func_002e3138)
+func_00305440    # hand_c manual nt7 -Os (near-twin func_00324c18)
+loadcore_22    # hand_c manual nt7 default (near-twin func_0028fc0c)
+func_001e3f78    # hand_c manual nt7 -O1 (near-twin func_001e3fc8)
+func_0031f010    # hand_c manual nt7 default (near-twin func_0031e728)
+func_003345b0    # hand_c manual nt7 default (near-twin func_0031e728)
+func_002442f4    # hand_c manual nt7 default (near-twin func_0023d7f8)
+func_001025f4    # hand_c manual nt7 -Os (near-twin func_00146974)
+func_0024f4c8    # hand_c manual nt8 default (near-twin func_002442f4)
+func_00132eec    # hand_c manual nt8 default (near-twin func_00132e70)
+func_0033a470    # hand_c manual nt8 -Os -G0 (near-twin func_0033ab00)
+func_0033a558    # hand_c manual nt8 -Os -G0 (near-twin func_0033ab00)
+func_0033a9c8    # hand_c manual nt9 -Os -G0 (exact twin func_0033a470)
+func_003373e0    # hand_c manual nt9 -Os (near-twin func_00329320)
+func_0012c350    # hand_c manual nt10 -Os (near-twin nt10 lhu+sll/sra+blez 0.800; twin func_0012c30c)
+func_0014efd4    # hand_c manual nt10 default (near-twin nt10 float wrapper 0.800; twin func_00244240)
+LibcStdio_21    # hand_c manual nt10 default (near-twin nt10 struct buf + global 0.800; twin func_003697d8)
+func_00303388    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter 0.800; twin func_00125be4)
+func_003033c8    # hand_c manual nt10 -O2 (near-twin nt10 beql word getter 0.800; twin func_00125be4)
+func_00303590    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter 0x21; twin func_00125be4)
+func_003035d0    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter 0x22; twin func_00125be4)
+func_003036a0    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter 0x24; twin func_00125be4)
+func_00304558    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter cb2 0x21; twin func_00125be4)
+func_00304598    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter cb2 0x22; twin func_00125be4)
+func_00304668    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter cb2 0x24; twin func_00125be4)
+func_00304748    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter cb2 0x27; twin func_00125be4)
+func_00303548    # hand_c manual nt10 -O2 (near-twin nt10 beql byte->call getter 0.788; twin func_00325050)
+func_00303610    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter &1 0.774; twin func_00125be4)
+func_003040f8    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter &0xF 0.774; twin func_00125be4)
+func_00304140    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter >>4 0.774; twin func_00125be4)
+func_003045d8    # hand_c manual nt10 -O2 (near-twin nt10 beql byte getter &1 cb2 0.774; twin func_00125be4)
+func_00303658    # hand_c manual nt11 -O2 (near-twin nt11 beql byte getter &0x10>>4 0.971; twin func_00303610)
+func_00304620    # hand_c manual nt11 -O2 (near-twin nt11 beql byte getter &0x10>>4 0.971; twin func_00303610)
+func_00304508    # hand_c manual nt11 -O2 (near-twin nt11 beql u16 getter 0xA/0xB 0.919; twin func_00303610)
+func_00303480    # hand_c manual nt11 -O2 (near-twin nt11 lhu 0xFFFF guard 0.882; twin func_00303388)
+func_00303338    # hand_c manual nt11 -O2 (near-twin nt11 byte guard==2 0.800; twin func_00303388)
+func_003036e0    # hand_c manual nt11 -O2 (near-twin nt11 byte getter +0x25 0.865; twin func_00303548)
+func_00303730    # hand_c manual nt11 -O2 (near-twin nt11 byte getter +0x26 0.865; twin func_00303548)
+func_003046a8    # hand_c manual nt11 -O2 (near-twin nt11 cb2 byte getter +0x25 0.865; twin func_00303548)
+func_003046f8    # hand_c manual nt11 -O2 (near-twin nt11 cb2 byte getter +0x26 0.865; twin func_00303548)
+func_00328a00    # hand_c manual nt11 -O2 -G0 (near-twin nt11 m2c guard/rounding 0.800; twin func_00328aa8)
+func_002067f8    # hand_c manual nt12 -O1 (near-twin nt12 buf struct 0.853; twin func_00208924)
+func_002648f4    # hand_c manual nt12 default (near-twin nt12 v4si dest copy +0x10 0.846; twin func_001ed850)
+func_00264928    # hand_c manual nt12 default (near-twin nt12 v4si dest copy +0x20 0.846; twin func_001ed850)
+func_0026495c    # hand_c manual nt12 default (near-twin nt12 v4si dest copy +0x30 0.846; twin func_001ed850)
+func_0028bcf8    # hand_c manual nt12 default (near-twin nt12 byte guard at +0x23DE 0.833; twin func_00289abc)
+func_00303780    # hand_c manual nt13 -O2 (near-twin nt13 word guard +0xC byte getter +0x27 0.791; twin func_003036e0)
+func_002f0488    # hand_c manual nt13 -O2 (near-twin nt13 call + field increment +0x3818 0.789; twin func_002ebe50)
+func_0030feb0    # hand_c manual nt13 -O2 (near-twin nt13 callback slot store + jalr 0.800; twin func_00322750)
+func_00313f38    # hand_c manual nt13 -O2 (near-twin nt13 same-shape sibling 0.800; twin func_00322750)
+func_001e5ae4    # hand_c manual nt14 -O1 (near-twin nt14 0x38B0 stride guard 0.791; twin func_001e5704)
+func_001b44e4    # hand_c manual nt14 -Os (near-twin nt14 float min loop 0.790; twin func_001b4384)
+func_002e45c8    # hand_c manual nt15 cri -O2 (near-twin nt15 0.780; twin func_002e51a8)
+func_002f8348    # hand_c manual nt15 cri -O2 (near-twin nt15 0.757; twin func_002f3dc8; v1/v0 pins)
+func_001dee48    # hand_c manual nt15 -Os -fno-schedule-insns (near-twin nt15 0.762; twin func_0019cfc0)
+func_00328c70    # hand_c manual nt16 cri -O2 -G0 (near-twin nt16 0.784; twin func_00328a00)
+baseelf_29    # hand_c manual nt16 game -O1 -fno-schedule-insns (near-twin nt16 0.783; twin func_001686f4)
+baseelf_34    # hand_c manual nt16 game -O1 -fno-schedule-insns (sibling of baseelf_29)
+func_0016d270    # hand_c manual nt16 game -O2 -G0 -fno-schedule-insns (near-twin nt16 0.783; twin func_0016a470)
+func_0010a008    # hand_c manual nt17 game -O2 (near-twin nt17 0.784; twin func_0010a250)
+func_001d710c    # hand_c manual nt17 game -O2 (near-twin nt17 0.750; twin func_0012da10)
+func_001d7130    # hand_c manual nt17 game -O2 (sibling of func_001d710c, same adapted template)
+func_001eb648    # hand_c manual nt18 game -O1 (near-twin nt18 0.759; twin func_00255798)
+func_002aab58    # hand_c manual nt18 cri -O2 (near-twin nt18 0.750; twin func_0013f618; store order a/b/c/d/f)
+func_002f5288    # nt19 blocked:schedule revival, 100% objdiff
+func_00300148    # nt19 ghidra draft 100%
+func_002fc1b0    # nt19 store-order, 100% objdiff
+func_002ff948    # nt19 store-order, 100% objdiff
+func_002e2b20    # nt19 ghidra draft 100%
+func_003000a8    # nt19 ghidra draft 100%
+func_0031a750    # nt19 ghidra draft 100%
+func_00343b80    # nt19 movz polarity, 100% objdiff
+func_002e3c78    # nt19 -G0 absolute, 100% objdiff
+func_002f8a88    # nt19 call-name fix, 100% objdiff
+func_00158a38
+func_002e17e8
+func_00322830
+func_002bf1b0
+func_00342e70
+func_00323da8
+func_002a79b8
+func_0033e070
+func_00334430
+func_0013cb94    # ghidra_draft manual nt22
+func_0031a708    # ghidra_draft manual nt22
+func_00320ad8    # ghidra_draft manual nt22
+baseelf_82    # ghidra_draft manual nt22
+func_00340488    # ghidra_draft manual nt22
+func_003404f0    # ghidra_draft manual nt22
+LibgccCommon_60    # ghidra_draft manual nt22
+func_0027102c    # ghidra_draft manual nt22
+func_00194b80    # ghidra_draft manual nt22
+func_00194bf8    # ghidra_draft manual nt22
+func_002ea918    # ghidra_draft manual nt22
+func_002fb100    # ghidra_draft manual nt22
+func_002fb140    # ghidra_draft manual nt22
+func_002e4060    # ghidra_draft manual nt22
+func_002e7b68    # ghidra_draft manual nt22
+func_00322d98    # ghidra_draft manual nt22
+func_0033ee80    # ghidra_draft manual nt22
+func_003423c0    # ghidra_draft manual nt22
+func_00343340    # ghidra_draft manual nt22
+func_0013deac    # ghidra_draft manual nt22
+func_002e4c70    # ghidra_draft manual nt23
+func_002f2a38    # ghidra_draft manual nt23
+func_002f3ae0    # ghidra_draft manual nt23
+func_002f7f58    # ghidra_draft manual nt23
+func_0019f4bc    # ghidra_draft manual nt24
+func_002655b4    # m2c_draft manual nt25
+func_002995bc    # m2c_draft manual nt25
+func_001d8ba0    # m2c_draft manual nt25
+func_001b5b2c    # m2c_draft manual nt25
+func_001ddf2c    # m2c_draft manual nt25
+func_002556cc    # m2c_draft manual nt25
+func_00240038    # m2c_draft manual nt25
+func_00255488    # m2c_draft manual nt25
+func_00238a0c    # m2c_draft manual nt25
+func_002e8730    # m2c_draft manual nt25
+func_0013354c    # m2c_draft manual nt25
+func_00250518    # m2c_draft manual nt25
+func_0023e194    # m2c_draft manual nt25
+func_002e8c08    # m2c_draft manual nt25
+func_0012f39c    # m2c_draft manual nt26
+func_0014e8d8    # m2c_draft manual nt26
+func_00180588    # m2c_draft manual nt26
+func_001924e8    # m2c_draft manual nt26
+func_00238ac8    # m2c_draft manual nt26
+func_002e86d8    # m2c_draft manual nt26
+func_002e9758    # m2c_draft manual nt26
+func_00300b30    # m2c_draft manual nt26
+func_00300b90    # m2c_draft manual nt26
+func_003261e8    # m2c_draft manual nt26
+func_003274d0    # m2c_draft manual nt26
+func_0032bc58    # m2c_draft manual nt26
+func_0032eb70    # m2c_draft manual nt26
+func_0032ec50    # m2c_draft manual nt26
+func_0032ecd0    # m2c_draft manual nt26
+func_0032ed50    # m2c_draft manual nt26
+func_003312b0    # m2c_draft manual nt26
+func_00331310    # m2c_draft manual nt26
+func_00339b20    # m2c_draft manual nt26
+func_00224c34    # m2c_draft manual nt27
+func_0030eba8    # m2c_draft manual nt27
+func_002e0bc0    # m2c_draft manual nt27
+func_001936e8    # m2c_draft manual nt28
+func_001e2c58    # m2c_draft manual nt28
+func_001dda2c    # m2c_draft manual nt28
+func_00197284    # m2c_draft manual nt28
+func_00208e5c    # m2c_draft manual nt28
+func_001f3420    # m2c_draft manual nt29
+func_001e848c    # shape_library manual nt29
+func_00323090    # shape_library manual nt29
+func_00334610    # shape_library manual nt29
+func_002e0d28    # shape_library manual nt29
+func_0031d258    # shape_library manual nt29
+func_002feb28    # shape_library manual nt29
+func_0031d3f8    # shape_library manual nt29
+func_0018e534    # shape_library manual nt29
+func_003285d8    # shape_library manual nt29
+func_0030e950    # shape_library manual nt30
+func_002fe1a0    # shape_library manual nt30
+func_002f26c8    # shape_library manual nt30
+func_002ea3a8    # shape_library manual nt30
+func_0012d79c    # shape_library manual nt30
+func_002ebfe0    # shape_library manual nt31
+func_001a57b4    # shape_library manual nt31
+func_00177680    # shape_library manual nt31
+func_001576a8    # shape_library manual nt31
+func_0028fd24    # shape_library manual nt31
+func_00247eb4    # shape_library manual nt32
+func_00192090    # shape_library manual nt32
+func_00247f84    # shape_library manual nt32
+func_001049f0    # shape_library manual nt32
+func_001b40d0    # shape_library manual nt32
+func_00147dc8    # shape_library manual nt32
+func_001b3d5c    # shape_library manual nt32
+func_0027e5d8    # shape_library manual nt32
+func_001b0a60    # shape_library manual nt32
+func_0026546c    # shape_library manual nt32
+func_001b0998    # shape_library manual nt33
+func_0014d76c    # shape_library manual nt33
+func_0023919c    # shape_library manual nt33
+func_00239178    # shape_library manual nt33
+func_001128c0  # manual-match nt35 (game -Os, C-only)
+func_00112888  # manual-match nt35 (game -Os, C-only)
+func_002fc590  # manual-match nt35 (cri -O2, C-only)
+func_002ed310  # manual-match nt35 (cri -O2, C-only)
+func_002e4728  # manual-match nt35 (cri -O2, C-only)
+
+# match-6000-nt36: 5 verified manual C matches (5355 -> 5360 unique)
+func_0024c7b4  # manual-match nt36 (game -Os/-O1, C-only)
+func_00101e98  # manual-match nt36 (game -Os/-O1, C-only)
+func_00220814  # manual-match nt36 (game -Os/-O1, C-only)
+func_00175b24  # manual-match nt36 (game -Os/-O1, C-only)
+
+# match-6000-nt37: 2 verified manual real-C matches (5360 -> 5362 unique)
+LibmFloat_12  # manual-match nt37 (game -Os, C-only)
+func_00358da0  # manual-match nt37 (game -O2, C-only)
+
+# match-6000-nt38: 8 verified manual real-C matches (5362 -> 5370 unique)
+func_002b1ac8  # manual-match nt38 (cri -O2, float lerp, C-only)
+func_001919bc  # manual-match nt38 (game -O2, byte clamp + signext, C-only)
+func_0029ad78  # manual-match nt38 (game -fno-schedule-insns, 1LL<<48, C-only)
+func_00279528  # manual-match nt38 (game -O2, pinned index pointer + product-first addu, C-only)
+func_0018f130  # manual-match nt38 (game -O2, table byte store + addu operand order, C-only)
+
+# match-6000-nt39: 3 verified manual real-C matches (5370 -> 5373 unique)
+func_00312df8  # manual-match nt39 (cri -O2, loop forwarder stride 0x18, C-only)
+func_002f7f40  # manual-match nt39 (cri -O2, increment with negative clamp, C-only)
+func_002b3898  # manual-match nt39 (cri -O2, register-pinned mult/add, C-only)
+
+# match-6000-nt40: 2 verified manual real-C matches (5373 -> 5375 unique)
+func_002fc570  # manual-match nt40 (cri -O2, pin-both-constants struct init, C-only)
+func_00313040  # manual-match nt40 (cri -O2, pin-all-constants mixed field init, C-only)
+
+# match-6000-nt41: 4 verified manual real-C matches (5375 -> 5379 unique)
+
+# match-6000-nt42: verified manual real-C matches
+
+# match-6000-nt43: verified manual real-C matches
+
+# match-6000-nt44: verified manual real-C matches
+func_002b37d8  # manual-match nt44 (game -Os, pinned load/return + 3 volatile barriers -> movn, C-only)
+
+# match-6000-nt45: verified manual real-C matches
+
+# match-6000-nt46: verified manual real-C matches
+
+func_00145330  # manual-match nt47 (game -O2, pin t4/t6/t5/t7/a1 + barriers + unpinned-copy OR-destination trick, C-only)
+func_001efcc8  # manual-match nt47 (game -O2, ULL zero-extended load + 64-bit boolean compare, C-only)
+
+
+
+
+
+
+
+
+
+
+
+
+func_0013d850  # manual-match nt50 (game -Os, do-while + outer-guard family twin, C-only)
+
+func_0013d8d8  # manual-match nt50 (game -Os, do-while + outer-guard family 5-arg twin, C-only)
+
+func_0013d984  # manual-match nt50 (game -Os, do-while + outer-guard family 5-arg twin, C-only)
+
+func_0013d6e8  # manual-match nt50 (game -Os, do-while + outer-guard family stack-out twin, C-only)
+
+func_0013db50  # manual-match nt50 (game -Os, do-while + outer-guard family struct-out twin, C-only)
+
+
+
+
+
+
+
+
+
+
+
+
+
+func_0013b850  # manual-match nt53 (game -O2, s128 V4SI lq/sq copy + barrier, C-only)
+
+
+
+
+
+
+
+func_001e89ec  # manual-match nt53 (game -O2, s128 V4SI stack copy + float reload, C-only)
+
+
+
+
+func_002bb498  # manual-match nt53 (game -O2, s128 queue push, C-only)
+
+
+
+
+
+
+
+
+func_00331628    # manual-match nt55 (cri, m2c draft, C-only)
+
+func_00335358    # manual-match nt55 (cri, m2c draft, C-only)
+
+func_002e8ba0    # manual-match nt55 (cri, m2c draft, C-only)
+
+func_002ee780    # manual-match nt55 (cri, m2c draft, C-only)
+
+func_003068f0    # manual-match nt55 (cri, m2c draft, C-only)
+
+func_0031f330    # manual-match nt55 (cri, twin cascade, C-only)
+
+func_00331570    # manual-match nt55 (cri -G0, m2c draft, C-only)
+
+func_003315d0    # manual-match nt55 (cri -G0, m2c draft, C-only)
+
+func_0033e578    # manual-match nt55 (cri -G0, m2c draft, C-only)
+
+
+func_003029d8    # manual-match nt56 (cri -G0 -fno-schedule-insns, C-only)
+
+func_00303880    # manual-match nt56 (cri -G0 -fno-schedule-insns, C-only)
+
+func_00328b10    # manual-match nt56 (cri, C-only)
+
+func_0033bec8    # manual-match nt56 (cri -G0 -fno-schedule-insns, C-only)
+
+func_002c5fe8    # manual-match nt56 (cri -O1 -G0, C-only)
+
+func_00343dd0    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_002e3fd0    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_0033f430    # manual-match nt57 (cri -O2 -G0 -fno-optimize-sibling-calls, C-only)
+
+func_002486b8    # manual-match nt57 (game -Os -G0, C-only)
+
+func_0023f0dc    # manual-match nt57 (game -Os, C-only)
+
+func_001d8010    # manual-match nt57 (game -Os, C-only)
+
+func_001b5cd4    # manual-match nt57 (game -Os -G0 -fno-schedule-insns -ffast-math, C-only)
+
+func_00273c98    # manual-match nt57 (game -Os, C-only)
+
+func_001a7190    # manual-match nt57 (game -Os, C-only)
+
+func_0031dc80    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_00333a00    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_00336cf8    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_00338348    # manual-match nt57 (cri -O3 -G0, C-only)
+
+func_002ee340    # manual-match nt58 (cri -O2 -G0 -fno-optimize-sibling-calls, C-only)
+
+func_0029be78    # manual-match nt58 (game -Os -ffast-math, C-only)
+
+func_0033eb88    # manual-match nt58 (cri -O3 -G0, C-only)
+
+func_00330560    # manual-match nt58 (cri -O2 -G0 -fno-optimize-sibling-calls, C-only)
+
+func_00338bf0    # manual-match nt58 (cri -O3 -G0, C-only)
+
+func_0033ab30    # manual-match nt58 (cri -O2 -G0 -fno-optimize-sibling-calls, C-only)
+
+func_00239620    # manual-match nt58 (game -Os -G0, C-only)
+
+baseelf_132    # manual-match nt59 (game -Os -G0, C-only)
+
+baseelf_65    # manual-match nt59 (game -O1 -fno-schedule-insns -fno-guess-branch-probability, C-only)
+
+func_00332ac0    # manual-match nt59 (cri -O3 -Os, C-only)
+
+func_0024f024    # manual-match nt59 (game -Os, C-only)
+
+func_002ef130    # manual-match nt59 (cri , C-only)
+
+func_00289aec    # manual-match nt60 (game -Os, C-only)
+
+func_00266e2c    # manual-match nt60 (game -Os -G0, C-only)
+
+
+func_00264274    # manual-match nt60 (game -Os, C-only)
+
+func_002642d4    # manual-match nt60 (game -Os, C-only)
+
+func_0026434c    # manual-match nt60 (game -Os, C-only)
+
+func_0024e0b0    # manual-match nt61 (game -fno-schedule-insns -fno-cse-follow-jumps, C-only)
+
+func_00225384    # manual-match nt61 (game -O1 -G0, C-only)
+
+func_001dde5c    # manual-match nt61 (game -O3 -Os, C-only)
+
+func_00320610    # manual-match nt61 (cri -G0 -fno-schedule-insns, C-only)
+
+func_002f6ce0    # manual-match nt61 (cri -O2, C-only)
+
+func_0030ea28    # manual-match nt61 (cri -Os -G0, C-only)
+
+func_0032bf60    # manual-match nt61 (cri -G0 -fno-schedule-insns, C-only)
+
+func_0011a308    # manual-match nt61 (game -Os -fno-optimize-sibling-calls, C-only)
+
+func_002e5f38    # manual-match nt61 (cri -O2, C-only)
+
+func_00159ba4    # manual-match nt61 (game -Os, C-only)
+
+func_001fd1dc    # manual-match nt61 (game -O1 -G0, C-only)
+
+func_00274dd8    # manual-match nt61 (game -Os -mno-split-addresses, C-only)
+
+func_0018e420    # manual-match nt63 (game -Os, C-only, type-sweep)
+
+func_0033a248    # manual-match nt63 (cri -G0, C-only, type-sweep)
+
+func_00132c10    # manual-match nt63 (game -Os -fno-schedule-insns -fno-cse-follow-jumps, C-only, type-sweep)
+
+baseelf_109    # manual-match nt64 (game -O1, C-only, compound-hillclimb)
+
+
+func_002709b8    # manual-match nt64 (game -Os, C-only, compound-hillclimb)
+
+
+func_00272528    # manual-match nt64 (game -Os -G0, C-only, compound-hillclimb)
+
+func_0031a9f0    # manual-match nt64 (cri -O3, C-only, compound-hillclimb)
+
+func_00329fb8    # manual-match nt64 (cri -G0 -fno-schedule-insns, C-only, compound-hillclimb)
+
+func_001547f0    # manual-match nt64 (game -Os -fno-optimize-sibling-calls, C-only, compound-hillclimb)
+
+func_001cca14    # manual-match nt64 (game -Os, C-only, compound-hillclimb)
+
+func_003276f8    # manual-match nt64 (cri -O3 -G0, C-only, compound-hillclimb)
+
+func_002f9fa8    # manual-match nt64 (cri , C-only, compound-hillclimb)
+
+func_002efc00    # manual-match nt64 (cri -O3 -G0, C-only, compound-hillclimb)
+
+func_0023cbdc    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_0024c5ac    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_0024225c    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_00237e40    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_0024e1e8    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_00270bfc    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_00238638    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_002553a0    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_002a2bd4    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_001dbd38    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_00289cdc    # manual-match nt65 (game , C-only, compound-hillclimb)
+
+func_002851c4    # manual-match nt66 (game , C-only, large-function twin-cascade)
+
+func_00257340    # manual-match nt66 (game , C-only, large-function twin-cascade)
+
+func_0028604c    # manual-match nt66 (game , C-only, large-function twin-cascade)
+
+func_002fc648    # manual-match nt66 (game , C-only, large-function twin-cascade)
+
+func_002f59e0    # manual-match nt66 (game , C-only, large-function twin-cascade)
+
+func_00144c7c    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
+
+func_002822ac    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
+
+
+func_00332568    # manual-match nt67 (game/cri, C-only, family-cascade/compound-fix)
+
+
+
+func_0019eee8    # manual-match nt69 (from-scratch C, u64 bitfield insert)
+
+func_001a9af0    # manual-match nt69 (from-scratch u64 bitfield insert)
+
+func_0023fc74    # manual-match nt69 (from-scratch array-index + movn)
+
+func_0027af28    # manual-match nt69 (from-scratch u64 bitfield insert)
+
+func_0027af70    # manual-match nt69 (from-scratch u64 bitfield insert)
+
+
+
+
+func_0023d8d8    # manual-match nt71 (pin+barrier gp_rel materialisation, -O1)
+
+func_0023d904    # manual-match nt71 (pin+barrier gp_rel materialisation, int param)
+
+func_0019f4d0    # manual-match nt71 (pin+barrier delay-slot store + indexed table lookup)
+
+func_0035d548    # manual-match nt72 (m2c draft + v0/t6/t7 pin+barrier, C-only)
+func_0021dfe0    # manual-match nt73 (jtbl hand switch, game -Os -fno-reorder-blocks)
+func_0021d594    # manual-match nt73 (jtbl 47-entry hand switch, game -O1)
+func_002e21a0    # manual-match nt73 (jtbl hand switch, cri -O2, full reloc match)
+func_00312ec8    # manual-match nt73 (jtbl hand switch, cri -O2, full reloc match)
+func_001913a4    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_00191348    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_00190cfc    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_00190dc0    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_00190e68    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_00190464    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_00190570    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_00190714    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_001907f4    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_001908ec    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_001914c0    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_001909ec    # manual-match nt74 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_0027d544    # manual-match nt75 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_00191284    # manual-match nt75 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_00190a8c    # manual-match nt75 (jtbl hand switch, game -Os, full reloc match, jtbl redirect)
+func_001f8a8c    # manual-match nt75 (jtbl hand switch, game -O1, full reloc match, jtbl redirect)
+func_001f8b3c    # manual-match nt75 (jtbl hand switch, game -O1, full reloc match, jtbl redirect)
+func_001f8c00    # manual-match nt75 (jtbl hand switch, game -O1, full reloc match, jtbl redirect)
+func_001eeaa0    # manual-match nt75 (jtbl hand switch, game -O1, full reloc match, jtbl redirect)
+func_00181a6c    # manual-match nt76 (jtbl hand switch, game -Os, full reloc match)
+func_001826d4    # manual-match nt76 (jtbl hand switch, game -Os, full reloc match)
+func_0018c34c    # manual-match nt76 (jtbl hand switch (callback twice+tail), game -Os, full reloc match)
+func_00181b8c    # manual-match nt76 (jtbl hand switch (callback+field write), game -Os, full reloc match)
+func_00220854    # manual-match nt76 (jtbl const-callback switch, game -O1, full reloc match)
+baseelf_145    # manual-match nt76 (jtbl hand switch + 16-bit sign-extension return, game -Os, full reloc match)
+func_001927a0    # manual-match nt77 (jtbl hand switch)
+func_0023d268    # manual-match nt78 jtbl switch (verified 100%)
+func_00195b8c    # manual-match nt78 jtbl switch (verified 100%)
+func_001faa20    # manual-match nt78 jtbl switch (verified 100%)
+func_00278c74    # manual-match nt78 jtbl switch (verified 100%)
+func_001958cc    # manual-match nt79 jtbl switch (verified 100%)
+func_00191044    # manual-match nt80 jtbl sibling of func_00190f84 (verified 100%)
+func_0024c0e0    # manual-match nt82 jtbl hand switch (verified 100%, game -Os)
+func_00221e8c    # manual-match nt85 from-scratch C, game -O1 -fno-strength-reduce + volatile("") barrier (verified 100%)
+func_0024ca4c    # manual-match nt85 from-scratch C, game -Os -fno-guess-branch-probability, s16 array indexing (verified 100%)
+baseelf_183      # manual-match nt86 u8 array-index rewrite D_00A50548[(arg0*0x78)+arg1+64] (verified 100%, game -Os)
+func_001021d4    # manual-match nt86 s16 array-index rewrite D_009E2750[3] (verified 100%, game -Os)
+func_001d9b08    # manual-match nt86 s8 array-index rewrite D_00BB9298[136/140/644/648] (verified 100%, game -Os)
+func_002707bc    # manual-match nt86 s32 array-index rewrite D_00AF0850[4]/[3] (verified 100%, game -Os)

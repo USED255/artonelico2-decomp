@@ -37,7 +37,6 @@ void func_0014fdcc(undefined8 param_1)
   unsigned int new_var;
   new_var = func_0014b868();
   func_0014dbac(1, param_1);
-  new_var = new_var;
   func_0014fe44(new_var);
   return;
 }

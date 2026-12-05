@@ -42,6 +42,7 @@ typedef int                 BOOL;
 extern unsigned char D_009E6AC0[];
 
 s32 sifcmd_6(s32 arg0) {
+    /* CONSTRAINT: base holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 96.7%. No call crosses it. */
     register s32 *base asm("v0") = (s32*)D_009E6AC0;
     arg0 = arg0 << 2;
     return *(s32*)((char*)base + arg0);

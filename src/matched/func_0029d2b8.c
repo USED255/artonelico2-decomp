@@ -42,7 +42,7 @@ void func_0029d2b8(void *arg0)
   *((s8 *) (((s8 *) arg0) + 4)) = (*((s8 *) (((s8 *) arg0) + 2)) = 0);
   new_var = &D_003BE208;
   *((s16 *) (((s8 *) new_var) + 0x98)) = -1;
- do { func_00271d8c(temp_s2); } while (0); new_var = new_var;
+ do { func_00271d8c(temp_s2); } while (0);
   func_00271e04(temp_s2, ((*((s16 *) (((s8 *) new_var) + 0x64))) + (((s32) ((*((u32 *) (((s8 *) new_var) + 0x70))) + (((u32) (*((u32 *) (((s8 *) new_var) + 0x70)))) >> 0x1F))) >> 1)) + 0x154, ((*((s16 *) (((s8 *) new_var) + 0x66))) + (((s32) ((*((u32 *) (((s8 *) new_var) + 0x74))) + (((u32) (*((u32 *) (((s8 *) new_var) + 0x74)))) >> 0x1F))) >> 1)) + 0xDC);
   func_0011a200(new_var);
 }

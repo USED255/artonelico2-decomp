@@ -43,6 +43,7 @@ int func_0035d9e8();            /* 参数个数未知，按 K&R 空原型声明 
 int func_00360b28();            /* 参数个数未知，按 K&R 空原型声明 */
 
 void func_0035da00(s32 *arg0) {
+    /* CONSTRAINT: t6 holds a local value consumed by this function; retail keeps it in $t6. Without the binding objdiff is 99.2%. No call crosses it. */
     register s32 t6 asm ("t6");
     t6 = *arg0;
     if (t6 == 0) return;

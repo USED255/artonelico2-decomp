@@ -46,8 +46,8 @@ extern unsigned char D_009DFCB8[];
 extern unsigned char D_009DFCBC[];
 
 void func_0014e6c4(s32 arg0, s32 arg1) {
-    register s32 s0 asm("s0");
-    register s32 s1 asm("s1");
+    s32 s0 ;
+    s32 s1 ;
     s0 = arg1;
     s1 = arg0;
     func_0014e5b8();

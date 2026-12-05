@@ -19,12 +19,24 @@ verify it. It contains no material that another owner holds.
 The file [toolchain.lock.json](../toolchain.lock.json) contains the versions and
 the sha256 values. CI checks each sha256 value before it uses the file.
 
-Put the compilers in `PATH`. You can also set `EE_GCC`, `EE_GCC_CRI`, and
-`PS2_AS`.
+Put the compilers in `PATH`. The build scripts also read these variables:
+
+| Variable | Points at |
+| --- | --- |
+| `BINUTILS` | the decompals PS2 binutils directory (`mips-ps2-decompals-as`, `-objcopy`, …) |
+| `GCC` / `GCC_CRI` | `ee-gcc` 3.2-ee-040921 / 2.96-ee-001003-1 |
+| `LD` | `mips-linux-gnu-ld.bfd` (binutils 2.44) |
+| `OBJDIFF` | `objdiff-cli` |
+| `EE_GAME` | the retail `SLPS_258.19` (optional; the default is `orig/SLPS_258.19`) |
 
 ```bash
 export PATH="$HOME/eecc/ee-gcc3.2-040921/bin:$HOME/eecc/ee-gcc2.96/bin:$HOME/eecc/ps2binutils:$PATH"
 ```
+
+If you work from the private maintainer workspace, the toolchain lives in
+`../toolchain/` instead of `$HOME/eecc/`, and `make verify` from the private side
+passes every variable above to this repository. The scripts keep the `$HOME/eecc/`
+defaults, so a standalone clone still works.
 
 ## 2. Configure and build
 
@@ -61,7 +73,12 @@ value after each stage. The expected value is
 make progress                    # the static upper bound. No toolchain is necessary.
 make delta BASE=origin/main      # each changed file in src/matched/ must match 100% (a new file needs a ledger line)
 make check                       # repository checks. The retail executable is not necessary.
+make check-source-rules          # source-shape rules for src/matched/ (also part of `make check`)
 ```
+
+`make check-source-rules` rejects a whole-function inline-asm body, an instruction asm outside the
+SDK/hardware allowlist, an undocumented register binding, a bare barrier, and the dead/dummy source
+shapes listed in [CONTRIBUTING](../CONTRIBUTING.md#source-rules).
 
 `make progress` reads `config/matched_symbols.txt` and `config/symbol_addrs.txt`.
 It prints the static upper bound by symbol-table bytes. The published numbers are

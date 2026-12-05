@@ -44,9 +44,11 @@ int eekernel_143();            /* 参数个数未知，按 K&R 空原型声明 *
 int func_002c7950();            /* 参数个数未知，按 K&R 空原型声明 */
 
 void eetlb_4(void) {
+    /* CONSTRAINT: ret holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 99.4%. No call crosses it. */
     register int ret asm("v0");
     ret = eekernel_142();
     {
+        /* CONSTRAINT: v1 holds a local value consumed by this function; retail keeps it in $v1. Without the binding objdiff is 99.4%. No call crosses it. */
         register int v1 asm("v1");
         v1 = 0x2000000;
         if (ret == v1) {
