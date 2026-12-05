@@ -389,6 +389,12 @@ def main() -> int:
         if not isinstance(prov, dict):
             print("FAIL: --freeze-baseline needs a provenance file", file=sys.stderr)
             return 2
+        # Keep a previously recorded retraction list unless this run replaces it: the
+        # record is part of the baseline's meaning, not a per-publication transient.
+        # 保留既有的撤回记录，除非本次显式替换：它是基线的含义，不是一次发布的临时状态。
+        old_base = at2_io.guarded_json_load(BASELINE) or {}
+        if not prov.get("retractions") and old_base.get("retractions"):
+            prov["retractions"] = old_base["retractions"]
         at2_io.atomic_write_text(BASELINE, json.dumps(prov, indent=1, ensure_ascii=False) + "\n")
         print("the baseline now holds the provenance record")
     payload = (prov or {}).get("payload_check") if isinstance(prov, dict) else None
