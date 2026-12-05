@@ -12,6 +12,7 @@ extern void func_00286F0C(), func_00286f2c(), func_00286fa8(), func_00286ff0();
 int func_00287094(int a, int b, int c, int d)
 {
     struct bm_287094 s;
+    /* CONSTRAINT: x holds a local value consumed by this function; retail keeps it in $t6. Without the binding objdiff is 99.3%. No call crosses it. */
     register int x asm("t6") = *(int *)((char *)&s + 4);
     *(int *)((char *)&s + 4) = x & ~2;
     *(short *)((char *)&s + 0x1846) = a;

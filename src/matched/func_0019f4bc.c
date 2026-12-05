@@ -44,7 +44,9 @@ short D_009DFCFE __attribute__((section(".sdata"), weak));
 short D_009DFCFC __attribute__((section(".sdata"), weak));
 void func_0019f4bc(void)
 {
+  /* CONSTRAINT: pv holds a local value consumed by this function; retail keeps it in $t6. Without the binding objdiff is 74.8%. No call crosses it. */
   register short pv asm("t6");
+  /* CONSTRAINT: p holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 74.8%. No call crosses it. */
   register short *p asm("t7");
   pv = -1;
   p = &D_009DFCFE;

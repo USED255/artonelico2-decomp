@@ -9,7 +9,9 @@ extern int func_0018d9e0(int);
 extern int func_00192e60(int);
 int func_0018da28(int a) {
     int r = func_00193074(a);
+    /* CONSTRAINT: x holds a local value consumed by this function; retail keeps it in $s0. Without the binding objdiff is 85.8%. No call crosses it. */
     register int x asm("s0") = func_0018d9e0(a);
+    /* CONSTRAINT: t holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 85.8%. No call crosses it. */
     register int t asm("v0");
     if (r < 0) goto zero;
     t = r * 2;

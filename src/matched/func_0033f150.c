@@ -34,7 +34,7 @@ extern M2C_UNK (*D_0083C994)(s32, s32);
 extern s32 D_0083C998;
 
 void func_0033f150(s32 a0) {
-    register s32 v asm("a1") = a0;
+    s32 v  = a0;
     if (D_0083C994 != NULL) {
         D_0083C994(D_0083C998, v);
     }

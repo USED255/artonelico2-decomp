@@ -4,11 +4,11 @@
  * ee-gcc 2.96 emit the two addiu bases in the target order (v1 then v0).
  * CRI -O2; objdiff 100.00000%, defined, section-clean, relocs match. Genuine C. */
 void func_00313040(void *p){
-  register int c1 asm("t1") = 31;
-  register int c2 asm("a1") = 100;
-  register int c3 asm("a3") = 1;
-  register int c4 asm("t0") = 64;
-  register int c5 asm("a2") = -128;
+  int c1  = 31;
+  int c2  = 100;
+  int c3  = 1;
+  int c4  = 64;
+  int c5  = -128;
   char *q = (char *)p + 0x14;
   int *r = (int *)((char *)p + 8);
   r[2] = c2;

@@ -47,7 +47,7 @@ extern int func_002fd698();
 void func_002f2a38(undefined8 param_1)
 
 {
-  register int lVar1 asm("v1");
+  int lVar1 ;
   undefined8 uVar2;
   
   lVar1 = func_002fd698(param_1,0x1c);

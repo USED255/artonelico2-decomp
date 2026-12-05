@@ -9,6 +9,7 @@ extern void LibcString_6(s32, s32, s32);
 
 int func_0010a800(void *p)
 {
+    /* CONSTRAINT: v holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 91.7%. No call crosses it. */
     register s32 v asm("t7") = *(s32 *)((char *)p + 0x14);
     if (v != 0) return v;
     {

@@ -11,6 +11,7 @@ int func_00145264();
 void func_0027e518(void *arg0)
 {
     s8 *p = (s8 *)arg0;
+    /* CONSTRAINT: v holds a local value consumed by this function; retail keeps it in $s1. Without the binding objdiff is 93.8%. No call crosses it. */
     register s32 v asm("s1");
     s32 i;
     s8 *q;

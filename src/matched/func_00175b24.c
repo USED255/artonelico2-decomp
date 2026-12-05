@@ -12,6 +12,7 @@ void func_00175b24(s32 arg0, void *arg1)
   if (arg1 != 0) {
     temp_s1 = *((s16 *) (((s8 *) arg1) + 0xC));
     new_var = arg1;
+    /* CONSTRAINT: g holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 92.5%. No call crosses it. */
     register float *g asm("t7") = D_009DD1D8;
     __asm__ volatile("" : "+r"(g));
     temp_s0 = *((s16 *) (((s8 *) arg1) + 0xE));

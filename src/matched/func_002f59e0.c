@@ -41,6 +41,7 @@ s32 func_002f59e0(void *arg0, M2C_UNK arg1) {
     s32 temp_s1_2;
     s32 temp_s3;
     s32 temp_s4;
+    /* CONSTRAINT: var_v0 holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 92.0%. No call crosses it. */
     register s32 var_v0 asm("v0");
     void *temp_s6;
 

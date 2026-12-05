@@ -6,10 +6,10 @@ extern float func_001c7fd4(void *, int, int, int);
 struct S { char pad[0x2078]; void *p[0x80]; };
 float func_001b44e4(int a, int b, int c)
 {
-    register int i asm("s0") = 0;
-    register int cv asm("s1") = c;
-    register int bv asm("s2") = b;
-    register int av asm("s3") = a;
+    int i  = 0;
+    int cv  = c;
+    int bv  = b;
+    int av  = a;
     float *fp = &D_00964760;
     __asm__ volatile("" : "+r"(fp));
     float f = *fp;

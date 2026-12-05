@@ -8,6 +8,7 @@ extern void func_00145264(void *, s32, s8);
 void func_0027e5d8(void *arg0, int b)
 {
     s8 *p = (s8 *)arg0;
+    /* CONSTRAINT: v holds a local value consumed by this function; retail keeps it in $s1. Without the binding objdiff is 94.2%. No call crosses it. */
     register s32 v asm("s1");
     s32 i;
     s8 *q;

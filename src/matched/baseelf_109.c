@@ -38,6 +38,7 @@ M2C_UNK func_0026828c(s32);                         /* extern */
 M2C_UNK func_0028e190(s32);                         /* extern */
 
 void baseelf_109(s32 arg0) {
+    /* CONSTRAINT: var_s0 holds a local value consumed by this function; retail keeps it in $s0. Without the binding objdiff is 99.3%. No call crosses it. */
     register s32 var_s0 asm("s0");
     s32 var_s0_2;
     s32 var_s0_3;

@@ -32,6 +32,7 @@ typedef s16 M2C_UNK16; typedef s32 M2C_UNK32; typedef s64 M2C_UNK64;
 
 extern void (*D_0081BCF0)(void);
 int func_00313460(void) {
+    /* CONSTRAINT: v0 holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 79.5%. No call crosses it. */
     register int v0 asm("v0") = 0;
     if (D_0081BCF0 != NULL) {
         D_0081BCF0();

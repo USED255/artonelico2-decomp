@@ -33,7 +33,7 @@ void func_003312b0(void) {
     M2C_UNK (***var_s0)();
     M2C_UNK (**temp_v0)();
     M2C_UNK (*temp_v0_2)();
-    register s32 var_s1 asm("s1");
+    s32 var_s1 ;
 
     var_s1 = 0x1F;
     var_s0 = &D_00A34E50;

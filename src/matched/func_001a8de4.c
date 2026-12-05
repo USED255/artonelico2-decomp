@@ -3,6 +3,7 @@
 extern float D_009DD980;
 extern void func_001a8b6c(float);
 void func_001a8de4(void) {
+    /* CONSTRAINT: addr holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 87.4%. No call crosses it. */
     register unsigned int addr asm("t7") = (unsigned int)&D_009DD980;
     __asm__ volatile("" : "+r"(addr));
     func_001a8b6c(*(float *)addr);

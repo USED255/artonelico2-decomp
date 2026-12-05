@@ -253,6 +253,10 @@ def check_asm_body(body: str, line: int, path: Path, findings: list[Finding],
     if allow_cop2 and all(re.match(r"^(?:v[a-z0-9]*\b|qmfc2|cfc2|ctc2|lqc2|sqc2|mtc2|mfc2)", ln)
                           for ln in ops):
         return
+    if not ops:
+        findings.append(Finding(path, line, "instruction-asm",
+                                "asm body has no instruction (label/directive only)"))
+        return
     findings.append(Finding(path, line, "instruction-asm",
                             f"instruction-emitting asm is not an allowed primitive: {ops[0]!r}"))
 

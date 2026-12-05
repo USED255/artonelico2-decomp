@@ -50,7 +50,7 @@ extern unsigned int D_0079C90C;
 void func_001cca14(int param_1)
 
 {
-  register int iVar1 asm("v0");
+  int iVar1 ;
   
   if (*(short *)(*(short *)((int)param_1 + 0xea) * 0x30 + D_0079C90C) == 0x2a) {
     func_001c4478();

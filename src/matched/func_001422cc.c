@@ -6,6 +6,7 @@ extern void func_00140ef0(char *);
 
 void func_001422cc(char *p, int a, int b, int c, int d)
 {
+    /* CONSTRAINT: t holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 98.5%. No call crosses it. */
     register int t asm("t7");
     *(char *)(p + 0x00) = a;
     t = 1;

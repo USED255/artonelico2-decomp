@@ -30,7 +30,7 @@ typedef s16 M2C_UNK16; typedef s32 M2C_UNK32; typedef s64 M2C_UNK64;
 M2C_UNK func_002e0b30(s32, s32);                    /* extern */
 
 void func_002e0bc0(s32 arg0) {
-    register s32 * var_s0 asm("s0");
+    s32 * var_s0 ;
     s32 temp_a1;
     s32 var_s2;
 

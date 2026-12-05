@@ -18,10 +18,13 @@ typedef s16 M2C_UNK16; typedef s32 M2C_UNK32; typedef s64 M2C_UNK64;
 #define M2C_LIKELY(x) (x)
 #define M2C_UNLIKELY(x) (x)
 void func_0035d548(u8 *arg0, s64 *arg1) {
+    /* CONSTRAINT: temp_15 holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 90.7%. No call crosses it. */
     register s32 temp_15 asm("t7");
     s32 var_13;
     s64 var_12;
+    /* CONSTRAINT: var_2 holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 90.7%. No call crosses it. */
     register u8 *var_2 asm("v0");
+    /* CONSTRAINT: temp_14 holds a local value consumed by this function; retail keeps it in $t6. Without the binding objdiff is 90.7%. No call crosses it. */
     register u8 temp_14 asm("t6");
 
     var_2 = arg0;

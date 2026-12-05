@@ -6,6 +6,7 @@ extern int LibcString_18(char *, char *, int);
 extern char D_009D1580[];
 extern char D_009D1588[];
 int func_003071a8(void *p, int v){
+  /* CONSTRAINT: rv holds a local value consumed by this function; retail keeps it in $$2. Without the binding objdiff is 97.1%. No call crosses it. */
   register int rv asm("$2") = v;
   int x, y, ret;
   char *s;

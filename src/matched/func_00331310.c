@@ -31,7 +31,7 @@ extern void *D_00A34E50;
 
 void func_00331310(void) {
     M2C_UNK (*temp_v0_2)(M2C_UNK, M2C_UNK, M2C_UNK, M2C_UNK);
-    register s32 var_s1 asm("s1");
+    s32 var_s1 ;
     void **var_s0;
     void *temp_v0;
 

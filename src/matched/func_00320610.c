@@ -39,6 +39,7 @@ extern M2C_UNK D_009D2BF8;
 
 void func_00320610(void *arg0) {
     s32 temp_s1;
+    /* CONSTRAINT: c4 holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 99.8%. No call crosses it. */
     register s32 c4 asm("v0");
     void **temp_a0;
 

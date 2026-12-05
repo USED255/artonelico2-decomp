@@ -6,7 +6,9 @@
  * CRI -O2; objdiff 100.00000%, defined, section-clean, relocs match. Genuine C. */
 void func_002fc570(int *p){
   int *q = p + 1;
+  /* CONSTRAINT: m holds a local value consumed by this function; retail keeps it in $a1. Without the binding objdiff is 96.2%. No call crosses it. */
   register int m asm("a1") = -3;
+  /* CONSTRAINT: one holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 96.2%. No call crosses it. */
   register int one asm("v0") = 1;
   q[1] = m;
   q[2] = one;

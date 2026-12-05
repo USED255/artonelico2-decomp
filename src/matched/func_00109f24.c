@@ -39,6 +39,7 @@ void *func_00109f24(u8 *arg0, s32 arg1, s32 arg2, u8 *arg3) {
     s32 temp_s0;
     s32 temp_t7;
     s32 var_t3;
+    /* CONSTRAINT: var_s2 holds the table pointer consumed below; retail keeps it in $18. Local; no call crosses it. */
     register u8 *var_s2 __asm__("s2");
     void *temp_t4;
     void *temp_t4_2;

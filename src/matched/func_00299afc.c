@@ -7,11 +7,11 @@ extern void func_0029ac70(void *, void *, int, int);
 
 void func_00299afc(void *p0, char *x0, int y0)
 {
-    register void *p asm("s3") = p0;
-    register char *x asm("s2") = x0;
-    register int y asm("s1") = y0;
-    register void *rec asm("s0");
-    register int idx asm("t7");
+    void *p  = p0;
+    char *x  = x0;
+    int y  = y0;
+    void *rec ;
+    int idx ;
     char *q;
     s16 buf[8];
     int d;

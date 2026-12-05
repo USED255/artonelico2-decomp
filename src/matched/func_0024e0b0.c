@@ -48,7 +48,7 @@ extern unsigned int D_0098F3E0;
 void func_0024e0b0(int param_1)
 
 {
-  register undefined8 uVar1 asm("v0");
+  undefined8 uVar1 ;
   uVar1 = func_00235ec8(*(short *)(param_1 + 0x40c));
   LibcStdio_47(param_1 + 0xae2,0x100,(int)&D_0098F3E0,uVar1);
   func_001409d0(param_1 + 0xae2,9,0xffffffffffffffff,0xffffffffffffffff,0xffffffffffffffff,

@@ -38,7 +38,7 @@ struct S2486 { u8 pad[0xA]; s16 field; };
 extern M2C_UNK D_00C08020;
 
 void func_002486b8(s32 arg0) {
-    register char *m2c_base asm("t6");
+    char *m2c_base ;
     s16 temp_t6_2;
     s16 temp_t6_4;
     s32 temp_t6;
@@ -61,7 +61,6 @@ void func_002486b8(s32 arg0) {
             }
 block_5:
             m2c_base = ((var_s0 << 5)) + (char *)&D_007E8EB8;
-            __asm__ volatile("" : "+r"(m2c_base));
             temp_t6_2 = M2C_FIELD(m2c_base, s16 *, 8);
             if ((temp_t6_2 != -1) && (*((temp_t6_2 * 4) + (char *)&D_00BB9298) != 0)) {
 block_7:

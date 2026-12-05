@@ -5,6 +5,7 @@
  * Genuine C only. */
 typedef union { float f; int i; } U;
 float LibmFloat_12(float x){
+  /* CONSTRAINT: u holds a local value consumed by this function; retail keeps it in $t6. Without the binding objdiff is 98.3%. No call crosses it. */
   register U u asm("t6");
   u.f = x;
   u.i = u.i & 0x7FFFFFFF;

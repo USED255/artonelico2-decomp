@@ -28,14 +28,18 @@ void func_00145734(int a, int b)
     *(u8 *)(p + 0x3C) = 0;
     *(s8 *)(p + 0x3B) = -0x80;
     {
+        /* CONSTRAINT: aa holds a local value consumed by this function; retail keeps it in $a0. Without the binding objdiff is 99.5%. No call crosses it. */
         register int aa asm("a0");
+        /* CONSTRAINT: bb holds a local value consumed by this function; retail keeps it in $a1. Without the binding objdiff is 99.5%. No call crosses it. */
         register int bb asm("a1");
         bb = s1;
         aa = s0;
         func_001457e0(aa, bb);
     }
     {
+        /* CONSTRAINT: c1 holds a local value consumed by this function; retail keeps it in $t6. Without the binding objdiff is 99.5%. No call crosses it. */
         register int c1 asm("t6") = 0x6C00;
+        /* CONSTRAINT: c2 holds a local value consumed by this function; retail keeps it in $t5. Without the binding objdiff is 99.5%. No call crosses it. */
         register int c2 asm("t5") = 0x7200;
         *(s16 *)(p + 0x24) = 0;
         *(s32 *)(p + 0x14) = c1;

@@ -34,7 +34,7 @@ struct S1b5c { u8 pad[0x2078]; void **field; };
 extern M2C_UNK D_00BC6790;
 
 void func_001b5cd4(s32 arg0) {
-    register char *m2c_base asm("t7");
+    char *m2c_base ;
     s16 temp_t6;
     s16 temp_t6_2;
     s32 temp_s2;
@@ -48,7 +48,6 @@ void func_001b5cd4(s32 arg0) {
     do {
         temp_s2 = var_s1 * 4;
         m2c_base = (temp_s2) + (char *)&D_00BC6790;
-        __asm__ volatile("" : "+r"(m2c_base));
         M2C_FIELD(m2c_base, s32 *, 0x2078) = 0;
         temp_t7 = *var_s0;
         if (temp_t7 != NULL) {

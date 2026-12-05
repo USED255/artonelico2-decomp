@@ -4,8 +4,11 @@ extern int D_00BB8018[];
 extern void func_0016c8b8(unsigned long long);
 void func_0016d270(unsigned long long p, int idx, void *src)
 {
+    /* CONSTRAINT: r holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 90.4%. No call crosses it. */
     register int *r asm("t7");
+    /* CONSTRAINT: v holds a local value consumed by this function; retail keeps it in $a2. Without the binding objdiff is 90.4%. No call crosses it. */
     register u128 v asm("a2");
+    /* CONSTRAINT: dst holds a local value consumed by this function; retail keeps it in $a1. Without the binding objdiff is 90.4%. No call crosses it. */
     register void *dst asm("a1");
     int *addr;
     r = D_00BB8018;

@@ -19,6 +19,7 @@ short D_009DFD0F __attribute__((section(".sdata"), weak));  /* padding */
 
 void func_0023d904(signed char x, int y)
 {
+    /* CONSTRAINT: p holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 33.4%. No call crosses it. */
     register short *p asm("t7");
     p = &D_009DFD0D;
     __asm__ volatile("" : "+r"(p));

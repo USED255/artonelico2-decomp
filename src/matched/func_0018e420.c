@@ -36,8 +36,8 @@ M2C_UNK func_0018e218(s32);                         /* extern */
 extern M2C_UNK D_00BB8578;
 
 void func_0018e420(s32 arg0) {
-    register s32 temp_s1 asm("s1");
-    register s32 temp_t6 asm("t6");
+    s32 temp_s1 ;
+    s32 temp_t6 ;
     s32 var_t3;
     void *temp_t5;
     void *temp_t6_2;

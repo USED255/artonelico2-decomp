@@ -9,6 +9,7 @@ float func_00358da0(float a, float b){
   ua.f = a; ub.f = b;
   ua.i &= 0x7FFFFFFF;
   ub.i &= 0x80000000;
+  /* CONSTRAINT: ur holds a local value consumed by this function; retail keeps it in $t5. Without the binding objdiff is 96.0%. No call crosses it. */
   register U ur asm("t5");
   ur.i = ua.i | ub.i;
   return ur.f;

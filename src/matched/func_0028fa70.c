@@ -5,7 +5,9 @@ extern void func_0028f8a4(int);
 
 int func_0028fa70(int *p)
 {
+    /* CONSTRAINT: i holds a local value consumed by this function; retail keeps it in $s0. Without the binding objdiff is 98.1%. No call crosses it. */
     register int i asm("s0");
+    /* CONSTRAINT: q holds a local value consumed by this function; retail keeps it in $s1. Without the binding objdiff is 98.1%. No call crosses it. */
     register char *q asm("s1") = (char *)p;
     i = 0;
     do {

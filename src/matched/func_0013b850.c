@@ -5,6 +5,7 @@
  * relocs match. Verified by re-score from this landed path. */
 typedef int s128 __attribute__((mode(V4SI)));
 void func_0013b850(char *p){
+ /* CONSTRAINT: d holds a local value consumed by this function; retail keeps it in $$14. Without the binding objdiff is 0.0%. No call crosses it. */
  register s128 *d asm("$14"); register s128 *s asm("$15"); register s128 v asm("$6");
  d=(s128*)(p+0x10); s=(s128*)(p+0x60);
  __asm__ volatile("" : "+r"(d), "+r"(s));

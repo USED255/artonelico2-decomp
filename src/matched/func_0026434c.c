@@ -40,6 +40,7 @@ void func_0026434c(s16 dummy0, s32 arg1, s128 *arg2) {
         if (temp_t7 >= 0) {
             M2C_FIELD(temp_v0, s16 *, 0) = 0;
             M2C_FIELD(temp_v0, s32 *, 4) = (s32) (M2C_FIELD(D_009DFCD4, s32 *, 0x44C0) + (temp_t7 << 7));
+            /* CONSTRAINT: v128 holds a local value consumed by this function; retail keeps it in $$8. Without the binding objdiff is 95.9%. No call crosses it. */
             register s128 v128 asm("$8"); register s128 *d128p asm("$14"); register s128 *s128p asm("$17");
             s128p = arg2; d128p = (s128 *)((char *)temp_v0 + 0x10);
             __asm__ volatile("" : "+r"(d128p), "+r"(s128p));

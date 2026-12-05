@@ -31,10 +31,12 @@ M2C_UNK func_003273d8(s32, s32);                    /* extern */
 s32 func_0032f410(s32);                             /* extern */
 
 void func_0032ecd0(void *arg0) {
+    /* CONSTRAINT: var_s0 holds a local value consumed by this function; retail keeps it in $s0. Without the binding objdiff is 92.6%. No call crosses it. */
     register s32 * var_s0 asm("s0");
     s32 *var_s1;
     s32 temp_a0;
     s32 temp_a1;
+    /* CONSTRAINT: temp_v0 holds a local value consumed by this function; retail keeps it in $s2. Without the binding objdiff is 92.6%. No call crosses it. */
     register s32 temp_v0 asm("s2");
     s32 var_s3;
 

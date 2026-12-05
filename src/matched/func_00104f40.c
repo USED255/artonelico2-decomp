@@ -5,7 +5,9 @@
 extern void func_00104dc0(int);
 extern int D_00A38A60[];
 int func_00104f40(int a) {
+    /* CONSTRAINT: t holds a local value consumed by this function; retail keeps it in $$15. Without the binding objdiff is 79.4%. No call crosses it. */
     register int t asm("$15");
+    /* CONSTRAINT: u holds a local value consumed by this function; retail keeps it in $$13. Without the binding objdiff is 79.4%. No call crosses it. */
     register int u asm("$13");
     t = a + 0x7FF;
     u = a + 0xFFE;

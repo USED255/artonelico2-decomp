@@ -13,9 +13,6 @@ func_002e21a0	jtbl_009CEC00
 func_00312ec8	jtbl_009D17B0
 func_001913a4	jtbl_00946C04
 func_00191348	jtbl_00946BE4
-func_002373e0	jtbl_0097B358
-func_00190f08	jtbl_00946B24
-func_00191208	jtbl_00946BA4
 func_00190cfc	jtbl_00946AC4
 func_00190dc0	jtbl_00946AE4
 func_00190e68	jtbl_00946B04
@@ -28,14 +25,11 @@ func_001914c0	jtbl_00946C24
 func_001909ec	jtbl_00946A20
 func_0027d544	jtbl_009A985C
 func_00191284	jtbl_00946BC4
-func_00190f84	jtbl_00946B44
 func_00190a8c	jtbl_00946A84
 func_001f8a8c	jtbl_0096F1FC
 func_001f8b3c	jtbl_0096F21C
 func_001f8c00	jtbl_0096F23C
-func_001f41f0	jtbl_0096EF34
 func_001eeaa0	jtbl_0096ED40
-func_001db980	jtbl_0096DFF0
 func_00181a6c	jtbl_00922F94
 func_001826d4	jtbl_0092305C
 func_0018c34c	jtbl_0093F4C0
@@ -43,12 +37,10 @@ func_00181b8c	jtbl_00922FFC
 func_00220854	jtbl_0097040C
 baseelf_145	jtbl_00916E58
 func_001927a0	jtbl_00952368
-func_00203eb8	jtbl_0096FC00
 func_0023d268	jtbl_00981ADC
 func_00195b8c	jtbl_00962210
 func_00278c74	jtbl_009A97DC
 func_001faa20	jtbl_0096F368
 func_001958cc	jtbl_009621E4
-func_002e1cd0	jtbl_009CEBD0
 func_00191044	jtbl_00946B64
 func_0024c0e0	jtbl_0098F010

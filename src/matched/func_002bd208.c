@@ -7,6 +7,7 @@
  * lui/ori of the second address out of the bnez delay slot. */
 int func_002bd208(int c)
 {
+    /* CONSTRAINT: reg holds a local value consumed by this function; retail keeps it in $v1. Without the binding objdiff is 61.6%. No call crosses it. */
     register volatile int *reg asm("v1");
     reg = (volatile int *)0x1000F130;
     while (*reg & 0x8000) { }

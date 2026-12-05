@@ -32,7 +32,7 @@ extern M2C_UNK D_00AD7FD0;
 
 void func_0011a308(s32 *arg0) {
     s16 *temp_t5;
-    register s16 temp_t6_2 asm("s0");
+    s16 temp_t6_2 ;
     s16 var_a0;
     s32 var_s0;
     void *temp_t6;

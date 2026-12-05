@@ -45,7 +45,7 @@ extern int func_002e4ce0();
 long func_002e4c70(int param_1)
 
 {
-  register int lVar1 asm("v1");
+  int lVar1 ;
   
   lVar1 = func_002e4ce0();
   if ((((*(int *)(param_1 + 0x554) == 1) && (*(int *)(param_1 + 0x558) == 1)) &&

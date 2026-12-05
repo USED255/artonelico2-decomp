@@ -16,7 +16,9 @@ short D_009DFD0E __attribute__((section(".sdata"), weak));
 
 void func_0023d8d8(void)
 {
+    /* CONSTRAINT: p holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 67.6%. No call crosses it. */
     register signed char *p asm("t7");
+    /* CONSTRAINT: v holds a local value consumed by this function; retail keeps it in $t6. Without the binding objdiff is 67.6%. No call crosses it. */
     register short v asm("t6");
     p = &D_009DFD0D;
     __asm__ volatile("" : "+r"(p));

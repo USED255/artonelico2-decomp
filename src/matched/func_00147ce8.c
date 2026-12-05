@@ -4,7 +4,7 @@ extern int func_0013c5cc(int, int *, int, int *, int *);
 extern short D_00586E8E, D_00586E8C, D_00586E90;
 int func_00147ce8(void) {
   int a, b, c;
-  register int err asm("$13");
+  int err ;
   if (func_0013c5cc(0, &a, 0, &b, &c)) { err = -0x80; goto done; }
   err = -0x7B; if (b == 1) goto done;
   err = -0x7C; if (b == 2) goto done;

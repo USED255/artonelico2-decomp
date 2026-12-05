@@ -39,9 +39,9 @@ extern M2C_UNK D_003C0128;
 struct S273_0 { u8 pad[0x128]; s16 field; };
 struct S273_1 { u8 pad[0x128]; s16 field; };
 void func_00273c98(s32 arg0, void *arg1) {
-    register char *m2c_base asm("t7");
+    char *m2c_base ;
     s32 var_s1;
-    register u8 temp_s3 asm("s0");
+    u8 temp_s3 ;
     void *temp_a1;
     void *temp_s0;
 
@@ -54,7 +54,6 @@ void func_00273c98(s32 arg0, void *arg1) {
                 if (M2C_FIELD(arg1, s32 *, 0x42C) & 1) {
                     if (M2C_FIELD(arg1, s16 *, 0x42A) == var_s1) {
                         m2c_base = ((var_s1 * 0x30)) + (char *)&D_003C0008;
-                        __asm__ volatile("" : "+r"(m2c_base));
                         ((struct S273_0 *)(m2c_base))->field = 0;
                     } else {
                         goto block_10;

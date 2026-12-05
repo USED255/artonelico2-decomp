@@ -920,7 +920,6 @@ func_002ef700	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹
 func_002e8420	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
 func_002ff320	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
 func_00314318	cri	CRI 中间件（ee-gcc 2.96）；-fno-schedule-insns
-func_002e0c48	cri	CRI 中间件（ee-gcc 2.96）；-G0
 func_002f1370	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
 func_00312198	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
 func_0033d638	cri	CRI 中间件（ee-gcc 2.96）；仅 ee-gcc 2.96 默认参数下 100% 匹配
@@ -940,7 +939,6 @@ func_002ef5b8	cri	回调注册链；仅 CRI ee-gcc 2.96 默认 -O2 下 100% 匹�
 func_003071a8	cri	CRI 中间件（ee-gcc 2.96）；-Os，objdiff 100% 段干净
 func_00336250	cri	CRI 中间件（ee-gcc 2.96）；-O2，objdiff 100% 段干净
 func_0030ede0	cri	CRI 初始化链（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
-func_003352b0	cri	CRI 中间件（ee-gcc 2.96）；仅 cri 下 100% 匹配
 func_002fa300	cri	CRI 编译单元；仅 ee-gcc 2.96 下 100% 匹配
 func_002ee458	cri	CRI 三段门控 + 三连调用（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
 func_002ef648	cri	CRI 回调注册表初始化链（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
@@ -1021,10 +1019,8 @@ func_0026495c	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt12�
 func_0028bcf8	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt12，objdiff 100% section-clean
 func_00303780	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配 nt13，objdiff 100% section-clean
 func_002f0488	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配 nt13，objdiff 100% section-clean
-func_001ed884	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt13，objdiff 100% section-clean
 func_0030feb0	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配 nt13，objdiff 100% section-clean
 func_00313f38	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配 nt13 同形簇，objdiff 100% section-clean
-func_001e3710	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt15，objdiff 100% section-clean
 func_002e45c8	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配 nt15，objdiff 100% section-clean
 func_002f8348	cri	CRI 中间件（ee-gcc 2.96）；near-twin 手工匹配 nt15，objdiff 100% section-clean
 func_001dee48	game	GAME 主程序（ee-gcc 3.2）；near-twin 手工匹配 nt15，objdiff 100% section-clean
@@ -1052,8 +1048,6 @@ func_00323da8	cri	match-6000-nt20: store-order permutation of the two field writ
 func_002a79b8	cri	match-6000-nt20: per-source -G0 absolute addressing (technique #54)
 func_0033e070	cri	match-6000-nt20: per-source -G0 absolute addressing (technique #54)
 func_00334430	cri	match-6000-nt20: local literal hoist + -G0 fixes register assignment order (technique #26)
-func_0011f0c4	game	match-6000-nt21: exact-skeleton mine + struct member offset + store-order barriers, objdiff 100% section-clean
-func_0011f03c	game	match-6000-nt21: exact-skeleton mine + struct member offset + store-order barriers, objdiff 100% section-clean
 func_0013cb94	game	match-6000-nt22: VEIN-B compile repair (function-pointer call cast) + literal 0x585544 replaced by &D_00585544 to restore R_MIPS_HI16/LO16 relocs
 func_0031a708	cri	match-6000-nt22: VEIN-B compile repair: self-prototype removal + function-pointer call cast; cri -G0 absolute addressing
 func_00320ad8	cri	match-6000-nt22: VEIN-B compile repair: function-pointer call casts for two globals; cri -Os -G0
@@ -1087,7 +1081,6 @@ func_001ddf2c	game	match-6000-nt25: swap two s16 field stores (0x0E/0x0C order)
 func_002556cc	game	match-6000-nt25: m2c f32 pointer-steps 0x10->4 and 4->1
 func_00240038	game	match-6000-nt25: m2c char-cast D_007E6148 + t6 barrier on field base
 func_00255488	game	match-6000-nt25: m2c char-cast D_007F3F50 + volatile("") barrier on field base
-func_00112bd0	game	match-6000-nt25: m2c index 4->1 + pointer-step 0xC->3
 func_00238a0c	game	match-6000-nt25: m2c s16-step 2->1 + index 0xC->3 + char-cast D_007DC3E8
 func_002e8730	game	match-6000-nt25: ABI shift: dummy leading s32 param moves arg1 a0->a1
 func_0013354c	game	match-6000-nt25: ABI shift: dummy leading s32 param shifts both pointer args
@@ -1099,7 +1092,6 @@ func_0014e8d8	game	match-6000-nt26: -    temp_s1 = (arg0 * 0x28) + &D_009E5340;;
 func_00180588	game	match-6000-nt26: -            temp_t7 = temp_t6 + &D_009E5410;; +            temp_t7 = temp_t6 + (char *)&D_009E5410;
 func_001924e8	game	match-6000-nt26: -s32 func_001924e8(u32 arg2) {; +s32 func_001924e8(s32 dummy0, s16 dummy1, u32 arg2) {; +           
 func_00238ac8	game	match-6000-nt26: -    s16 *var_s0;; +    register s16 *var_s0 asm("s0");; -    s32 var_s1;; +    register s32 var_s1 
-func_0029db30	game	match-6000-nt26: -void func_0029db30(void *arg1) {; +void func_0029db30(s32 dummy0, void *arg1) {; -        temp_t3 =
 func_002e86d8	cri	match-6000-nt26: -s32 func_002e86d8(M2C_UNK arg1, M2C_UNK arg2) {; +s32 func_002e86d8(s32 dummy0, M2C_UNK arg1, M2C_U
 func_002e9758	cri	match-6000-nt26: 
 func_00300b30	cri	match-6000-nt26: -            var_v1 += 4;; +            var_v1 += 1;
@@ -1146,7 +1138,6 @@ func_002fc590	cri	match-6000-nt35: CRI -O2 loop forwarder, local copy of the cou
 func_002ed310	cri	match-6000-nt35: CRI -O2 buffered double-output forwarder, clone of func_002ed2a0 with the two out fields swapped
 func_002e4728	cri	match-6000-nt35: CRI -O2 guarded error/success wrapper, clone of func_002e5cf0 with an xor/sltu error tag
 func_002b1ac8	cri	nt38: CRI -O2 exact for pure float lerp (game contracts into MMI mula/madd)
-func_002e1e48	cri	nt38: recovered genuine-C forwarder, CRI -O2 exact (game 99.44 regalloc)
 func_00312df8	cri	nt39: CRI -O2 loop forwarder (stride 0x18), clone of func_002fc590
 func_002f7f40	cri	nt39: CRI -O2 negative-clamp increment returning old value
 func_002b3898	cri	nt39: CRI -O2 register-pinned multiply-add (v1 constant, v0 product)
@@ -1180,7 +1171,6 @@ func_00338bf0	cri	match-nt58: C-only 100% objdiff (ee-gcc2.96 -O3 -G0)
 func_0033ab30	cri	match-nt58: C-only 100% objdiff (ee-gcc2.96 -O2 -G0 -fno-optimize-sibling-calls)
 func_00332ac0	cri	match-nt59: C-only 100% objdiff (ee-gcc2.96 -O3 -Os)
 func_002ef130	cri	match-nt59: C-only 100% objdiff (ee-gcc2.96 )
-func_0032a410	cri	match-nt60: C-only 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-insns)
 func_00320610	cri	match-nt61: C-only 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-insns)
 func_002f6ce0	cri	match-nt61: C-only 100% objdiff (ee-gcc2.96 -O2)
 func_0030ea28	cri	match-nt61: C-only 100% objdiff (ee-gcc2.96 -Os -G0)
@@ -1194,8 +1184,6 @@ func_002f9fa8	cri	match-nt64: C-only 100% objdiff (ee-gcc2.96 )
 func_002efc00	cri	match-nt64: C-only 100% objdiff (ee-gcc2.96 -O3 -G0)
 func_002f59e0	cri	match-nt66: C-only 100% objdiff (ee-gcc2.96 )
 func_002fc648	cri	match-nt66: C-only 100% objdiff (ee-gcc2.96 -O2)
-func_0030fee8	cri	match-nt67: C-only 100% objdiff (ee-gcc2.96 )
 func_00332568	cri	match-nt67: C-only 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-insns)
-func_0033f2d0	cri	match-nt67: C-only 100% objdiff (ee-gcc2.96 -G0)
 func_002e21a0	cri	match-nt73: jtbl switch, ee-gcc2.96 -O2 100% objdiff
 func_00312ec8	cri	match-nt73: jtbl switch, ee-gcc2.96 -O2 100% objdiff

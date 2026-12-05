@@ -3,6 +3,7 @@
 extern char D_007F7680[], D_00AF0850[];
 extern void func_001357f4(int);
 void func_0025e2f4(void *arg) {
+    /* CONSTRAINT: step holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 77.2%. No call crosses it. */
     register int step asm("t7") = 12;
     int v = *(int *)((char *)arg + 0xE40);
     char *base = D_007F7680 + v * step;

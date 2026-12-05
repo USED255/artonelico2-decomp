@@ -31,7 +31,7 @@ s8 func_0018d958(s16);                              /* extern */
 M2C_UNK func_002755d4(void *, s32);                 /* extern */
 
 void func_00274dd8(void *arg0, s32 arg1) {
-    register s32 temp_t7 asm("t7");
+    s32 temp_t7 ;
     s32 var_t4;
     s8 temp_v0;
     u16 *temp_t6;

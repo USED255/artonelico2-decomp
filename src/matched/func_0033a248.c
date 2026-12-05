@@ -49,6 +49,7 @@ extern unsigned int D_00832BF8;
 void func_0033a248(undefined1 *param_1)
 
 {
+  /* CONSTRAINT: iVar1 holds a local value consumed by this function; retail keeps it in $a0. Without the binding objdiff is 99.5%. No call crosses it. */
   register int iVar1 asm("a0");
   int iVar2;
   int *piVar3;

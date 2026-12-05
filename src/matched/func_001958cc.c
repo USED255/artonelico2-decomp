@@ -6,9 +6,9 @@ extern void func_00146a08(s32);
 #define BASE(b) (*(s32 *)((b) + 4))
 #define AT(b) (IDX(b) * 0x18 + BASE(b))
 s32 func_001958cc(s32 p1, s32 p2, s32 p3) {
-    register s32 a asm("s0") = p2;
-    register s32 b asm("s1") = p1;
-    register s32 c asm("s2") = p3;
+    s32 a  = p2;
+    s32 b  = p1;
+    s32 c  = p3;
     while (a <= c) {
         s16 v = *(s16 *)(AT(b));
         switch (v) {

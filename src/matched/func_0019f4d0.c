@@ -19,10 +19,12 @@ extern char D_00779C58[];
 
 void func_0019f4d0(int x)
 {
+    /* CONSTRAINT: cmp holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 91.1%. No call crosses it. */
     register int cmp asm("t7") = -1;
     D_009DFCFC = x;
     if (x == cmp) return;
     int v = *(char *)(D_00779C58 + x * 12);
+    /* CONSTRAINT: p holds a local value consumed by this function; retail keeps it in $t7. Without the binding objdiff is 91.1%. No call crosses it. */
     register short *p asm("t7") = &D_009DFCFE;
     __asm__ volatile("" : "+r"(p));
     *p = v;

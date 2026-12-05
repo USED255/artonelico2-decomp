@@ -33,7 +33,7 @@ extern M2C_UNK D_007E6148;
 extern M2C_UNK D_00C06E30;
 
 void func_00240038(void) {
-    register char *m2c_base asm("t6");
+    char *m2c_base ;
     s32 var_s1;
     s8 *temp_s0;
     s8 temp_v0;
@@ -41,7 +41,6 @@ void func_00240038(void) {
     var_s1 = 0;
     do {
         m2c_base = ((var_s1 * 0x18) + (char *)&D_007E6148);
-        __asm__ volatile("" : "+r"(m2c_base));
         if (func_001919e4(M2C_FIELD(m2c_base, s16 *, 2)) > 0) {
             temp_s0 = var_s1 + (char *)&D_00C06E30;
             if (*temp_s0 == 0) {

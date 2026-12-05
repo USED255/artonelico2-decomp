@@ -11,6 +11,7 @@ extern void isceSifSetDma(void);
 
 void eekernel_133(int a, int b)
 {
+    /* CONSTRAINT: v holds a local value consumed by this function; retail keeps it in $v1. Without the binding objdiff is 99.3%. No call crosses it. */
     register int v asm("v1");
     v = D_00811B70;
     if (v != 0) { func_002be608(a, b, 1); return; }

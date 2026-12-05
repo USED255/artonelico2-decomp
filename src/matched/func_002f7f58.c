@@ -45,6 +45,7 @@ extern int  syscall(int);
 int func_002f7f58(int *param_1,uint param_2)
 
 {
+  /* CONSTRAINT: iVar1 holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 89.7%. No call crosses it. */
   register int iVar1 asm("v0");
   
   iVar1 = 0;

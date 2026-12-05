@@ -7,6 +7,7 @@ extern int eekernel_110();
 extern int func_002b5c00();
 extern int func_002b6240();
 void func_00109dc8(void *p){
+  /* CONSTRAINT: v holds a local value consumed by this function; retail keeps it in $$15. Without the binding objdiff is 98.8%. No call crosses it. */
   register long long v asm("$15");
   long long bits = (1LL << 55);
   int x = *(short *)((char *)p + 0x2E);

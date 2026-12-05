@@ -35,6 +35,7 @@ void *func_0032bf60(void) {
     s32 *var_v1;
     s32 var_s1;
     void *temp_s0;
+    /* CONSTRAINT: var_v0 holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 99.6%. No call crosses it. */
     register void * var_v0 asm("v0");
 
     var_v1 = &D_00829240;

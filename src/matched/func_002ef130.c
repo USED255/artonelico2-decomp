@@ -47,6 +47,7 @@ extern int func_00301918();
 undefined4 func_002ef130(void)
 
 {
+  /* CONSTRAINT: uVar1 holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 90.2%. No call crosses it. */
   register int uVar1 asm("v0");
   long lVar2;
   long lVar3;

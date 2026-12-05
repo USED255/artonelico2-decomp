@@ -15,6 +15,7 @@ typedef struct {
 
 void func_0019f0f8(int a, int b)
 {
+    /* CONSTRAINT: pa holds a local value consumed by this function; retail keeps it in $s2. Without the binding objdiff is 76.9%. No call crosses it. */
     register int pa asm("s2") = a;
     S *s = (S *)D_00BC06F8;
     func_0019f0a0();
