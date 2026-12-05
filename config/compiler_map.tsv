@@ -1187,3 +1187,4 @@ func_002fc648	cri	match-nt66: C-only 100% objdiff (ee-gcc2.96 -O2)
 func_00332568	cri	match-nt67: C-only 100% objdiff (ee-gcc2.96 -G0 -fno-schedule-insns)
 func_002e21a0	cri	match-nt73: jtbl switch, ee-gcc2.96 -O2 100% objdiff
 func_00312ec8	cri	match-nt73: jtbl switch, ee-gcc2.96 -O2 100% objdiff
+func_002b3970	cri	CRI 中间件（ee-gcc 2.96）；仅 CRI 编译器下 100% 匹配
