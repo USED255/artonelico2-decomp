@@ -5657,3 +5657,4 @@ baseelf_183      # manual-match nt86 u8 array-index rewrite D_00A50548[(arg0*0x7
 func_001021d4    # manual-match nt86 s16 array-index rewrite D_009E2750[3] (verified 100%, game -Os)
 func_001d9b08    # manual-match nt86 s8 array-index rewrite D_00BB9298[136/140/644/648] (verified 100%, game -Os)
 func_002707bc    # manual-match nt86 s32 array-index rewrite D_00AF0850[4]/[3] (verified 100%, game -Os)
+func_00343630    # manual twin

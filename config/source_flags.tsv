@@ -3132,3 +3132,4 @@ baseelf_183	-Os
 func_001021d4	-Os
 func_001d9b08	-Os
 func_002707bc	-Os
+func_00343630	-O1 -G0
