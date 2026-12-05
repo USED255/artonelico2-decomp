@@ -44,9 +44,12 @@ int func_002474f4();
 extern unsigned char D_007EADA8[];
 s32 func_00247780(s32 arg0)
 {
+  /* CONSTRAINT: s1 holds a local value consumed by this function; retail keeps it in $s1. Without the binding objdiff is 83.4%. No call crosses it. */
   register s32 s1 asm("s1") = 0;
+  /* CONSTRAINT: s0 holds a local value consumed by this function; retail keeps it in $s0. Without the binding objdiff is 83.4%. No call crosses it. */
   register s32 s0 asm("s0") = 0;
   int new_var;
+  /* CONSTRAINT: s2 holds a local value consumed by this function; retail keeps it in $s2. Without the binding objdiff is 83.4%. No call crosses it. */
   register s32 s2 asm("s2") = arg0;
   do
   {

@@ -33,7 +33,6 @@ undefined4 func_002376c4(undefined2 *param_1)
 {
   int new_var;
   new_var = func_00140034();
-  new_var = new_var;
   if (new_var == 2)
   {
     new_var = 10;

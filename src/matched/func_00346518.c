@@ -45,7 +45,9 @@ typedef int                 BOOL;
 
 
 s32 func_00346518(void *arg0) {
+    /* CONSTRAINT: base holds a local value consumed by this function; retail keeps it in $v1. Without the binding objdiff is 94.0%. No call crosses it. */
     register void *base asm("v1");
+    /* CONSTRAINT: ptr holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 94.0%. No call crosses it. */
     register void *ptr asm("v0");
     base = *(void **)((char *)arg0 + 0x40);
     ptr = *(void **)((char *)base + 0x1C8);

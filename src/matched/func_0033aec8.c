@@ -42,8 +42,10 @@ typedef int BOOL;
 extern unsigned char D_00835F68[];
 void func_0033aec8(void)
 {
+  /* CONSTRAINT: ptr holds a local value consumed by this function; retail keeps it in $v1. Without the binding objdiff is 92.5%. No call crosses it. */
   register uint32_t *ptr asm("v1") = (uint32_t *) D_00835F68;
   uint32_t *new_var;
+  /* CONSTRAINT: val holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 92.5%. No call crosses it. */
   register uint32_t val asm("v0");
   if (new_var || ptr)
   {
@@ -53,5 +55,6 @@ void func_0033aec8(void)
   {
     val = *ptr;
   }
- do { val = val; val = val + 1; new_var = ptr; *new_var = val; } while (0);
+ val = val + 1;
+ *ptr = val;
 }

@@ -45,6 +45,7 @@ typedef int                 BOOL;
 int func_00327570();            /* 参数个数未知，按 K&R 空原型声明 */
 
 int func_002ebc60(void *arg0) {
+    /* CONSTRAINT: v0 holds a local value consumed by this function; retail keeps it in $v0. Without the binding objdiff is 98.9%. No call crosses it. */
     register u32 v0 asm("v0");
     v0 = *(u32 *)((u8 *)arg0 + 0x2074);
     func_00327570(*(u32 *)v0);

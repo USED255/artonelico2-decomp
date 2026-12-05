@@ -31,6 +31,5 @@ extern int syscall(int);
 unsigned char D_009DBBE8 __attribute__((section(".sdata"), weak)) = 0x00;
 char func_001343f8(void)
 {
-  D_009DBBE8 = D_009DBBE8;
   return D_009DBBE8;
 }

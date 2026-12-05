@@ -46,7 +46,7 @@ extern unsigned char D_009E5300[];
 extern unsigned char D_009E5324[];
 
 int func_0014e170(void) {
-    register int t6 asm("t6");
+    int t6 ;
     for (;;) {
         if (sifcmd_15(&D_009E5300, 0x12346, 0) < 0) {
             LibcStdio_32(&D_0091AC18);

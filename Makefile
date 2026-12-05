@@ -27,7 +27,7 @@ export JOBS
 
 .DEFAULT_GOAL := help
 
-.PHONY: help configure rom split build build-fast report progress delta check check-tools check-tests check-compiler check-pr clean
+.PHONY: help configure rom split build build-fast report progress delta check check-tools check-tests check-compiler check-source-rules check-pr clean
 
 help:
 	@echo "Ar tonelico II matching decompilation - available targets"
@@ -88,7 +88,7 @@ progress:
 delta:
 	@$(DRIVER) delta --base "$(BASE)"
 
-check: check-tools check-tests check-compiler
+check: check-tools check-tests check-compiler check-source-rules
 	@$(PY) tools/check/check_public_repo.py --check
 
 check-compiler:
@@ -119,6 +119,14 @@ check-tests:
 	@$(PY) tools/check/test_workflow_contract.py
 	@$(PY) tools/check/test_public_repo.py
 	@$(PY) tools/check/test_at2_io.py
+	@$(PY) tools/check/test_source_rules.py
+	@$(PY) tools/check/test_retractions.py
+
+# Source-shape rules: no whole-function asm, no copied listing, no unapproved
+# instruction asm, no undocumented register binding, no dead/dummy/identity tricks.
+# `src/matched` 的来源形态规则：整函数汇编、指令 asm、无证据的寄存器固定、死赋值/恒等技巧。
+check-source-rules:
+	@$(PY) tools/check/check_source_rules.py --check
 
 check-pr:
 	@test -n "$(BASE)" || { echo "usage: make check-pr BASE=<git-ref> (compare that ref with HEAD)"; exit 2; }

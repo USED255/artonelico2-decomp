@@ -42,6 +42,6 @@ typedef int                 BOOL;
 int func_0033bb10();            /* 参数个数未知，按 K&R 空原型声明 */
 
 void func_002dfed0(void *arg0) {
-    register void *p asm("v0") = arg0;
+    void *p  = arg0;
     func_0033bb10(*(u32 *)((uint8_t *)p + 0x438), *(u32 *)((uint8_t *)p + 0x43C), *(u32 *)((uint8_t *)p + 0x440));
 }

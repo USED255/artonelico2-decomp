@@ -16,7 +16,8 @@ This repository is public. The rules below have two parts: what we publish, and 
 
 - A game ROM, a game image, or the retail executable.
 - A game asset, or a large part of the game text.
-- A disassembly tree from `splat`, or an assembly listing that we copied.
+- A disassembly tree from `splat`, or an assembly listing that we copied. A whole-function
+  `__asm__` block in a `.c` file is such a listing, however it is spelled.
 - A full pseudo-C output from a decompiler.
 - A Sony compiler, an SDK file, or a tool that Sony owns.
 - Material from a third party without a licence.

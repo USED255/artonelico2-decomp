@@ -43,7 +43,7 @@ int func_001e5dd0();            /* 参数个数未知，按 K&R 空原型声明 
 int func_002094fc();            /* 参数个数未知，按 K&R 空原型声明 */
 
 int func_002094c4(void) {
-    volatile s32 unused = 0;
+    s32 unused = 0;
     s32 temp_v0;
     s32 var_t7;
 

@@ -118,8 +118,6 @@ fileio_12	-O1
 fileio_21	-O1
 fileio_25	-O1
 fileio_28	-O1
-func_001002f8	-Os
-func_00100370	-Os
 func_001005a0	-Os
 func_00101c1c	-Os
 func_00101d8c	-Os
@@ -1105,7 +1103,6 @@ func_00235cb0	-O1
 func_00235ccc	-O1
 func_00235ce8	-O1
 func_00235d04	-Os
-func_00235ec8	-Os
 func_00235ee4	-O1
 func_00235f00	-O1
 func_00235f1c	-Os
@@ -1680,13 +1677,11 @@ func_002ead78	-O3
 func_002eb188	-Os
 func_002eb908	-Os
 func_002eb978	-O3
-func_002ebc28	-O3
 func_002ec280	-O1
 func_002ec400	-O2 -fno-optimize-sibling-calls
 func_002ec448	-O2 -fno-optimize-sibling-calls
 func_002ec868	-Os
 func_002ecb40	-O3
-func_002ecb60	-O1
 func_002ece68	-Os
 func_002ece80	-Os
 func_002ecf40	-Os
@@ -2294,7 +2289,6 @@ func_002650c4	-Os
 func_00192644	-Os
 func_0032c6d8	-Os
 func_00346518	-Os
-func_00343630	-O1
 func_0014d130	-Os
 func_0028fcc0	-Os
 func_0010838c	-Os
@@ -2320,7 +2314,6 @@ func_00344270	-O2
 func_00344480	-Os
 func_003444c0	-O2 -G0
 func_003445a8	-O2 -G0
-func_0035ee88	-Os
 iopreset_7	-Os
 isceSifSetDma	-Os
 loadcore_3	-O2 -G0

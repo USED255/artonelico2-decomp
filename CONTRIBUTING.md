@@ -60,6 +60,31 @@ A match is a loop, not a single step. This is the loop:
 
 A function that only matches by copying the retail instructions is not a decompiled match.
 
+### Source rules
+
+`make check` runs `tools/check/check_source_rules.py`. It rejects these forms:
+
+- **Whole-function assembly.** No file-scope `__asm__`, no `.set noreorder` block, no inline
+  asm that carries the body (`jr`, `jal`, `.word`, three or more instructions). A function that
+  the original developers wrote in assembly is not a C match; leave it to the assembly fallback.
+- **Instruction-emitting asm outside the allowlist.** Only the SDK syscall wrapper
+  (`addiu $3, ...` plus `syscall`), `sync`, `ei`, and `di` pass. A COP2/VU0 instruction needs a
+  `/* asm-allow: ... */` comment that names the instruction class. `nop` padding, `sltu`, `mult`
+  and other instructions that C can emit are rejected.
+- **Register bindings without evidence.** A local `register ... asm("$n")` is accepted only with
+  a `CONSTRAINT:` comment that names the real value, its producer and consumer, why ordinary C
+  does not match, and the measured cost without the binding. No file-scope binding, no binding
+  that carries a live value across a call.
+- **Bare barriers.** `__asm__ volatile("")` is accepted only as an operand constraint
+  (`: "+r"(value)`). An empty template with only clobbers is a scheduling barrier and is rejected.
+- **Dead or fake source shapes.** No `x = x;`, no `volatile ... unused` dummy, no `^ 0` / `* 1`
+  identities, no `goto *` or label-address table, no `#line`.
+- **Copied data tables.** The jump-table ledger (`config/jtbl_tables.tsv` plus
+  `tools/project/jtbl_patch.py`) is a mixed-build mechanism: the C is a real `switch`, and the
+  table bytes stay in the retail data. Do not describe it as C-owned data.
+
+Run it alone with `make check-source-rules`. It is pure text analysis and needs no toolchain.
+
 ## 4. Send a pull request
 
 1. Fork this repository.

@@ -37,7 +37,6 @@ s8 func_001b9af0(s32 arg0)
     new_var2 = &D_0079CEA0;
     new_var = &(*((s8 *) (((s8 *) ((arg0 * 0xA) + (new_var = new_var2))) + 4)));
     var_v0 = *new_var;
-    var_v0 = var_v0;
   }
   return var_v0;
 }

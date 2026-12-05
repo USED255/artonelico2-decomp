@@ -47,9 +47,8 @@ s32 func_00366ee0(s32 unused, void *ptr) {
         return 0;
     } else {
         s32 v = func_003602c0();
-        *(s32 *)((char *)ptr + 4) = 0;
-        __asm__ volatile("" ::: "memory");
         *(s32 *)((char *)ptr + 8) = 0;
+        *(s32 *)((char *)ptr + 4) = 0;
         return v;
     }
 }
