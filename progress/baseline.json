@@ -1,8 +1,8 @@
 {
  "schema": "at2-progress-baseline/1",
  "target_binary": "SLPS_258.19",
- "generated_at": "2026-12-05T22:34:39+0800",
- "source_commit": "fc382a6389e7e175316286e4dca4d019aec14685",
+ "generated_at": "2026-12-05T22:42:21+0800",
+ "source_commit": "b09d4718fdf70ca3597ca2e4827e6bb3717189d1",
  "source_dirty": false,
  "payload_check_sha1": "7cc42d275750600d1f232b2632447f77205f3fc0",
  "payload_check": {
@@ -79,8 +79,8 @@
   "note": "An entry with a stub_* tag is a copied assembly stub. The report does not count it as decompiled code, and its base_path stays null. The asm tree holds glabels that splat disassemble_all finds, but that symbol_addrs.txt does not list: 2327 glabels, 249924 B code, and 0 B .incbin data, 249924 B in total. The report does not count these glabels in its denominator. See universe_all_projection."
  },
  "timing_seconds": {
-  "total": 24.1,
-  "assemble": 21.2,
+  "total": 25.1,
+  "assemble": 21.8,
   "objdiff_report": 0.5
  },
  "tool_versions": {
