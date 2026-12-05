@@ -1,8 +1,8 @@
 {
  "schema": "at2-progress-baseline/1",
  "target_binary": "SLPS_258.19",
- "generated_at": "2026-11-07T11:39:31+0000",
- "source_commit": "a9318cce2325d673851d40e46b4678dec5a02bec",
+ "generated_at": "2026-12-05T22:34:39+0800",
+ "source_commit": "fc382a6389e7e175316286e4dca4d019aec14685",
  "source_dirty": false,
  "payload_check_sha1": "7cc42d275750600d1f232b2632447f77205f3fc0",
  "payload_check": {
@@ -15,31 +15,31 @@
  },
  "require_c100": true,
  "limit": 0,
- "report_sha256": "caff5360b1d274c3cf98caa3efcb646a990918dbf97d23cf6a140c1723b0f623",
+ "report_sha256": "c369dda27c31d4f8677681f1bfb7939fe83416c4fc5623389a075b1d85be9e4e",
  "measures": {
-  "fuzzy_match_percent": 11.787349,
+  "fuzzy_match_percent": 11.777511,
   "total_code": "2276780",
-  "matched_code": "268372",
-  "matched_code_percent": 11.787349,
+  "matched_code": "268148",
+  "matched_code_percent": 11.777511,
   "matched_data_percent": 100.0,
   "total_functions": 10923,
-  "matched_functions": 4800,
-  "matched_functions_percent": 43.94397,
+  "matched_functions": 4792,
+  "matched_functions_percent": 43.87073,
   "complete_data_percent": 100.0,
   "total_units": 10923
  },
  "categories": {
   "c": {
    "fuzzy_match_percent": 100.0,
-   "total_code": "268372",
-   "matched_code": "268372",
+   "total_code": "268148",
+   "matched_code": "268148",
    "matched_code_percent": 100.0,
    "matched_data_percent": 100.0,
-   "total_functions": 4800,
-   "matched_functions": 4800,
+   "total_functions": 4792,
+   "matched_functions": 4792,
    "matched_functions_percent": 100.0,
    "complete_data_percent": 100.0,
-   "total_units": 4800
+   "total_units": 4792
   },
   "asm": {
    "fuzzy_match_percent": 100.0,
@@ -51,45 +51,58 @@
   }
  },
  "units_total": 10923,
- "units_with_base": 4800,
- "c_only_units": 4800,
+ "units_with_base": 4792,
+ "c_only_units": 4792,
  "c_units_below_100": 0,
  "accounting": {
   "unit_universe": "the type:func entries of config/symbol_addrs.txt (10923 functions; one function is one unit)",
-  "matched_symbols_entries_total": 4814,
-  "matched_symbols_entries_non_stub": 4814,
-  "matched_symbols_distinct_non_stub_symbols": 4800,
-  "c_only_entries_in_matched_symbols": 4814,
+  "matched_symbols_entries_total": 4806,
+  "matched_symbols_entries_non_stub": 4806,
+  "matched_symbols_distinct_non_stub_symbols": 4792,
+  "c_only_entries_in_matched_symbols": 4806,
   "stub_entries_excluded_from_decompiled": 0,
   "splat_glabels_total": 13250,
   "splat_glabels_absent_from_symbol_addrs": 2327,
-  "splat_glabels_absent_bytes": 289284,
+  "splat_glabels_absent_bytes": 249924,
   "splat_glabels_absent_bytes_code": 249924,
-  "splat_glabels_absent_bytes_data_incbin": 39360,
+  "splat_glabels_absent_bytes_data_incbin": 0,
   "universe_all_projection": {
    "note": "The projection when the 2327 missing glabels are also units (`--universe all`). One measured --universe all run confirmed that total_code and the percentages agree.",
    "total_units": 13250,
    "total_functions": 13250,
-   "total_code": 2566064,
-   "matched_code": 268372,
-   "matched_code_percent": 10.4585,
-   "matched_functions": 4800,
-   "matched_functions_percent": 36.2264
+   "total_code": 2526704,
+   "matched_code": 268148,
+   "matched_code_percent": 10.6126,
+   "matched_functions": 4792,
+   "matched_functions_percent": 36.166
   },
-  "note": "An entry with a stub_* tag is a copied assembly stub. The report does not count it as decompiled code, and its base_path stays null. The asm tree holds glabels that splat disassemble_all finds, but that symbol_addrs.txt does not list: 2327 glabels, 249924 B code, and 39360 B .incbin data, 289284 B in total. The report does not count these glabels in its denominator. See universe_all_projection."
+  "note": "An entry with a stub_* tag is a copied assembly stub. The report does not count it as decompiled code, and its base_path stays null. The asm tree holds glabels that splat disassemble_all finds, but that symbol_addrs.txt does not list: 2327 glabels, 249924 B code, and 0 B .incbin data, 249924 B in total. The report does not count these glabels in its denominator. See universe_all_projection."
  },
  "timing_seconds": {
-  "total": 20.0,
-  "assemble": 17.4,
-  "objdiff_report": 0.3
+  "total": 24.1,
+  "assemble": 21.2,
+  "objdiff_report": 0.5
  },
  "tool_versions": {
   "objdiff-cli": "objdiff-cli 3.8.2",
   "mips-ps2-decompals-as": "GNU assembler (GNU Binutils) 2.40"
  },
- "runner": {
-  "github_run_id": "42368782219",
-  "github_sha": "a9318cce2325d673851d40e46b4678dec5a02bec"
- },
- "generator": "tools/report/gen_function_report.py"
+ "runner": {},
+ "generator": "tools/report/gen_function_report.py",
+ "retractions": {
+  "symbols": [
+   "baseelf_61",
+   "func_001002f8",
+   "func_00100370",
+   "func_0035ee88",
+   "func_00343630",
+   "func_002ebc28",
+   "func_00235ec8",
+   "func_002ecb60"
+  ],
+  "functions": 8,
+  "code": 224,
+  "reason": "Source-rule cleanup: whole-function asm, instruction replay, dead/dummy shapes; these functions fall back to the assembly stub.",
+  "date": "2026-12-05"
+ }
 }

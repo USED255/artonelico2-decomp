@@ -307,7 +307,7 @@ def scan_source(path: Path, root: Path = ROOT) -> list[Finding]:
                                         "empty asm without a value operand is a scheduling barrier"))
             continue
 
-        allow_cop2 = ASM_ALLOW_MARK in raw[max(0, start - 2000):start]
+        allow_cop2 = ASM_ALLOW_MARK in raw[max(0, start - 500):m.start()]
         check_asm_body(body, line, path, findings, allow_cop2=allow_cop2)
 
     # 2) Source-shape rules on code (comments/strings removed).
