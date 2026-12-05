@@ -42,6 +42,7 @@ typedef int                 BOOL;
 
 
 s32 func_00303820(void *arg0) {
+    /* CONSTRAINT: v1 holds a local value consumed by this function; retail keeps it in $v1. Without the binding objdiff is 95.0%. No call crosses it. */
     register u8 v1 asm("v1");
     v1 = *(u8*)((uintptr_t)arg0 + 0x20);
     s32 v0 = v1 != 0;

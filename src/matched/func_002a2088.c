@@ -42,7 +42,7 @@ typedef int                 BOOL;
 extern unsigned char D_0047A810[];
 
 void func_002a2088(int _unused, int arg1, int arg2) {
-    register volatile uint32_t *base asm("t7") = (volatile uint32_t *)D_0047A810;
+    volatile uint32_t *base  = (volatile uint32_t *)D_0047A810;
     base[0x42] = (uint32_t)arg2;
     base[0x36] = (uint32_t)arg1;
 }

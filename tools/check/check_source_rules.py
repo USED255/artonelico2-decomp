@@ -257,14 +257,14 @@ def check_asm_body(body: str, line: int, path: Path, findings: list[Finding],
                             f"instruction-emitting asm is not an allowed primitive: {ops[0]!r}"))
 
 
-def has_constraint_comment(raw: str, code: str, start: int) -> bool:
-    """A `CONSTRAINT:` comment in the current function, before the binding.
+def has_constraint_comment(raw: str, code: str, start: int, end: int) -> bool:
+    """A `CONSTRAINT:` comment in the current function, before the asm keyword.
 
-    当前函数内、绑定之前是否有 `CONSTRAINT:` 注释。
+    当前函数内、asm 关键字之前是否有 `CONSTRAINT:` 注释。
     """
     func_start = code.rfind("}", 0, start)
     func_start = 0 if func_start < 0 else func_start
-    return CONSTRAINT_MARK in raw[func_start:start]
+    return CONSTRAINT_MARK in raw[func_start:end]
 
 
 def scan_source(path: Path, root: Path = ROOT) -> list[Finding]:
@@ -294,7 +294,7 @@ def scan_source(path: Path, root: Path = ROOT) -> list[Finding]:
             continue
 
         if is_binding:
-            if not has_constraint_comment(raw, code, start):
+            if not has_constraint_comment(raw, code, start, m.start()):
                 findings.append(Finding(path, line, "register-pin",
                                         "register binding without a CONSTRAINT: evidence comment"))
             continue

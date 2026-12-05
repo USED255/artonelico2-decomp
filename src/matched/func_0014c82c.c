@@ -42,6 +42,7 @@ typedef int                 BOOL;
 int func_0014c708();            /* 参数个数未知，按 K&R 空原型声明 */
 
 void func_0014c82c(void) {
+    /* CONSTRAINT: t0 holds a local value consumed by this function; retail keeps it in $t0. Without the binding objdiff is 99.2%. No call crosses it. */
     register int t0 asm("t0");
     t0 = 0x1300;
     __asm__ volatile ("" : : "r"(t0));

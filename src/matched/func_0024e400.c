@@ -44,8 +44,8 @@ int func_0024cbc4();            /* 参数个数未知，按 K&R 空原型声明 
 extern unsigned char D_00A504E0[];
 
 void func_0024e400(void *unused, int arg2, int arg3) {
-    register void *ptr asm("s0") = &D_00A504E0;
-    register int saved_asm2 asm("s1") = arg2;
+    void *ptr  = &D_00A504E0;
+    int saved_asm2  = arg2;
     func_0024cbc4(ptr, arg3);
     func_0019470c(ptr, saved_asm2);
 }

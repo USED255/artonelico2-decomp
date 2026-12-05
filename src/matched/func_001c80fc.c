@@ -43,11 +43,17 @@ typedef int                 BOOL;
 
 void func_001c80fc(float param1, float param2, float param3, int param4)
 {
+    /* CONSTRAINT: f5 holds a local value consumed by this function; retail keeps it in $$f5. Without the binding objdiff is 94.7%. No call crosses it. */
     register float f5 asm("$f5");
+    /* CONSTRAINT: f1 holds a local value consumed by this function; retail keeps it in $$f1. Without the binding objdiff is 94.7%. No call crosses it. */
     register float f1 asm("$f1");
+    /* CONSTRAINT: f4 holds a local value consumed by this function; retail keeps it in $$f4. Without the binding objdiff is 94.7%. No call crosses it. */
     register float f4 asm("$f4");
+    /* CONSTRAINT: f2 holds a local value consumed by this function; retail keeps it in $$f2. Without the binding objdiff is 94.7%. No call crosses it. */
     register float f2 asm("$f2");
+    /* CONSTRAINT: f3 holds a local value consumed by this function; retail keeps it in $$f3. Without the binding objdiff is 94.7%. No call crosses it. */
     register float f3 asm("$f3");
+    /* CONSTRAINT: f0 holds a local value consumed by this function; retail keeps it in $$f0. Without the binding objdiff is 94.7%. No call crosses it. */
     register float f0 asm("$f0");
     f5 = *(float*)(param4 + 0xC8);
     f1 = *(float*)(param4 + 0xD4);
