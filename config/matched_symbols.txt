@@ -5660,3 +5660,4 @@ func_002707bc    # manual-match nt86 s32 array-index rewrite D_00AF0850[4]/[3] (
 func_00343630    # manual twin
 func_00235ec8    # manual twin
 func_002b3970    # cri_draft
+func_00158808    # manual-match
