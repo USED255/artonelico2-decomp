@@ -54,7 +54,6 @@ void func_00265178(uint32_t *arg0, void *arg1) {
             if (t6 != 0xFFFFFFFF) {
                 uint32_t v0 = baseelf_16(t6);
                 int tmp = func_001ec7d8(v0, 3);
-                s3 = s3; /* preserve */
                 uint32_t s0 = v0 + 0xA30;
                 if (tmp != 0) {
                     func_001ef098(s0, (void *)s3);

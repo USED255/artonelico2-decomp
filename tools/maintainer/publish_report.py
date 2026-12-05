@@ -107,6 +107,54 @@ def _flt(v):
         return None
 
 
+def apply_retractions(m: dict, doc: dict) -> dict:
+    """Subtract a baseline's recorded retractions from its measures.
+
+    把基线记录的撤回量从指标里扣掉；没有记录时原样返回。
+    """
+    r = doc.get("retractions") or {}
+    try:
+        funcs = max(0, int(r.get("functions") or 0))
+        code = max(0, int(r.get("code") or 0))
+    except (TypeError, ValueError):
+        return m
+    if not funcs and not code:
+        return m
+    out = dict(m)
+    out["matched_functions"] = max(0, int(out.get("matched_functions", 0) or 0) - funcs)
+    out["matched_code"] = max(0, int(out.get("matched_code", 0) or 0) - code)
+    tf = int(out.get("total_functions", 0) or 0)
+    tc = int(out.get("total_code", 0) or 0)
+    out["matched_functions_percent"] = round(100.0 * out["matched_functions"] / tf, 4) if tf else 0.0
+    out["matched_code_percent"] = round(100.0 * out["matched_code"] / tc, 4) if tc else 0.0
+    return out
+
+
+def retraction_record(symbols: list[str], reason: str, report_path: Path = REPORT) -> tuple[dict, str]:
+    """Build the retraction record from the currently published report.
+
+    从**当前已发布报告**计算撤回记录；任一符号缺失时报错。
+    """
+    doc = at2_io.guarded_json_load(report_path) or {}
+    units = {u.get("name"): u for u in doc.get("units") or []}
+    total, missing = 0, []
+    for sym in symbols:
+        unit = units.get(sym)
+        if not unit:
+            missing.append(sym)
+            continue
+        total += int((unit.get("measures") or {}).get("matched_code") or 0)
+    if missing:
+        return {}, "not in the published report: " + ", ".join(missing)
+    return {
+        "symbols": symbols,
+        "functions": len(symbols),
+        "code": total,
+        "reason": reason.strip(),
+        "date": time.strftime("%Y-%m-%d"),
+    }, ""
+
+
 def regression_problems(cur: dict, base: dict) -> list[str]:
     """Every way the new numbers fall behind the baseline."""
     out: list[str] = []
@@ -239,7 +287,8 @@ def check() -> int:
     if str(pub.get("source_revision") or "") != str(base_doc.get("source_commit") or ""):
         problems.append("source_revision is not the commit the baseline provenance verified "
                         f"({str(pub.get('source_revision'))[:12]!r} vs {str(base_doc.get('source_commit'))[:12]!r})")
-    problems += regression_problems(measures(REPORT), measures(BASELINE))
+    problems += regression_problems(measures(REPORT),
+                                    apply_retractions(measures(BASELINE), base_doc))
     warn = baseline_warning()
     if warn:
         print(f"WARN: {warn}")
@@ -258,6 +307,9 @@ def main() -> int:
                     help="also write the provenance record as progress/baseline.json (an explicit, separate decision)")
     ap.add_argument("--accept-baseline", action="store_true",
                     help="DEPRECATED (renamed): it used to copy the report over the baseline")
+    ap.add_argument("--retract", default="", metavar="SYMBOLS",
+                    help="comma-separated matched symbols withdrawn from the C metric (recorded in the baseline)")
+    ap.add_argument("--retract-reason", default="", help="why the symbols are withdrawn (recorded in the baseline)")
     ap.add_argument("--force", action="store_true", help="publish without a passing provenance; needs --reason")
     ap.add_argument("--reason", default="", help="the reason recorded in PUBLISHED.json when --force is used")
     ap.add_argument("--refresh", action="store_true",
@@ -309,12 +361,29 @@ def main() -> int:
     # tools/check/check_public_repo.py, so an inconsistent record is refused there.
     # `--force` 是文档写明的越过方式：跳过 provenance 与不回归门，理由记进 PUBLISHED.json；
     # 发布 PR 仍要过 check_public_repo.py 的常驻校验，自相矛盾的记录会被拒绝。
+    retract = [x.strip() for x in a.retract.split(",") if x.strip()]
+    record: dict = {}
+    if retract:
+        if not a.retract_reason.strip():
+            print("FAIL: --retract needs --retract-reason", file=sys.stderr)
+            return 2
+        record, err = retraction_record(retract, a.retract_reason)
+        if err:
+            print(f"FAIL: {err}", file=sys.stderr)
+            return 1
     if not a.force:
-        problems += regression_problems(measures(src), measures(BASELINE))
+        base_measures = apply_retractions(measures(BASELINE), {"retractions": record} if record else {})
+        problems += regression_problems(measures(src), base_measures)
     if problems:
         print("FAIL: " + "; ".join(problems), file=sys.stderr)
         return 1
 
+    if record:
+        if not isinstance(prov, dict):
+            print("FAIL: --retract needs a provenance file (it is written into the baseline)", file=sys.stderr)
+            return 2
+        prov["retractions"] = record
+        print(f"retracted {record['functions']} function(s), {record['code']} B from the C metric")
     at2_io.atomic_copy(src, REPORT)
     if a.freeze_baseline:
         if not isinstance(prov, dict):

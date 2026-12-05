@@ -73,7 +73,12 @@ value after each stage. The expected value is
 make progress                    # the static upper bound. No toolchain is necessary.
 make delta BASE=origin/main      # each changed file in src/matched/ must match 100% (a new file needs a ledger line)
 make check                       # repository checks. The retail executable is not necessary.
+make check-source-rules          # source-shape rules for src/matched/ (also part of `make check`)
 ```
+
+`make check-source-rules` rejects a whole-function inline-asm body, an instruction asm outside the
+SDK/hardware allowlist, an undocumented register binding, a bare barrier, and the dead/dummy source
+shapes listed in [CONTRIBUTING](../CONTRIBUTING.md#source-rules).
 
 `make progress` reads `config/matched_symbols.txt` and `config/symbol_addrs.txt`.
 It prints the static upper bound by symbol-table bytes. The published numbers are

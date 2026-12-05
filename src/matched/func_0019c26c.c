@@ -54,7 +54,6 @@ void func_0019c26c(void)
   baseelf_4();
   func_00144224();
   new_var = func_001b04b0(new_var2);
-  new_var = new_var;
   if (new_var != 0)
   {
     func_001b8b24(new_var, 5);

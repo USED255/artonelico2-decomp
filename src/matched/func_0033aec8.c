@@ -53,5 +53,6 @@ void func_0033aec8(void)
   {
     val = *ptr;
   }
- do { val = val; val = val + 1; new_var = ptr; *new_var = val; } while (0);
+ val = val + 1;
+ *ptr = val;
 }

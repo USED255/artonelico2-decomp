@@ -43,7 +43,6 @@ void func_001b0854(void)
     {
       func_001b9384((&D_00BC6790)[new_var]);
     }
-    iVar1 = iVar1;
   }
   while (iVar1 < 0x1e);
   return;

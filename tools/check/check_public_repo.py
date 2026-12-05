@@ -400,6 +400,67 @@ def c_only_measures(doc: dict) -> dict:
     }
 
 
+def retraction_totals(doc: dict) -> tuple[int, int]:
+    """Return (functions, code bytes) that a baseline records as withdrawn from C.
+
+    返回基线记录里从 C 口径撤回的（函数数, 字节数）。
+    """
+    r = doc.get("retractions") or {}
+    try:
+        return max(0, int(r.get("functions") or 0)), max(0, int(r.get("code") or 0))
+    except (TypeError, ValueError):
+        return 0, 0
+
+
+def apply_retractions(measures: dict, doc: dict) -> dict:
+    """Subtract the baseline's recorded retractions from its C measures.
+
+    A deliberate, recorded withdrawal is not a regression; an unrecorded drop still is.
+    把基线记录的撤回量从 C 指标里扣掉。**有记录**的主动撤回不算回退；没记录的下滑仍算。
+    """
+    funcs, code = retraction_totals(doc)
+    if not funcs and not code:
+        return measures
+    m = dict(measures)
+    mf = max(0, int(m.get("matched_functions", 0) or 0) - funcs)
+    mc = max(0, int(m.get("matched_code", 0) or 0) - code)
+    tf = int(m.get("total_functions", 0) or 0)
+    tc = int(m.get("total_code", 0) or 0)
+    m["matched_functions"] = mf
+    m["matched_code"] = mc
+    m["matched_functions_percent"] = round(100.0 * mf / tf, 4) if tf else 0.0
+    m["matched_code_percent"] = round(100.0 * mc / tc, 4) if tc else 0.0
+    return m
+
+
+def validate_retractions(doc: dict, report: dict) -> list[str]:
+    """Check that a baseline's retraction record is coherent with the new report.
+
+    校验撤回记录与新报告自洽：符号非空、计数一致、原因非空、符号确实离开 c 类。
+    """
+    r = doc.get("retractions")
+    if not r:
+        return []
+    problems: list[str] = []
+    syms = r.get("symbols") or []
+    if not isinstance(syms, list) or not syms:
+        problems.append("retractions.symbols is empty")
+        return problems
+    if int(r.get("functions") or 0) != len(syms):
+        problems.append("retractions.functions does not match the symbol count")
+    if int(r.get("code") or 0) <= 0:
+        problems.append("retractions.code is not positive")
+    if not str(r.get("reason") or "").strip():
+        problems.append("retractions.reason is empty")
+    wanted = set(syms)
+    for unit in report.get("units") or []:
+        if unit.get("name") in wanted:
+            cats = (unit.get("metadata") or {}).get("progress_categories") or []
+            if "c" in cats:
+                problems.append(f"retracted symbol still counts as C: {unit.get('name')}")
+    return problems
+
+
 def check_no_regression(base_path: Path, report_path: Path) -> None:
     """The report must not fall behind the baseline.
 
@@ -412,7 +473,9 @@ def check_no_regression(base_path: Path, report_path: Path) -> None:
     if not base or not cur:
         bad("the baseline or the report is missing, so the comparison is not possible")
         return
-    problems, oks = regression_hits(c_only_measures(base), c_only_measures(cur))
+    problems, oks = regression_hits(apply_retractions(c_only_measures(base), base),
+                                    c_only_measures(cur))
+    problems += validate_retractions(base, cur)
     for m in problems:
         bad(m)
     for m in oks:
@@ -547,10 +610,13 @@ def check_publication(root: Path, base: str) -> list[str]:
     if old is None:
         problems.append(f"cannot read progress/baseline.json at {base} (fail closed)")
     else:
-        # Compare the reconstructed-C metric, as the always-on gate does.
-        # 与常驻门一致：比较「重建 C」主指标。
-        reg, _oks = regression_hits(c_only_measures(old), c_only_measures(report_doc))
+        # Compare the reconstructed-C metric, as the always-on gate does. A recorded
+        # retraction in the new baseline adjusts the old side; an unrecorded drop fails.
+        # 与常驻门一致：比较「重建 C」主指标。新基线里记录的撤回会调整旧值；没记录的下滑仍失败。
+        reg, _oks = regression_hits(apply_retractions(c_only_measures(old), base_doc),
+                                    c_only_measures(report_doc))
         problems.extend(reg)
+        problems.extend(validate_retractions(base_doc, report_doc))
     return problems
 
 

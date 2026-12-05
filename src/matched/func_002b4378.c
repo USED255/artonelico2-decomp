@@ -44,6 +44,7 @@ int eepatch_5();            /* 参数个数未知，按 K&R 空原型声明 */
 
 void func_002b4378(void) {
     int v0 = eepatch_4();
+    /* asm-allow: COP2 vmaxw (VU0 instruction with no C form). */
     __asm__ volatile ("vmaxw.xyzw $vf29, $vf0, $vf0w");
     if (v0 == 0) {
         return;

@@ -51,6 +51,28 @@ make check                       # 仓库自检
 
 只靠照抄零售指令匹配上的函数不算匹配。
 
+### 来源规则
+
+`make check` 会跑 `tools/check/check_source_rules.py`，拒绝以下形态：
+
+- **整函数汇编**：不允许文件作用域的 `__asm__`、`.set noreorder` 汇编块，或包住函数体的内联
+  汇编（含 `jr`、`jal`、`.word`、三条以上指令）。原版就是手写汇编的函数不算 C 匹配，应留给
+  汇编回退。
+- **白名单外的指令级 asm**：只放行 SDK syscall 包装（`addiu $3, ...` + `syscall`）、`sync`、
+  `ei`、`di`。COP2/VU0 指令必须带 `/* asm-allow: ... */` 注释说明指令类别。`nop` 填充、
+  `sltu`、`mult` 等 C 能生成的指令一律拒绝。
+- **无证据的寄存器固定**：局部 `register ... asm("$n")` 必须带 `CONSTRAINT:` 注释，写明真实值、
+  定义与消费者、为什么普通 C 对不上、以及去掉绑定后的实测代价。禁止文件作用域绑定，禁止让
+  绑定值跨调用存活。
+- **裸屏障**：`__asm__ volatile("")` 只能作为操作数约束（`: "+r"(value)`）。只有 clobber、
+  没有值操作数的空模板属于调度屏障，拒绝。
+- **死代码/假形态**：禁止 `x = x;`、`volatile ... unused` dummy、`^ 0` / `* 1` 恒等算术、
+  `goto *` 或标签地址表、`#line`。
+- **照抄数据表**：跳转表台账（`config/jtbl_tables.tsv` 与 `tools/project/jtbl_patch.py`）是
+  混合构建机制：C 里是真 `switch`，表字节仍属零售数据；不要把它说成 C 自有数据。
+
+只跑这一项可用 `make check-source-rules`；它是纯文本分析，不需要工具链。
+
 ## 4. 提 PR
 
 1. Fork 本仓库。

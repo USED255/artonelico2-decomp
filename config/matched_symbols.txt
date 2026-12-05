@@ -1475,7 +1475,6 @@ func_00235cb0    # permuter
 func_00235ccc    # permuter
 func_00235ce8    # permuter
 func_00235d04    # permuter
-func_00235ec8    # permuter
 func_00235ee4    # ghidra_draft:-O1
 func_00235f00    # permuter
 func_00235f1c    # permuter
@@ -2398,7 +2397,6 @@ func_002eb478    # ghidra_draft:-O2
 func_002eb490    # ghidra_draft:-O2
 func_002eb568    # permuter
 func_002ebc08    # ghidra_draft:-O2
-func_002ebc28    # llm_draft
 func_002ebc40    # ghidra_draft:-O2
 func_002ebea0    # ghidra_draft:-O2
 func_002ec240    # permuter
@@ -2411,7 +2409,6 @@ func_002ec4e8    # ghidra_draft:-O2
 func_002ec570    # wrapper_o2_tail
 func_002ec588    # empty
 func_002ecb40    # permuter
-func_002ecb60    # llm_draft
 func_002ecda0    # mem_pair
 func_002ece68    # llm_draft
 func_002ece80    # llm_draft
@@ -3628,7 +3625,6 @@ func_00236a00    # llm_draft+jtbl
 func_002650c4    # llm_draft
 func_00192644    # llm_draft
 func_00346518    # llm_draft
-func_00343630    # llm_draft+permuter
 func_0014d130    # llm_draft+permuter
 func_0028fcc0    # llm_draft+permuter
 func_0010838c    # llm_draft+permuter
@@ -4044,9 +4040,6 @@ sifcmd_5    # cri_draft
 sysmem_3    # cri_draft
 func_002efab8    # cri_draft
 func_00325db0    # cri_draft
-func_001002f8    # hand_c
-func_00100370    # hand_c
-func_0035ee88    # hand_c
 func_002b3828    # cri_draft
 func_002b38d8    # cri_draft
 func_002b38e8    # cri_draft
@@ -4550,7 +4543,6 @@ func_0030c900    # ghidra_draft manual
 func_0029a930    # ghidra_draft manual
 func_002e6aa8    # ghidra_draft manual
 func_001d708c    # ghidra_draft manual
-baseelf_61    # ghidra_draft manual
 func_0018ea04    # ghidra_draft manual
 func_00273e38    # ghidra_draft manual
 func_00192134    # ghidra_draft manual
