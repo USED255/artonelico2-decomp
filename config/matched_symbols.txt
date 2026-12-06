@@ -5682,3 +5682,4 @@ func_001eb988    # manual-match
 func_00104d70    # manual-match
 func_00150724    # manual-match
 LibgccCommon_49    # manual-match
+func_001da7d8    # manual-match
