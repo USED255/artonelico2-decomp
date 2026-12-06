@@ -5677,3 +5677,4 @@ func_002e1578  # cri
 func_0030c480  # cri
 func_00165868  # manual-match
 func_00304798    # cri
+func_0030e9e0    # cri
