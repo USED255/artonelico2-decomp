@@ -5691,3 +5691,4 @@ func_001e4cfc
 func_001298ec
 func_00304d20
 func_001558c0
+func_002ea0e0
