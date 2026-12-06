@@ -302,6 +302,7 @@ func_0013237c    # ghidra_draft:-O2
 func_00132400    # ghidra_draft:-O2
 func_001326f4    # ghidra_draft:-O2
 func_00132808    # ghidra_draft:-O2
+func_0013434c
 func_001343f8    # permuter
 func_001357f4    # permuter
 func_00136344    # ghidra_draft:-O2
