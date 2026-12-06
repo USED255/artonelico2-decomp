@@ -5672,3 +5672,4 @@ func_00333e20    # manual-match
 func_00303838    # cri
 func_0011e468    # manual-match
 func_0027a9b8    # manual-match
+baseelf_104  # manual-match
