@@ -5689,3 +5689,4 @@ func_002747a4    # manual-match
 func_001343a0
 func_001e4cfc
 func_001298ec
+func_00304d20
