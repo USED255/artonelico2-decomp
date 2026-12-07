@@ -13,11 +13,11 @@
 
 ## 进度
 
-截至 2026-12-07（[progress/baseline.json](progress/baseline.json)，构建版本 `c99e63f`，
-报告 `sha256:14a2bd9cac64…`，载荷 `sha1:7cc42d275750600d…`）：
+截至 2026-12-08（[progress/baseline.json](progress/baseline.json)，构建版本 `6186ff41`，
+报告 `sha256:3b61c33a68df…`，载荷 `sha1:7cc42d275750600d…`）：
 
-- 已匹配函数：**5,512 / 10,923（50.46%）**
-- 已匹配代码：**353,236 / 2,276,780 字节（15.51%）**
+- 已匹配函数：**5,530 / 10,923（50.63%）**
+- 已匹配代码：**354,608 / 2,276,780 字节（15.57%）**
 
 比基线更差的报告，CI 不会发布。进度历史：<https://decomp.dev/USED255/artonelico2-decomp>。
 
