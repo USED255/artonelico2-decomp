@@ -1201,3 +1201,4 @@ func_0031c030	cri	CRI 编译单元；仅 ee-gcc 2.96 下 100% 匹配
 func_00312ea0	cri	CRI 2.96 -Os (v<−1||v≥2?1:0)
 func_0031d180	cri	CRI 中间件（ee-gcc 2.96）；11 参转发 func_0031d438，尾参 0
 func_00304d98	cri	CRI 编译单元；func_00304d20 克隆（状态字 D_009D11E8，动作 0x20）
+func_002faf98	cri	CRI 中间件（ee-gcc 2.96）；state 块初始化，operand 屏障锁 store 序
