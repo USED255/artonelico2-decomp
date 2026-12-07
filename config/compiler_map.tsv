@@ -1199,3 +1199,4 @@ func_00304d20	cri	CRI 编译单元；仅 ee-gcc 2.96 下 100% 匹配
 func_002ea0e0	cri	CRI 编译单元；仅 ee-gcc 2.96 下 100% 匹配
 func_0031c030	cri	CRI 编译单元；仅 ee-gcc 2.96 下 100% 匹配
 func_00312ea0	cri	CRI 2.96 -Os (v<−1||v≥2?1:0)
+func_0031d180	cri	CRI 中间件（ee-gcc 2.96）；11 参转发 func_0031d438，尾参 0
