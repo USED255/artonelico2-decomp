@@ -1203,3 +1203,4 @@ func_0031d180	cri	CRI 中间件（ee-gcc 2.96）；11 参转发 func_0031d438，
 func_00304d98	cri	CRI 编译单元；func_00304d20 克隆（状态字 D_009D11E8，动作 0x20）
 func_002faf98	cri	CRI 中间件（ee-gcc 2.96）；state 块初始化，operand 屏障锁 store 序
 func_002ef778	cri	CRI 中间件（ee-gcc 2.96）；四回调构造，一次命中
+func_002e8e30	cri	CRI 中间件（ee-gcc 2.96）；5 参转发 + 全局状态字
