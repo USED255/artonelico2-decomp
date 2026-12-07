@@ -302,6 +302,7 @@ func_0013237c    # ghidra_draft:-O2
 func_00132400    # ghidra_draft:-O2
 func_001326f4    # ghidra_draft:-O2
 func_00132808    # ghidra_draft:-O2
+func_0013434c
 func_001343f8    # permuter
 func_001357f4    # permuter
 func_00136344    # ghidra_draft:-O2
@@ -5657,3 +5658,46 @@ baseelf_183      # manual-match nt86 u8 array-index rewrite D_00A50548[(arg0*0x7
 func_001021d4    # manual-match nt86 s16 array-index rewrite D_009E2750[3] (verified 100%, game -Os)
 func_001d9b08    # manual-match nt86 s8 array-index rewrite D_00BB9298[136/140/644/648] (verified 100%, game -Os)
 func_002707bc    # manual-match nt86 s32 array-index rewrite D_00AF0850[4]/[3] (verified 100%, game -Os)
+func_00343630    # manual twin
+func_00235ec8    # manual twin
+func_002b3970    # cri_draft
+func_00158808    # manual-match
+func_002ecb60    # cri
+func_00193d98    # manual-match
+func_001ed850    # manual-match
+func_002a1ee0    # manual-match
+func_00184f10    # manual-match
+func_001b3ce0    # manual-match
+func_0019f040    # manual-match
+func_00333e20    # manual-match
+func_00303838    # cri
+func_0011e468    # manual-match
+func_0027a9b8    # manual-match
+baseelf_104  # manual-match
+func_002e1578  # cri
+func_0030c480  # cri
+func_00165868  # manual-match
+func_00304798    # cri
+func_0030e9e0    # cri
+func_001eb988    # manual-match
+func_00104d70    # manual-match
+func_00150724    # manual-match
+LibgccCommon_49    # manual-match
+func_001da7d8    # manual-match
+func_0027c114    # manual-match
+func_002747a4    # manual-match
+func_001343a0
+func_001e4cfc
+func_001298ec
+func_00304d20
+func_001558c0
+func_002ea0e0
+func_00275194
+func_0031c030
+func_00259620
+func_0019e154
+func_0029444c
+func_001244ac
+func_001925b8
+func_0018dae4
+func_0011b7d4
