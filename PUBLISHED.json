@@ -2,17 +2,17 @@
  "schema": "at2-published/2",
  "project": "Ar tonelico II: Melody of Metafalica — matching decompilation",
  "target": "SLPS_258.19",
- "published_at": "2026-12-07T19:30:50+0800",
- "source_revision": "c99e63fd2c50dec22d6f80222eb1ce33fef5e186",
+ "published_at": "2026-12-08T07:31:39+0800",
+ "source_revision": "6186ff4188329193f752d76ecc69bc9920048dfe",
  "payload_sha1": "7cc42d275750600d1f232b2632447f77205f3fc0",
  "payload_verified": true,
  "report": {
   "path": "progress/SLPS_258.19_report.json",
-  "sha256": "14a2bd9cac647ab872f4f538c84d58de808e8d95bd9a70a095d2a71105ea5fab"
+  "sha256": "3b61c33a68dfe02971a9840f785f400be5f8d0024b3ef737aa16f63b13d65c63"
  },
  "baseline": {
   "path": "progress/baseline.json",
-  "sha256": "c2b7f47c5eeb3365ef4f3dbc6142a8b3aa0190d96b1a2fb494e2fd44cfe836fe"
+  "sha256": "3b0c56a6a9c5d9f58b767466b007eb1b6472e408c3ab20f6cb2e0fa76781ff0f"
  },
  "toolchain_lock_sha256": "0c4de09c6c8e76cfc45f95cae93aa5bdc1fbf4938f0511fb90fce9b6a4afb0ab",
  "policy": "docs/PUBLICATION-POLICY.md"
