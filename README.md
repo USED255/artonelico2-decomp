@@ -15,11 +15,11 @@ The build compares the result with the retail binary byte by byte. A function is
 
 ## Status
 
-As of 2026-10-27 ([progress/baseline.json](progress/baseline.json), build `544e67f`,
-report `sha256:1c837fb42af2…`, payload `sha1:7cc42d275750600d…`):
+As of 2026-12-07 ([progress/baseline.json](progress/baseline.json), build `c99e63f`,
+report `sha256:14a2bd9cac64…`, payload `sha1:7cc42d275750600d…`):
 
-- Matched functions: **5,468 / 10,923 (50.06%)**
-- Matched code: **349,424 / 2,276,780 bytes (15.35%)**
+- Matched functions: **5,512 / 10,923 (50.46%)**
+- Matched code: **353,236 / 2,276,780 bytes (15.51%)**
 
 CI does not publish a report that is worse than the baseline. Progress history:
 <https://decomp.dev/USED255/artonelico2-decomp>.
