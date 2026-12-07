@@ -11,9 +11,12 @@ void func_00184f10(void *a, void *dst)
     if (r == 0) {
         return;
     }
-    /* CONSTRAINT: p holds r+0x10 consumed after the branch; retail keeps it in $t7. No call crosses it. */
+    /* CONSTRAINT: p holds r+0x10, produced after the call and consumed by the 16-byte load;
+       retail keeps it in $t7. val holds the loaded 128-bit value, produced by that load and
+       consumed by the store to dst; retail keeps it in $t0. No call crosses either pin.
+       Without the pins and their barrier, objdiff is 91.5%; plain C assigns other registers. */
     register void *p asm("t7");
-    /* CONSTRAINT: val holds the loaded 128-bit value; retail keeps it in $t0. No call crosses it. */
+    /* CONSTRAINT: val is the second pinned value described above. */
     register s128 val asm("t0");
     p = (char *)r + 0x10;
     __asm__ volatile("" : "+r"(p));
