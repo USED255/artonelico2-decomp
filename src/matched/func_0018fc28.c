@@ -1,21 +1,15 @@
-/* func_0018fc28 : call func_0018f660(a,b) and func_0018f660(b) (the latter is
- * deliberately prototyped without arguments so the old a1 register survives),
- * then swap the bytes at D_00BB8938[a+0x10] and D_00BB8938[b+0x10] when a!=b
- * and both indices are nonnegative.  game ee-gcc 3.2 with default flags gives
- * the exact lbu/lb/sb ordering; objdiff 100% and the object is section-clean. */
-extern int func_0018f660();
-extern char D_00BB8938[];
-
-void func_0018fc28(int a, int b)
-{
-    int x;
-    int y;
-    char tmp;
-    x = func_0018f660(a, b);
-    y = func_0018f660(b);
+/* func_0018fc28 : swap the f10[] entries of two looked-up ids (no-op when invalid). */
+struct T { short tab[8]; signed char f10[16]; signed char n; signed char m; };
+extern struct T D_00BB8938;
+extern int func_0018f660(int);
+void func_0018fc28(int a, int b) {
+    int i = func_0018f660(a);
+    int j = func_0018f660(b);
     if (a == b) return;
-    if (x < 0 || y < 0) return;
-    tmp = D_00BB8938[x + 0x10];
-    D_00BB8938[x + 0x10] = D_00BB8938[y + 0x10];
-    D_00BB8938[y + 0x10] = tmp;
+    if (i < 0 || j < 0) return;
+    {
+        signed char t = D_00BB8938.f10[i];
+        D_00BB8938.f10[i] = D_00BB8938.f10[j];
+        D_00BB8938.f10[j] = t;
+    }
 }
